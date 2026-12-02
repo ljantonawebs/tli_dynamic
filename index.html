@@ -188,6 +188,23 @@
     tr.row-buy       { background:#071410; }
     tr.row-buy:hover { background:#0d2918; }
 
+    /* ── Frozen Asset column ── */
+    /* The Asset column (2nd) stays pinned to the left edge while the table
+       scrolls sideways. Sticky cells need an opaque background matching the row. */
+    .table-wrap thead th:nth-child(2) {
+      position: sticky; left: 0; z-index: 3;
+      box-shadow: inset 0 -1px 0 #2d3748, inset -1px 0 0 #2d3748;
+    }
+    .table-wrap tbody td:nth-child(2) {
+      position: sticky; left: 0; z-index: 1;
+      background: #0f1117;
+      box-shadow: inset -1px 0 0 #2d3748;
+      transition: background 0.12s;
+    }
+    .table-wrap tbody tr:hover > td:nth-child(2)        { background: #1a2232; }
+    .table-wrap tbody tr.row-buy > td:nth-child(2)       { background: #071410; }
+    .table-wrap tbody tr.row-buy:hover > td:nth-child(2) { background: #0d2918; }
+
     /* ── Stage Changed highlight ── */
     tr.row-category-changed {
       border-left: 3px solid #f59e0b !important;
