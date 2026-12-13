@@ -2,8 +2,8 @@
   "meta": {
     "title": "The Long Investor — Asset Recommendations Dashboard",
     "subtitle": "Elliott Wave analysis from TLI emails (last 30 days) · Assets & collections parsed from email subjects ($TICKER - COLLECTION) · Click any ticker for full TLI summary",
-    "analysisDate": "December 12, 2026",
-    "lastUpdated": "2026-12-12T12:15:21.658719+00:00",
+    "analysisDate": "December 13, 2026",
+    "lastUpdated": "2026-12-13T12:03:31.110324+00:00",
     "marketData": {
       "updatedAt": "2026-12-12T12:15:21.656350+00:00",
       "assetsUpdatedThisRun": 181,
@@ -8447,6 +8447,48 @@
       "analystAsOf": "2026-12-10",
       "livePriceAsOf": "2026-12-12T12:15:21.614556+00:00",
       "apprBasis": "live"
+    },
+    {
+      "sym": "C",
+      "company": "Citigroup Inc · NYSE",
+      "category": "Watchlist",
+      "collections": [],
+      "wave": "Wave A completed at the 0.382 Fib ~$105 (drop from $148); Wave B relief bounce next, then Wave C lower",
+      "entry": "Wait: Buy Zone below $93; 200 WMA + 0.618 Fib confluence at ~$80",
+      "summary": "TLI sees Citigroup as the bellwether for where the banking sector goes next. The slide from $148 to the 0.382 Fib near $105 likely completes Wave A, so he expects a Wave B relief bounce followed by a further decline into his Buy Zone below $93, with the 200 WMA and 0.618 Fib lining up around $80. He expects JPM, BAC, WFC, MS and GS to follow a similar path, and calls all of them attractive once they reach their buy zones.",
+      "levels": [
+        {
+          "label": "Wave A high",
+          "value": "$148"
+        },
+        {
+          "label": "0.382 Fib (Wave A low)",
+          "value": "~$105"
+        },
+        {
+          "label": "Buy Zone",
+          "value": "below $93"
+        },
+        {
+          "label": "200 WMA / 0.618 Fib",
+          "value": "~$80"
+        }
+      ],
+      "analyst": "N/A",
+      "analystTarget": "$152.70",
+      "analystSource": "IBKR (rating: screener avg-rating data unavailable 2026-12-13, recheck; target: preview 2026-10-10)",
+      "analystAsOf": "2026-12-13",
+      "target": null,
+      "appr": null,
+      "categoryClass": "badge-watchlist",
+      "waveClass": "wave-top",
+      "analystClass": "analyst-none",
+      "recClass": "rec-wait",
+      "rec": "WAIT",
+      "prevCategory": null,
+      "yfSymbol": "C",
+      "displaySym": "C",
+      "lastUpdated": "2026-12-13T12:03:31.110302+00:00"
     }
   ]
 }
