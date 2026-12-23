@@ -2,10 +2,10 @@
   "meta": {
     "title": "The Long Investor — Asset Recommendations Dashboard",
     "subtitle": "Elliott Wave analysis from TLI emails (last 30 days) · Assets & collections parsed from email subjects ($TICKER - COLLECTION) · Click any ticker for full TLI summary",
-    "analysisDate": "December 22, 2026",
-    "lastUpdated": "2026-12-22T12:15:58.808101+00:00",
+    "analysisDate": "December 23, 2026",
+    "lastUpdated": "2026-12-23T12:15:22.225494+00:00",
     "marketData": {
-      "updatedAt": "2026-12-22T12:15:58.805522+00:00",
+      "updatedAt": "2026-12-23T12:15:22.222988+00:00",
       "assetsUpdatedThisRun": 191,
       "priceSources": {
         "IBKR": 191,
@@ -220,10 +220,10 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 83.23,
+      "livePrice": 85.42,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:19Z",
-      "appr": "+259%",
+      "livePriceAsOf": "2026-12-23T12:05:49Z",
+      "appr": "+250%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -266,12 +266,12 @@
           "value": "~$24"
         }
       ],
-      "livePrice": 38.45,
+      "livePrice": 38.19,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T09:33:59Z",
+      "livePriceAsOf": "2026-12-23T11:57:17Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+33%",
+      "appr": "+34%",
       "apprBasis": "live",
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-correct",
@@ -316,10 +316,10 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 9.89,
+      "livePrice": 8.85,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
-      "appr": "+699%",
+      "livePriceAsOf": "2026-12-23T12:03:11Z",
+      "appr": "+793%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
@@ -362,12 +362,12 @@
           "value": "~$7 / $6"
         }
       ],
-      "livePrice": 7.32,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePrice": 7.4,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+364%",
+      "appr": "+359%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -412,10 +412,10 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 5.65,
+      "livePrice": 5.31,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:51:51Z",
-      "appr": "+1174%",
+      "livePriceAsOf": "2026-12-23T10:04:24Z",
+      "appr": "+1256%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -459,12 +459,12 @@
       "company": "AST SpaceMobile · NASDAQ",
       "analyst": "Hold",
       "analystTarget": "N/A",
-      "livePrice": 31.99,
+      "livePrice": 30.075,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:02Z",
+      "livePriceAsOf": "2026-12-23T11:59:50Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+622%",
+      "appr": "+668%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-top",
@@ -478,53 +478,52 @@
     },
     {
       "sym": "SE",
+      "company": "Sea Limited · NYSE ADR",
       "category": "Buy Zone",
-      "wave": "ABC pullback holding support in Wave 2, defending the 0.786 Fib $70 at the floor of the Buy Zone",
-      "entry": "Clear buy in the low $70s while $70 holds (TLI's first of four Christmas picks); Buy Zone $70-$88",
-      "target": "$331 (Wave 3)",
-      "summary": "TLI named SE the first of four Christmas picks, citing a price below the 200 WMA, roughly 40% revenue growth, solid margins and exposure to fast-growing markets. The 0.786 Fib at $70 is the floor of the Buy Zone and the $88 blue line its top; bulls must hold $70 and push through $88, then reclaim the $96-$98 cluster of the 50 WMA, 200 WMA and 0.618 Fib to start the Bull Case toward $331. A weekly close below $70 would bring the 0.887 Fib at $53 into play, and TLI may add more here if GOOG does not drop below $250.",
+      "collections": [
+        "Top 10",
+        "Top 20"
+      ],
+      "wave": "Wave 2 down to the 0.786 Fib at $70 and bouncing; Wave 3 toward the 1.618 Fib once the 0.618 Fib at $98 is cleared",
+      "entry": "Add while $70 holds (Buy Zone, ~16x forward earnings; TLI Christmas gift)",
+      "target": "$331 (1.618 Fib, Wave 3)",
+      "summary": "SE is around $75.70 and TLI names it one of this year's Christmas gifts: the stock is down more than 60% from its $199 peak even though Q3 revenue grew 43% to $8.6bn and a second $1bn buyback is approved. On the weekly chart Wave 2 reached the 0.786 Fib at $70 and is bouncing. Bulls need to hold $70, reclaim the $88 blue line and then clear the 50/200 WMAs near $94 and the 0.618 Fib at $98 to open the Bull Case toward $331. A break below $70 opens the 0.887 Fib at $53.",
       "levels": [
         {
-          "label": "50/200 WMA + 0.618 Fib",
-          "value": "$96 - $98"
+          "label": "Bull Case trigger (0.618 Fib)",
+          "value": "$98"
         },
         {
-          "label": "Blue line (Buy Zone top)",
+          "label": "50 / 200 WMA",
+          "value": "~$94"
+        },
+        {
+          "label": "Blue line",
           "value": "$88"
         },
         {
-          "label": "0.786 Fib (Buy Zone floor)",
-          "value": "$70"
-        },
-        {
-          "label": "0.887 Fib (Bear Case)",
-          "value": "$53"
+          "label": "Wave 2 support (0.786 Fib) / bear target",
+          "value": "$70 / $53"
         }
       ],
-      "collections": [
-        "Top 10",
-        "Top 20",
-        "Watchlist"
-      ],
-      "company": "Sea Limited · NYSE ADR",
       "analyst": "Buy",
       "analystTarget": "N/A",
+      "livePrice": 76.13,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 75.26,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T10:05:27Z",
-      "appr": "+340%",
+      "appr": "+335%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
-      "waveClass": "wave-correct",
+      "waveClass": "wave-impulse",
       "analystClass": "analyst-buy",
       "recClass": "rec-buy",
       "rec": "BUY",
       "prevCategory": null,
       "yfSymbol": "SE",
       "displaySym": "SE",
-      "lastUpdated": "2026-12-21T12:04:50.747530+00:00"
+      "lastUpdated": "2026-12-23T12:03:34.968073+00:00"
     },
     {
       "sym": "PFE",
@@ -558,9 +557,9 @@
       ],
       "analyst": "Hold",
       "analystTarget": "$28.58",
-      "livePrice": 26.44,
+      "livePrice": 26.39,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:03Z",
+      "livePriceAsOf": "2026-12-23T12:00:08Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-08-04)",
       "analystAsOf": "2026-12-18",
       "appr": "+36%",
@@ -602,7 +601,7 @@
       "collections": [
         "Safe Haven"
       ],
-      "appr": "+332%",
+      "appr": "+328%",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-top",
       "analystClass": "analyst-none",
@@ -612,9 +611,9 @@
       "yfSymbol": "SLV",
       "displaySym": "SLV",
       "lastUpdated": "2026-08-20T16:10:58.938928+00:00",
-      "livePrice": 37.03,
+      "livePrice": 37.37,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:14Z",
+      "livePriceAsOf": "2026-12-23T12:07:17Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "apprBasis": "live"
@@ -653,10 +652,10 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 284.0,
+      "livePrice": 286.49,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:04:28Z",
-      "appr": "+105%",
+      "livePriceAsOf": "2026-12-23T12:04:02Z",
+      "appr": "+103%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -701,10 +700,10 @@
       "analystTarget": "$309.55",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-30)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 269.75,
+      "livePrice": 273.54,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:02:02Z",
-      "appr": "+8%",
+      "livePriceAsOf": "2026-12-23T12:07:44Z",
+      "appr": "+6%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-top",
@@ -749,9 +748,9 @@
       "analystTarget": "$318.85",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-07-30)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 344.36,
+      "livePrice": 342.07,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:00Z",
+      "livePriceAsOf": "2026-12-23T12:05:44Z",
       "appr": "+5%",
       "apprBasis": "live",
       "categoryClass": "badge-at-target",
@@ -798,10 +797,10 @@
       "analystTarget": "$600.05",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-10-28)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 461.31,
+      "livePrice": 458.97,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:04:08Z",
-      "appr": "+50%",
+      "livePriceAsOf": "2026-12-23T12:05:45Z",
+      "appr": "+51%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -842,10 +841,10 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 173.2,
+      "livePrice": 176.07,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T09:45:58Z",
-      "appr": "+7%",
+      "livePriceAsOf": "2026-12-23T10:17:14Z",
+      "appr": "+5%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-top",
@@ -890,10 +889,10 @@
       "analystTarget": "$185.36",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-03)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 202.95,
+      "livePrice": 204.58,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:02:44Z",
-      "appr": "+55%",
+      "livePriceAsOf": "2026-12-23T12:00:57Z",
+      "appr": "+53%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-top",
@@ -933,7 +932,7 @@
           "value": "$110"
         }
       ],
-      "appr": "+75%",
+      "appr": "+72%",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
@@ -943,9 +942,9 @@
       "yfSymbol": "BIDU",
       "displaySym": "BIDU",
       "lastUpdated": "2026-11-03T13:06:14.271393+00:00",
-      "livePrice": 62.75,
+      "livePrice": 63.94,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:01:44Z",
+      "livePriceAsOf": "2026-12-23T09:07:27Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -979,10 +978,10 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 38.55,
+      "livePrice": 39.03,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:47Z",
-      "appr": "+71%",
+      "livePriceAsOf": "2026-12-23T12:06:50Z",
+      "appr": "+69%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-impulse",
@@ -1025,12 +1024,12 @@
       "summary": "CRM fell about 10% to a four-month low near $181 after soft Q4 revenue guidance and a projected slowdown in cRPO growth revived doubts about Agentforce monetisation. TLI sees this as a valid, deeper Wave 2 after the Wave 1 top near $265, aiming to complete at the 0.78 Fib around $172. Once support confirms, the first task is to challenge the 50 WMA at $200 from below; TLI says there are no changes to the plan.",
       "analyst": "Moderate Buy",
       "analystTarget": "$286.79",
-      "livePrice": 156.0,
+      "livePrice": 155.49,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T09:34:07Z",
+      "livePriceAsOf": "2026-12-23T11:34:29Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-12-02)",
       "analystAsOf": "2026-12-18",
-      "appr": "+154%",
+      "appr": "+155%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -1073,12 +1072,12 @@
       "company": "Netflix Inc · NASDAQ",
       "analyst": "Moderate Buy",
       "analystTarget": "$93.68",
-      "livePrice": 63.7,
+      "livePrice": 63.41,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:03:48Z",
+      "livePriceAsOf": "2026-12-23T12:03:35Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-10-20)",
       "analystAsOf": "2026-12-18",
-      "appr": "+117%",
+      "appr": "+118%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -1119,9 +1118,9 @@
       "analystTarget": "$816.02",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-07-30)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 1029.86,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePrice": 1032.19,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "appr": "+13%",
       "apprBasis": "live",
       "categoryClass": "badge-bull-case",
@@ -1167,10 +1166,10 @@
       "analystTarget": "$377.01",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-10-21)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 388.16,
+      "livePrice": 390.25,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:02:21Z",
-      "appr": "+95%",
+      "livePriceAsOf": "2026-12-23T12:01:55Z",
+      "appr": "+94%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
@@ -1208,7 +1207,7 @@
         "Top 20"
       ],
       "target": "$12",
-      "appr": "+346%",
+      "appr": "+341%",
       "analystTarget": "N/A",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -1219,9 +1218,9 @@
       "yfSymbol": "NIO",
       "displaySym": "NIO",
       "lastUpdated": "2026-09-28T13:19:02.923355+00:00",
-      "livePrice": 2.69,
+      "livePrice": 2.72,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:22Z",
+      "livePriceAsOf": "2026-12-23T12:02:35Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -1253,10 +1252,10 @@
       "analystTarget": "$38.27",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-12-17)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 32.42,
+      "livePrice": 32.75,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:03:55Z",
-      "appr": "+147%",
+      "livePriceAsOf": "2026-12-23T12:12:42Z",
+      "appr": "+144%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -1301,10 +1300,10 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 26.54,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T08:00:06Z",
-      "appr": "+160%",
+      "livePrice": 26.39,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
+      "appr": "+161%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -1349,10 +1348,10 @@
       "analystTarget": "N/A",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
-      "livePrice": 45233.25,
+      "livePrice": 47282.75,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:02Z",
-      "appr": "+386%",
+      "livePriceAsOf": "2026-12-23T12:12:44Z",
+      "appr": "+365%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -1395,12 +1394,12 @@
       "company": "PepsiCo Inc · NASDAQ",
       "analyst": "Hold",
       "target": "$273 (1.0 extension, after a break of $197)",
-      "livePrice": 138.67,
+      "livePrice": 139.47,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:26:52Z",
+      "livePriceAsOf": "2026-12-23T10:14:30Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-10-08)",
       "analystAsOf": "2026-12-18",
-      "appr": "+97%",
+      "appr": "+96%",
       "apprBasis": "live",
       "analystTarget": "$151.24",
       "categoryClass": "badge-buy-zone",
@@ -1447,9 +1446,9 @@
       "yfSymbol": "PALL",
       "displaySym": "PALL",
       "lastUpdated": "2026-08-21T16:20:29.170061+00:00",
-      "livePrice": 16.59,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
+      "livePrice": 16.4,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "apprBasis": "unit-mismatch"
@@ -1488,10 +1487,10 @@
       "analystTarget": "$567.27",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-04)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 478.15,
+      "livePrice": 469.78,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:53Z",
-      "appr": "+101%",
+      "livePriceAsOf": "2026-12-23T12:06:59Z",
+      "appr": "+105%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -1532,10 +1531,10 @@
       "analystTarget": "$401.21",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-28)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 437.59,
+      "livePrice": 440.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:01:18Z",
-      "appr": "+11%",
+      "livePriceAsOf": "2026-12-23T12:00:01Z",
+      "appr": "+10%",
       "apprBasis": "live",
       "categoryClass": "badge-at-target",
       "waveClass": "wave-top",
@@ -1583,10 +1582,10 @@
       "analystTarget": "$473.18",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-10-13)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 350.9,
+      "livePrice": 345.24,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:00Z",
-      "appr": "+85%",
+      "livePriceAsOf": "2026-12-23T11:48:40Z",
+      "appr": "+88%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -1629,9 +1628,9 @@
       "company": "Delcath Systems · NASDAQ",
       "analyst": "Buy",
       "analystTarget": "N/A",
-      "livePrice": 20.43,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
+      "livePrice": 20.51,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
       "appr": "+67%",
@@ -1675,7 +1674,7 @@
           "value": "$7.49"
         }
       ],
-      "appr": "+127%",
+      "appr": "+128%",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-buy",
@@ -1685,9 +1684,9 @@
       "yfSymbol": "ZVRA",
       "displaySym": "ZVRA",
       "lastUpdated": "2026-11-07T06:21:08.868299+00:00",
-      "livePrice": 9.71,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePrice": 9.67,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -1696,39 +1695,39 @@
       "sym": "MELI",
       "company": "MercadoLibre Inc · NASDAQ",
       "category": "Buy Zone",
-      "wave": "Corrective pullback testing the 0.618 Fib / lower multi-year channel confluence; below the 200 WMA",
-      "entry": "$1,376-$1,616 Buy Zone: build here and add nearer the $1,376 confluence support once buyers defend it",
-      "target": "$3,373 (1.0 extension); $4,632 (1.618 extension)",
-      "levels": [
-        {
-          "label": "Bull Case reclaim (blue line)",
-          "value": "$2,015"
-        },
-        {
-          "label": "50/200 WMA resistance",
-          "value": "~$1,775"
-        },
-        {
-          "label": "0.5 Fib resistance",
-          "value": "$1,616"
-        },
-        {
-          "label": "0.618 Fib / channel support",
-          "value": "$1,376"
-        }
-      ],
       "collections": [
         "Watchlist"
       ],
-      "summary": "MELI slipped to about $1,420 and is drifting back toward the bottom of the Buy Zone, where the 0.618 Fib meets the lower trendline of its multi-year channel near $1,376. With price under the 200 WMA and the 50 WMA converging around $1,775, both weekly averages plus the 0.5 Fib at $1,616 now act as overhead resistance. Reclaiming $2,015 would restore the Bull Case toward the 1.0 and 1.618 extensions, while losing $1,376 opens the Bear Case. TLI is comfortable accumulating in the Buy Zone and adding closer to $1,376 if it holds.",
+      "wave": "Wave C of an ABC correction from the Wave 5 top has reached the 0.5-0.618 Fib Buy Zone on the lower channel trendline",
+      "entry": "Buy Zone between $1,617 (0.5 Fib) and $1,376 (0.618 Fib); defend $1,376 and the lower trendline, low confirmed on a reclaim of $1,617",
+      "target": "$3,373 (1.0 extension); $4,632 (1.618 extension)",
+      "summary": "MELI is near $1,510, holding inside the Buy Zone after dipping to $1,360 on 16 December as Brazil's new digital tax weighed on the stock. Wave C of the ABC correction has landed between the 0.5 Fib at $1,617 and the 0.618 Fib at $1,376, where buyers stepped in on the lower channel line. Bulls need to defend $1,376, reclaim $1,617 and then get back above the 50/200 WMAs near $1,770 and the $2,015 line to open the Bull Case toward $3,373. A weekly close under $1,376 would hand control to the bears.",
+      "levels": [
+        {
+          "label": "Bull Case line",
+          "value": "$2,015"
+        },
+        {
+          "label": "50 / 200 WMA",
+          "value": "~$1,770"
+        },
+        {
+          "label": "Buy Zone (0.5-0.618 Fib)",
+          "value": "$1,617 - $1,376"
+        },
+        {
+          "label": "16 Dec low",
+          "value": "$1,360"
+        }
+      ],
       "analyst": "Buy",
       "analystTarget": "N/A",
+      "livePrice": 1514.0,
+      "livePriceSource": "IBKR",
+      "livePriceAsOf": "2026-12-23T08:57:31Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 1488.75,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
-      "appr": "+127%",
+      "appr": "+123%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -1738,7 +1737,7 @@
       "prevCategory": null,
       "yfSymbol": "MELI",
       "displaySym": "MELI",
-      "lastUpdated": "2026-12-11T12:03:11.788937+00:00"
+      "lastUpdated": "2026-12-23T12:03:35.008572+00:00"
     },
     {
       "sym": "NVDA",
@@ -1772,12 +1771,12 @@
       "company": "NVIDIA Corp · NASDAQ",
       "analyst": "Buy",
       "analystTarget": "$310.71",
-      "livePrice": 134.36,
+      "livePrice": 135.25,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:47Z",
+      "livePriceAsOf": "2026-12-23T12:07:37Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-11-17)",
       "analystAsOf": "2026-12-18",
-      "appr": "+63%",
+      "appr": "+62%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -1820,12 +1819,12 @@
       "analyst": "Moderate Buy",
       "analystTarget": "$38.45",
       "target": "$84 (1.618 Fib, Wave 3); $122 (2.618 Fib, Wave 5)",
-      "livePrice": 33.45,
+      "livePrice": 33.18,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
+      "livePriceAsOf": "2026-12-23T12:00:00Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-11-03)",
       "analystAsOf": "2026-12-18",
-      "appr": "+151%",
+      "appr": "+153%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
@@ -1869,12 +1868,12 @@
       ],
       "analyst": "Buy",
       "analystTarget": "N/A",
-      "livePrice": 26.41,
+      "livePrice": 27.22,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:01Z",
+      "livePriceAsOf": "2026-12-23T12:12:16Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+157%",
+      "appr": "+150%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -1919,10 +1918,10 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 4.98,
+      "livePrice": 4.69,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:02:42Z",
-      "appr": "+442%",
+      "livePriceAsOf": "2026-12-23T12:10:58Z",
+      "appr": "+476%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-top",
@@ -1965,12 +1964,12 @@
       "company": "Hims & Hers Health · NYSE",
       "analyst": "Hold",
       "analystTarget": "$29.69",
-      "livePrice": 13.2,
+      "livePrice": 13.27,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:00Z",
+      "livePriceAsOf": "2026-12-23T11:57:46Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-08-10)",
       "analystAsOf": "2026-12-18",
-      "appr": "+324%",
+      "appr": "+322%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -2015,10 +2014,10 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 12.92,
+      "livePrice": 13.02,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:09:15Z",
-      "appr": "+341%",
+      "livePriceAsOf": "2026-12-23T12:02:11Z",
+      "appr": "+338%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -2057,7 +2056,7 @@
           "value": "~$4.37"
         }
       ],
-      "appr": "+285%",
+      "appr": "+294%",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
       "analystClass": "analyst-hold",
@@ -2067,9 +2066,9 @@
       "yfSymbol": "OPEN",
       "displaySym": "OPEN",
       "lastUpdated": "2026-11-07T06:21:08.052253+00:00",
-      "livePrice": 1.135,
+      "livePrice": 1.11,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:27Z",
+      "livePriceAsOf": "2026-12-23T12:11:39Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -2105,12 +2104,12 @@
           "value": "$31"
         }
       ],
-      "livePrice": 96.6,
+      "livePrice": 97.95,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:56:59Z",
+      "livePriceAsOf": "2026-12-23T12:00:31Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-07-30)",
       "analystAsOf": "2026-12-18",
-      "appr": "+631%",
+      "appr": "+621%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -2151,12 +2150,12 @@
       "summary": "HYPE is around $61, sitting on the 0.5 Fib late in a corrective Wave C, with the falling 50 DMA and rising 200 DMA converging near $70 and a death cross likely within days. TLI wants the 0.618 Fib at $53 to hold, then a recovery of the ~$70 confluence and a higher low to signal Wave C is done. If that plays out the longer-term targets are $170 and $243; losing $53 exposes the 0.78 Fib at $41. TLI still sees Hyperliquid as a likely long-term winner in a consolidating sector.",
       "analyst": "N/A",
       "analystTarget": "N/A",
-      "livePrice": 65.92,
+      "livePrice": 66.43,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:07:49Z",
+      "livePriceAsOf": "2026-12-23T12:09:09Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
-      "appr": "+158%",
+      "appr": "+156%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -2172,57 +2171,61 @@
       "sym": "CIFR",
       "company": "Cipher Mining Inc · NASDAQ",
       "category": "Buy Zone",
-      "wave": "Wave 2 basing sideways after the ABC correction from the ~$30 June top; Wave 3 expected once confirmed",
-      "entry": "Buy Zone between the 0.887 Fib $4.93 and the 0.78 Fib $7.81 (price ~$6.88); reclaim $7.81 (200 WMA) to confirm",
-      "target": "$53.28 (1.618 ext, Wave 3); $83.17 (2.618 ext, Wave 5)",
-      "analyst": "Buy",
-      "analystTarget": "N/A",
-      "summary": "CIFR traded near $6.88 pre-market, still consolidating in the Buy Zone between $4.93 and $7.81 after an ABC correction from the ~$30 June top ended in November. Last week's 10% drop tracked a bitcoin-miner selloff even as Cipher leans further into data-centre leasing. Price first needs to reclaim $7.81, where the 200 WMA meets the 0.786 Fib, then $12.60, the blue line at $15.50 and the 50 WMA near $16, with Wave 3 targeting $53 once Wave 2 is confirmed.",
       "collections": [
         "Watchlist"
       ],
+      "wave": "ABC correction from the ~$30 Wave 5 top ended in Wave C on the 0.887 Fib at $5; bounce now testing the 200 WMA",
+      "entry": "Keep accumulating in the Buy Zone while $5 holds; a weekly reclaim of $7.85 (0.786 Fib / 200 WMA) signals the next leg",
+      "target": "$53.28 (1.618 ext, Wave 3); $83.17 (2.618 ext, Wave 5)",
+      "summary": "CIFR is around $7.05 pre-market, still in the Buy Zone and below the 200 WMA after a 6.3% drop on Monday as bitcoin slid below $45,000 and several brokers cut targets. The ABC correction from the Wave 5 top near $30 ended with Wave C on the 0.887 Fib at $5, and the bounce has carried price back toward the 200 WMA and 0.786 Fib at $7.85. Bulls need to hold $5, reclaim $7.85, push through $13 and then challenge the 50 WMA near $16. TLI keeps accumulating while $5 holds.",
       "levels": [
         {
-          "label": "Blue line / 50 WMA",
-          "value": "$15.50 / ~$16"
+          "label": "50 WMA",
+          "value": "~$16"
         },
         {
-          "label": "0.618 Fib",
-          "value": "$12.60"
+          "label": "Resistance line",
+          "value": "$13"
         },
         {
-          "label": "0.78 Fib / 200 WMA",
-          "value": "$7.81"
+          "label": "200 WMA / 0.786 Fib",
+          "value": "$7.85"
         },
         {
-          "label": "0.887 Fib",
-          "value": "$4.93"
+          "label": "Wave C low (0.887 Fib)",
+          "value": "$5"
         }
       ],
-      "livePrice": 7.05,
+      "analyst": "Buy",
+      "analystTarget": "N/A",
+      "livePrice": 6.64,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:28Z",
+      "livePriceAsOf": "2026-12-23T12:00:22Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+656%",
+      "appr": "+702%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
-      "waveClass": "wave-impulse",
+      "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
       "recClass": "rec-buy",
       "rec": "BUY",
       "prevCategory": null,
       "yfSymbol": "CIFR",
       "displaySym": "CIFR",
-      "lastUpdated": "2026-12-18T12:04:30.924976+00:00"
+      "lastUpdated": "2026-12-23T12:03:35.352969+00:00"
     },
     {
       "sym": "NBIS",
+      "company": "Nebius Group N.V. · NASDAQ",
       "category": "Buy Zone",
+      "collections": [
+        "Watchlist"
+      ],
       "wave": "Rally off the Wave 2 low at $84 rejected at the 200 MA $106 (1 hour chart); back on the 0.5 Fib $95 inside the Buy Zone, above the rising 50 MA $93",
-      "entry": "Add inside the Buy Zone while the 50 MA at $93 holds (price ~$95.37 PM); a break of the 0.618 Fib $123 opens the Bull Case",
+      "entry": "BUY ALERT @ $94 (buy number 5, 100% allocation reached)",
       "target": "$149 (1.618 Fib, Wave 3); $191 (2.618 Fib, Wave 5)",
-      "summary": "NBIS dropped 6.4% on Monday after Cantor Fitzgerald cut it to Neutral over data center capacity concerns, and is down about 4% pre-market at $95.37 with the chip sell-off. On the hourly chart, the bounce from the $84 Wave 2 low stalled at the 200 MA near $106 and price is back on the 0.5 Fib inside the Buy Zone, just above the rising 50 MA at $93. Bulls want to hold that, flip the 200 MA to support near $102 and break $123 for the Bull Case toward $149 and $191, while a loss of $84 brings $75 back into view.",
+      "summary": "NBIS dropped 6.4% on Monday after Cantor Fitzgerald cut it to Neutral over data center capacity concerns, and is down about 4% pre-market at $95.37 with the chip sell-off. On the hourly chart, the bounce from the $84 Wave 2 low stalled at the 200 MA near $106 and price is back on the 0.5 Fib inside the Buy Zone, just above the rising 50 MA at $93. Bulls want to hold that, flip the 200 MA to support near $102 and break $123 for the Bull Case toward $149 and $191, while a loss of $84 brings $75 back into view. TLI issued a BUY ALERT at $94 on 22 December, the fifth buy, taking the position to 100% allocation.",
       "levels": [
         {
           "label": "Bull Case (0.618 Fib)",
@@ -2241,18 +2244,14 @@
           "value": "$84 / $75"
         }
       ],
-      "collections": [
-        "Watchlist"
-      ],
-      "company": "Nebius Group N.V. · NASDAQ",
       "analyst": "Moderate Buy",
       "analystTarget": "N/A",
-      "livePrice": 95.65,
+      "livePrice": 93.5,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:08Z",
+      "livePriceAsOf": "2026-12-23T12:06:52Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+56%",
+      "appr": "+59%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -2262,7 +2261,7 @@
       "prevCategory": null,
       "yfSymbol": "NBIS",
       "displaySym": "NBIS",
-      "lastUpdated": "2026-12-22T12:02:35.387153+00:00"
+      "lastUpdated": "2026-12-23T12:03:35.091058+00:00"
     },
     {
       "sym": "IREN",
@@ -2291,12 +2290,12 @@
       ],
       "analyst": "Buy",
       "analystTarget": "N/A",
-      "livePrice": 12.95,
+      "livePrice": 12.45,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:04:51Z",
+      "livePriceAsOf": "2026-12-23T12:11:49Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+271%",
+      "appr": "+286%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-top",
@@ -2339,12 +2338,12 @@
           "value": "$800"
         }
       ],
-      "livePrice": 768.78,
+      "livePrice": 771.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:47Z",
+      "livePriceAsOf": "2026-12-23T12:06:28Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-12-17)",
       "analystAsOf": "2026-12-18",
-      "appr": "+139%",
+      "appr": "+138%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -2358,11 +2357,12 @@
     },
     {
       "sym": "SPCX",
+      "company": "SpaceX Corp · NASDAQ",
       "category": "Watchlist",
       "wave": "Correction from the ~$176 October high bottomed at the 0.78 Fib $120; higher high now back above the $147 Bull/Bear line (close $152)",
-      "entry": "Wait for $147 to hold as support on a dip before adding; a slip back below it reopens the 0.618 Fib $132",
+      "entry": "Good entry once $147 holds as support (TLI tweet: looks ready to make the ANT-style move)",
       "target": "$185 (1 Fib)",
-      "summary": "SPCX closed at $152, back above the $147 blue line that separates the Bull Case from the Bear Case, after its correction from the October high near $176 found a low at the 0.78 Fib at $120. That higher high is constructive, and the next step is for $147 to act as support on any dip, opening $176 and the 1 Fib at $185. Falling back under $147 would hand control to the bears and bring $132 into play.",
+      "summary": "SPCX closed at $152, back above the $147 blue line that separates the Bull Case from the Bear Case, after its correction from the October high near $176 found a low at the 0.78 Fib at $120. That higher high is constructive, and the next step is for $147 to act as support on any dip, opening $176 and the 1 Fib at $185. Falling back under $147 would hand control to the bears and bring $132 into play. In a 22 December tweet TLI said SPCX looks like it wants to make the same move ANT made, and that it becomes a good entry once $147 holds.",
       "levels": [
         {
           "label": "1 Fib",
@@ -2381,17 +2381,16 @@
           "value": "$132 / $120"
         }
       ],
-      "collections": [],
-      "company": "SpaceX Corp · NASDAQ",
       "analyst": "Buy",
       "analystTarget": "N/A",
-      "livePrice": 151.95,
+      "livePrice": 152.64,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:10:50Z",
+      "livePriceAsOf": "2026-12-23T12:12:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+22%",
+      "appr": "+21%",
       "apprBasis": "live",
+      "collections": [],
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
@@ -2400,7 +2399,7 @@
       "prevCategory": null,
       "yfSymbol": "SPCX",
       "displaySym": "SPCX",
-      "lastUpdated": "2026-12-19T12:02:49.832401+00:00"
+      "lastUpdated": "2026-12-23T12:03:35.131713+00:00"
     },
     {
       "sym": "NU",
@@ -2431,12 +2430,12 @@
       "company": "Nu Holdings Ltd · NYSE",
       "analyst": "Moderate Buy",
       "analystTarget": "N/A",
-      "livePrice": 12.8,
+      "livePrice": 13.17,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:16:10Z",
+      "livePriceAsOf": "2026-12-23T12:01:02Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+134%",
+      "appr": "+128%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -2450,52 +2449,52 @@
     },
     {
       "sym": "ETH",
+      "company": "Ethereum · Cryptocurrency",
       "category": "Buy Zone",
-      "wave": "Wave 2 has dropped into the Consolidated Buy Zone ($900-$1,500) that launched the last cycle from the 2022 low",
-      "entry": "Inside the Consolidated Buy Zone (~$1,462); TLI holds and stakes, bulls must defend the zone on weekly closes and build a base; below $900 invalidates",
-      "summary": "ETH has slipped to about $1,462, inside the Consolidated Buy Zone between roughly $900 and $1,500 that launched the previous cycle from the 2022 Wave 2 low. Two overlapping 0.786 Fibs at $1,030-$1,036 make this the strongest support on the chart, while the 0.618 Fib at $1,855 and the 50/200 WMA near $2,100/$2,500 sit overhead. A weekly close below $900 would mean a deeper correction, and only a break above $4,865 would confirm Wave 3. TLI is holding and staking, but thinks confidence returns only once security concerns around BTC and ETH are addressed.",
+      "wave": "Building a base at the top of the Consolidated Buy Zone after the Wave 2 decline; Wave 3 on a breakout above $4,865",
+      "entry": "$1,445-$1,450 hold: scale in inside the Consolidated Buy Zone; TLI keeps holding and staking",
+      "target": "$9,180 (1.618 Fib, Wave 3) after a breakout above $4,865",
+      "summary": "ETH is around $1,522 after dipping to the top of the Consolidated Buy Zone at $1,445 and spiking to $1,582 overnight on quantum-security news and a large short squeeze across crypto. Bulls need to hold $1,450, reclaim the 0.618 Fib at $1,855 and then challenge the 50 WMA at $2,100 and 200 WMA near $2,540. A weekly close back under $1,445 would expose the 0.786 Fib at $1,030 near the 2022 Wave 2 low. The bigger picture is unchanged and TLI continues to hold and stake.",
       "levels": [
         {
-          "label": "Wave 3 confirmation",
-          "value": "$4,865"
+          "label": "50 WMA / 200 WMA",
+          "value": "$2,100 / $2,540"
         },
         {
-          "label": "50 / 200 WMA",
-          "value": "~$2,100 / ~$2,500"
-        },
-        {
-          "label": "0.618 Fib (first reclaim)",
+          "label": "0.618 Fib",
           "value": "$1,855"
         },
         {
-          "label": "0.786 Fib confluence / invalidation",
-          "value": "$1,030-$1,036 / $900"
+          "label": "Buy Zone top",
+          "value": "$1,445"
+        },
+        {
+          "label": "0.786 Fib (bear target)",
+          "value": "$1,030"
         }
       ],
+      "analyst": "N/A",
+      "analystTarget": "N/A",
+      "livePrice": 1521.15,
+      "livePriceSource": "IBKR",
+      "livePriceAsOf": "2026-12-23T12:14:04Z",
+      "analystSource": "none",
+      "analystAsOf": "2026-12-19",
+      "appr": "+503%",
+      "apprBasis": "live",
       "collections": [
         "Top 10",
         "Watchlist"
       ],
-      "company": "Ethereum · Cryptocurrency",
-      "analyst": "N/A",
-      "analystTarget": "N/A",
-      "target": "$9,179 (1.618 Fib, Wave 3)",
-      "livePrice": 1468.8,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:01Z",
-      "analystSource": "none",
-      "analystAsOf": "2026-12-19",
-      "appr": "+525%",
-      "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
-      "waveClass": "wave-correct",
+      "waveClass": "wave-impulse",
       "analystClass": "analyst-none",
       "recClass": "rec-wait",
       "rec": "WAIT",
-      "prevCategory": "Watchlist",
+      "prevCategory": null,
       "yfSymbol": "ETH",
       "displaySym": "ETH",
-      "lastUpdated": "2026-12-19T12:02:49.623550+00:00"
+      "lastUpdated": "2026-12-23T12:03:55.462023+00:00"
     },
     {
       "sym": "VICI",
@@ -2530,10 +2529,10 @@
       "analystTarget": "$33.30",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-07-29)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 23.69,
+      "livePrice": 23.78,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:52Z",
-      "appr": "+48%",
+      "livePriceAsOf": "2026-12-23T12:00:00Z",
+      "appr": "+47%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -2576,12 +2575,12 @@
       ],
       "analyst": "Moderate Buy",
       "analystTarget": "$194.38",
-      "livePrice": 82.35,
+      "livePrice": 84.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:04:07Z",
+      "livePriceAsOf": "2026-12-23T12:07:14Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-08-05)",
       "analystAsOf": "2026-12-18",
-      "appr": "+344%",
+      "appr": "+335%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -2597,39 +2596,39 @@
       "sym": "RDDT",
       "company": "Reddit Inc · NYSE",
       "category": "Watchlist",
-      "wave": "Wave C finishing at the 0.78 Fib $90, bouncing to ~$100 pre-market",
-      "entry": "Wait for $90 to hold, $100 to be reclaimed and a higher low to form before confirming the reversal",
-      "target": "$335 (1.0 Fib); $487 (1.618 Fib); first reclaim the 0.618 Fib at $131, then the 50 WMA at $164",
-      "analyst": "Moderate Buy",
-      "analystTarget": "N/A",
-      "summary": "RDDT bounced to about $100 pre-market off the 0.78 Fib at $90, where TLI expects Wave C to end, mirroring the April 2025 low that also held at the 0.78 Fib. Bulls need to hold $90 and reclaim the psychological $100 level, then target the 50 WMA. A break above the 50 WMA at $153 and the channel top near $160 would put it in the Bull Case, but a higher low is still needed to confirm the reversal.",
       "collections": [
         "Watchlist"
       ],
+      "wave": "Wave C bounced from the 0.786 Fib at $90; climbing inside a descending channel toward the 0.618 Fib, Bull Case on a channel break above the 50 WMA",
+      "entry": "Hold $90; wants the 0.618 Fib at $131 reclaimed next before adding conviction",
+      "target": "$335 (1.0 Fib); $487 (1.618 Fib); first reclaim the 0.618 Fib at $131, then the 50 WMA at $164",
+      "summary": "RDDT is near $110 pre-market, pausing after a 5.2% jump on Monday and a roughly 20% rally since 14 December on news that Google data-licensing talks are ongoing. Today's dip looks like a pullback with wider tech weakness. Wave C bounced from the 0.786 Fib at $90 and price is climbing inside the descending channel toward the 0.618 Fib at $131, with the 50 WMA near $151 above. Bulls need to hold $90, reclaim $131 and break $151 and the channel to open the Bull Case; losing $90 puts $65 back in sight.",
       "levels": [
         {
-          "label": "Channel top (Bull Case)",
-          "value": "~$160"
+          "label": "50 WMA / channel top",
+          "value": "~$151"
         },
         {
-          "label": "50 WMA",
-          "value": "$153"
+          "label": "0.618 Fib (next reclaim)",
+          "value": "$131"
         },
         {
-          "label": "Psychological resistance",
-          "value": "$100"
-        },
-        {
-          "label": "0.78 Fib support",
+          "label": "Wave C low (0.786 Fib)",
           "value": "$90"
+        },
+        {
+          "label": "0.887 Fib (bear target)",
+          "value": "$65"
         }
       ],
-      "livePrice": 110.65,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T10:57:47Z",
+      "analyst": "Moderate Buy",
+      "analystTarget": "N/A",
+      "livePrice": 114.23,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+203%",
+      "appr": "+193%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -2639,7 +2638,7 @@
       "prevCategory": null,
       "yfSymbol": "RDDT",
       "displaySym": "RDDT",
-      "lastUpdated": "2026-12-18T12:04:30.836969+00:00"
+      "lastUpdated": "2026-12-23T12:03:35.255863+00:00"
     },
     {
       "sym": "CELH",
@@ -2672,12 +2671,12 @@
       "company": "Celsius Holdings Inc · NASDAQ",
       "analyst": "Buy",
       "analystTarget": "$55.15",
-      "livePrice": 34.05,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:41:05Z",
+      "livePrice": 35.16,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-06)",
       "analystAsOf": "2026-12-18",
-      "appr": "+314%",
+      "appr": "+301%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-top",
@@ -2724,9 +2723,9 @@
       "category": "Watchlist",
       "categoryClass": "badge-watchlist",
       "prevCategory": null,
-      "livePrice": 407.26,
+      "livePrice": 411.34,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T10:19:12Z",
+      "livePriceAsOf": "2026-12-23T10:03:02Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -2755,7 +2754,7 @@
           "value": "$70"
         }
       ],
-      "appr": "+16%",
+      "appr": "+17%",
       "waveClass": "wave-correct",
       "analystClass": "analyst-hold",
       "recClass": "rec-wait",
@@ -2766,60 +2765,60 @@
       "category": "Watchlist",
       "categoryClass": "badge-watchlist",
       "prevCategory": null,
-      "livePrice": 60.25,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:04:13Z",
+      "livePrice": 60.05,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-07-29)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
     },
     {
       "sym": "SEZL",
+      "company": "Sezzle Inc · NASDAQ",
       "category": "Buy Zone",
-      "wave": "Wave C (Wave 2) bottomed on the 0.618 Fib $106 with the 50 WMA; price coiling in a wedge below the $186 Wave 1 high",
-      "entry": "The wedge is the Buy Zone while the lower trend line holds; a weekly close above $186 confirms Wave 3",
-      "target": "$351 (1.618 Fib, Wave 3); $538 Wave 5",
-      "summary": "SEZL sits near $156 after a 4.5% weekly gain, with the corrective Wave C having bottomed on the 0.618 Fib near $106 alongside the 50 WMA. Price is now coiling inside a wedge that TLI treats as the Buy Zone as long as the lower trend line holds. A weekly close above the $186 Wave 1 high would confirm Wave 3 toward the 1.618 Fib at $351, with $538 as the Wave 5 magnet.",
-      "levels": [
-        {
-          "label": "Wave 1 high (confirmation)",
-          "value": "$186"
-        },
-        {
-          "label": "Wave C low (0.618 Fib / 50 WMA)",
-          "value": "$106"
-        },
-        {
-          "label": "Wave 3 target (1.618 Fib)",
-          "value": "$351"
-        },
-        {
-          "label": "Wave 5 target",
-          "value": "$538"
-        }
-      ],
       "collections": [
         "Watchlist"
       ],
-      "company": "Sezzle Inc · NASDAQ",
+      "wave": "Wave C of the ABC pullback held the 0.618 Fib at $106 and the 200 Day MA; price coiling in a triangle above the rising 50 Day MA",
+      "entry": "Hold inside the triangle while the 50 Day MA at $143 holds (adding is understandable); breakout above ~$170",
+      "target": "$236 (1 Fib); $351 (1.618 Fib, Wave 3); $537 (2.618 Fib, Wave 5)",
+      "summary": "SEZL closed Monday at $150 after a 6.4% drop with no company news, but buyers are keeping it above the rising 50 Day MA. Wave C of the ABC pullback held the 0.618 Fib at $106 and the 200 Day MA, and price has since coiled inside a triangle with the 50 Day MA at $143 underneath. Bulls want $143 to hold, a breakout above about $170 and then the $187 high, opening $236, $351 and $537. Losing the triangle and the 200 Day MA near $123, then $106, would bring $72 into view.",
+      "levels": [
+        {
+          "label": "Prior high / triangle top",
+          "value": "$187 / ~$170"
+        },
+        {
+          "label": "50 Day MA",
+          "value": "$143"
+        },
+        {
+          "label": "200 Day MA",
+          "value": "~$123"
+        },
+        {
+          "label": "Wave C low (0.618 Fib)",
+          "value": "$106"
+        }
+      ],
       "analyst": "Moderate Buy",
       "analystTarget": "$163.67",
-      "livePrice": 150.15,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePrice": 148.84,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-08-06)",
       "analystAsOf": "2026-12-18",
-      "appr": "+134%",
+      "appr": "+59%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
       "analystClass": "analyst-mod-buy",
       "recClass": "rec-wait",
       "rec": "WAIT",
-      "prevCategory": "Bull Case",
+      "prevCategory": null,
       "yfSymbol": "SEZL",
       "displaySym": "SEZL",
-      "lastUpdated": "2026-12-05T12:03:36.051586+00:00"
+      "lastUpdated": "2026-12-23T12:03:35.310834+00:00"
     },
     {
       "sym": "RR",
@@ -2856,9 +2855,9 @@
       "yfSymbol": "RR",
       "displaySym": "RR",
       "lastUpdated": "2026-08-26T16:12:38.901826+00:00",
-      "livePrice": 0.715,
+      "livePrice": 0.7194,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:49:39Z",
+      "livePriceAsOf": "2026-12-23T12:13:19Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "unit-mismatch"
@@ -2896,10 +2895,10 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 2.69,
+      "livePrice": 2.72,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:40:32Z",
-      "appr": "+69%",
+      "livePriceAsOf": "2026-12-23T12:07:10Z",
+      "appr": "+67%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -2950,9 +2949,9 @@
       "yfSymbol": "ASTI",
       "displaySym": "ASTI",
       "lastUpdated": "2026-07-22T21:15:00.880072+00:00",
-      "livePrice": 0.7135,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
+      "livePrice": 0.748,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "unit-mismatch"
@@ -2984,10 +2983,10 @@
       "analystTarget": "$117.22",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-10-28)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 99.05,
+      "livePrice": 100.49,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
-      "appr": "+82%",
+      "livePriceAsOf": "2026-12-23T11:52:42Z",
+      "appr": "+79%",
       "apprBasis": "live",
       "categoryClass": "badge-at-target",
       "waveClass": "wave-impulse",
@@ -3024,9 +3023,9 @@
       "company": "AbCellera Biologics Inc · NASDAQ",
       "analyst": "Buy",
       "analystTarget": "N/A",
-      "livePrice": 11.33,
+      "livePrice": 11.31,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:45:17Z",
+      "livePriceAsOf": "2026-12-23T10:52:45Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
       "appr": "+59%",
@@ -3065,7 +3064,7 @@
       ],
       "collections": [],
       "target": "$9.55 (1.618 Fib, Wave 3 target)",
-      "appr": "+836%",
+      "appr": "+866%",
       "analystTarget": "N/A",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
@@ -3076,9 +3075,9 @@
       "yfSymbol": "SIDU",
       "displaySym": "SIDU",
       "lastUpdated": "2026-08-17T16:13:31.556564+00:00",
-      "livePrice": 1.02,
+      "livePrice": 0.989,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:04Z",
+      "livePriceAsOf": "2026-12-23T09:37:41Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3087,97 +3086,97 @@
       "sym": "MP",
       "company": "MP Materials Corp · NYSE",
       "category": "Buy Zone",
-      "wave": "Wave 2 correction from the $100 Wave 1 top forming on the 200 WMA ~$34, near the apex of a falling wedge",
-      "entry": "Sitting on the 200 WMA (~$34) in the Buy Zone; add only after $44 flips to support, lower-risk entry on a 50 WMA ($53) reclaim",
-      "target": "$178 (1.618 Fib, Wave 3); $268 (2.618 Fib, Wave 5)",
-      "summary": "MP gave back a midweek rally to $40 and closed the week 11% lower at $35, after news that the Pentagon will keep allowing purchases of Chinese critical minerals. TLI sees Wave 2 forming right on the 200 WMA near $34 as the falling wedge from the $100 top approaches its apex. Turning the 0.618 Fib at $44 into support would likely confirm the Wave 2 low and open a breakout, while losing the 200 WMA brings the 0.78 Fib at $29 into play; holders can sit tight through the test.",
-      "levels": [
-        {
-          "label": "50 WMA (lower-risk entry)",
-          "value": "$53"
-        },
-        {
-          "label": "0.618 Fib (flip to support)",
-          "value": "$44"
-        },
-        {
-          "label": "200 WMA (Wave 2 support)",
-          "value": "~$34"
-        },
-        {
-          "label": "0.78 Fib (downside risk)",
-          "value": "$29"
-        }
-      ],
       "collections": [
         "Watchlist"
       ],
+      "wave": "ABC Wave 2 correction from the $100 high ended inside a falling wedge on the rising 200 WMA, above the 0.786 Fib; Wave 3 starts on a wedge breakout",
+      "entry": "Hold while the 200 WMA at $34 holds; confirmation is a weekly close above the 0.618 Fib at $44",
+      "target": "$178 (1.618 Fib, Wave 3); Wave 4 supports later at $122 and $105",
+      "summary": "MP is around $42.48 pre-market, strong as the Pentagon ban on Chinese rare-earth magnets approaches and China threatens to retaliate over the chip bill. The ABC correction from $100 stayed inside a falling wedge and put in Wave 2 on the rising 200 WMA at $34, above the 0.786 Fib at $29. Bulls need to clear the 0.618 Fib at $44, break out of the wedge and challenge the 50 WMA at $52, which opens Wave 3 toward $178. TLI is comfortable while the 200 WMA holds and wants a weekly close above $44.",
+      "levels": [
+        {
+          "label": "50 WMA",
+          "value": "$52"
+        },
+        {
+          "label": "Breakout trigger (0.618 Fib)",
+          "value": "$44"
+        },
+        {
+          "label": "200 WMA (Wave 2 low)",
+          "value": "$34"
+        },
+        {
+          "label": "0.786 Fib",
+          "value": "$29"
+        }
+      ],
       "analyst": "Buy",
       "analystTarget": "$77.77",
+      "livePrice": 43.35,
+      "livePriceSource": "IBKR",
+      "livePriceAsOf": "2026-12-23T12:13:41Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-06)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 37.11,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:12:53Z",
-      "appr": "+380%",
+      "appr": "+311%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
-      "waveClass": "wave-correct",
+      "waveClass": "wave-impulse",
       "analystClass": "analyst-buy",
       "recClass": "rec-buy",
       "rec": "BUY",
       "prevCategory": null,
       "yfSymbol": "MP",
       "displaySym": "MP",
-      "lastUpdated": "2026-12-14T12:03:35.200849+00:00"
+      "lastUpdated": "2026-12-23T12:03:34.831458+00:00"
     },
     {
       "sym": "HOOD",
       "company": "Robinhood Markets Inc · NASDAQ",
       "category": "Buy Zone",
-      "wave": "Red Wave C inside the Buy Zone, just above the 0.618 Fib $62 / rising 200 WMA confluence",
-      "entry": "Buy inside the Buy Zone while the 0.618 Fib $62 holds; reclaim of $85 confirms the pullback is complete",
-      "target": "$210 (1 Fib); $302 (1.618 Fib)",
+      "wave": "Bouncing above the 0.618 Fib Buy Zone; Bull Case on a break of the upper trendline after reclaiming $85 and the 50 WMA",
+      "entry": "Buy Zone holding at $63; wants $85 flipped to support next",
+      "target": "$209 (1 Fib); $301 (1.618 Fib)",
+      "summary": "HOOD is holding well above the 0.618 Fib after a 12% jump last Thursday when its national trust bank charter application for crypto custody became public, and the move continued on Monday. Bulls want the $63 Buy Zone to hold, then a reclaim of the $85 line and a test of the 50 WMA near $89. A break of the upper trendline would open the Bull Case toward $209 and $301. Losing $63 and the 200 WMA near $54 would put the 0.786 Fib at $38 in view.",
       "levels": [
         {
-          "label": "Bull Case (downtrend line)",
-          "value": "~$110"
+          "label": "50 WMA",
+          "value": "~$89"
         },
         {
-          "label": "Blue line / 50 WMA",
-          "value": "$85 / ~$90"
+          "label": "Next reclaim",
+          "value": "$85"
         },
         {
-          "label": "0.618 Fib (Buy Zone)",
-          "value": "$62"
+          "label": "Buy Zone (0.618 Fib)",
+          "value": "$63"
         },
         {
-          "label": "200 WMA / 0.78 Fib (risk)",
-          "value": "~$55 / $38"
+          "label": "200 WMA / 0.786 Fib",
+          "value": "$54 / $38"
         }
       ],
+      "analyst": "Buy",
+      "analystTarget": "$121.83",
+      "livePrice": 76.59,
+      "livePriceSource": "IBKR",
+      "livePriceAsOf": "2026-12-23T12:07:52Z",
+      "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-29)",
+      "analystAsOf": "2026-12-18",
+      "appr": "+173%",
+      "apprBasis": "live",
       "collections": [
         "Watchlist"
       ],
-      "summary": "HOOD bounced 7% to $74.35 as bitcoin briefly regained $50,000, then slipped about 2% pre-market as crypto weakened again after the Fed hike; crypto volumes and revenue have driven the slide since September. On the weekly chart, Wave C is inside the Buy Zone just above the 0.618 Fib at $62 and the rising 200 WMA. Bulls must reclaim the $85 blue line and later break the downtrend from the Wave 5 top near $110 to aim at $210 and $302. TLI rates HOOD a buy in the Buy Zone while $62 holds; a weekly close below it exposes ~$55 and then $38.",
-      "analyst": "Buy",
-      "analystTarget": "$121.83",
-      "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-29)",
-      "analystAsOf": "2026-12-18",
-      "livePrice": 74.6,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:04:49Z",
-      "appr": "+182%",
-      "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
-      "waveClass": "wave-correct",
+      "waveClass": "wave-top",
       "analystClass": "analyst-buy",
       "recClass": "rec-buy",
       "rec": "BUY",
-      "prevCategory": "Watchlist",
+      "prevCategory": null,
       "yfSymbol": "HOOD",
       "displaySym": "HOOD",
-      "lastUpdated": "2026-12-11T12:03:03.115076+00:00"
+      "lastUpdated": "2026-12-23T12:03:35.214177+00:00"
     },
     {
       "sym": "GS",
@@ -3208,12 +3207,12 @@
       "collections": [],
       "analyst": "Hold",
       "analystTarget": "$1,121.89",
-      "livePrice": 820.7,
+      "livePrice": 817.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
+      "livePriceAsOf": "2026-12-23T12:13:13Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-10-13)",
       "analystAsOf": "2026-12-18",
-      "appr": "+22%",
+      "appr": "+23%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -3249,7 +3248,7 @@
           "value": "$229"
         }
       ],
-      "appr": "+4%",
+      "appr": "+2%",
       "waveClass": "wave-correct",
       "analystClass": "analyst-mod-buy",
       "recClass": "rec-wait",
@@ -3260,9 +3259,9 @@
       "category": "Watchlist",
       "categoryClass": "badge-watchlist",
       "prevCategory": null,
-      "livePrice": 219.77,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T08:00:06Z",
+      "livePrice": 223.75,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-12-17)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3298,12 +3297,12 @@
       "analyst": "Buy",
       "analystTarget": "$144.39",
       "target": "$315 (1 Fib); $460 (1.618 Fib)",
-      "livePrice": 78.7,
+      "livePrice": 79.31,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:08:06Z",
+      "livePriceAsOf": "2026-12-23T11:49:52Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-22)",
       "analystAsOf": "2026-12-18",
-      "appr": "+300%",
+      "appr": "+297%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -3345,7 +3344,7 @@
           "value": "$230"
         }
       ],
-      "appr": "+31%",
+      "appr": "+32%",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-mod-buy",
       "recClass": "rec-wait",
@@ -3356,9 +3355,9 @@
       "category": "Watchlist",
       "categoryClass": "badge-watchlist",
       "prevCategory": null,
-      "livePrice": 175.68,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:03Z",
+      "livePrice": 173.94,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-10-22)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3387,7 +3386,7 @@
           "value": "€21"
         }
       ],
-      "appr": "+33%",
+      "appr": "+31%",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-hold",
       "recClass": "rec-wait",
@@ -3398,9 +3397,9 @@
       "category": "Buy Zone",
       "categoryClass": "badge-buy-zone",
       "prevCategory": null,
-      "livePrice": 15.835,
+      "livePrice": 15.98,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:22Z",
+      "livePriceAsOf": "2026-12-23T12:12:36Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3438,10 +3437,10 @@
       ],
       "yfSymbol": "BUD",
       "displaySym": "BUD",
-      "livePrice": 75.06,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:08:26Z",
-      "appr": "+120%",
+      "livePrice": 75.34,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
+      "appr": "+119%",
       "apprBasis": "live",
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-impulse",
@@ -3479,7 +3478,7 @@
           "value": "$59"
         }
       ],
-      "appr": "+61%",
+      "appr": "+60%",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-buy",
       "recClass": "rec-wait",
@@ -3490,9 +3489,9 @@
       "category": "Watchlist",
       "categoryClass": "badge-watchlist",
       "prevCategory": null,
-      "livePrice": 36.69,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
+      "livePrice": 36.77,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-06)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3534,9 +3533,9 @@
       "category": "Buy Zone",
       "categoryClass": "badge-buy-zone",
       "prevCategory": null,
-      "livePrice": 160.2,
+      "livePrice": 160.5,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:01Z",
+      "livePriceAsOf": "2026-12-23T09:29:11Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-07-29)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3568,12 +3567,12 @@
       "company": "KKR & Co Inc · NYSE",
       "analyst": "Buy",
       "analystTarget": "$127.31",
-      "livePrice": 93.78,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
+      "livePrice": 92.6,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-30)",
       "analystAsOf": "2026-12-18",
-      "appr": "+253%",
+      "appr": "+257%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-top",
@@ -3613,7 +3612,7 @@
           "value": "$202"
         }
       ],
-      "appr": "+196%",
+      "appr": "+200%",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-mod-buy",
       "recClass": "rec-wait",
@@ -3624,9 +3623,9 @@
       "category": "Watchlist",
       "categoryClass": "badge-watchlist",
       "prevCategory": null,
-      "livePrice": 68.28,
+      "livePrice": 67.32,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:03:40Z",
+      "livePriceAsOf": "2026-12-23T08:39:02Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-08-03)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3659,7 +3658,7 @@
           "value": "$113"
         }
       ],
-      "appr": "+438%",
+      "appr": "+454%",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-mod-buy",
       "recClass": "rec-wait",
@@ -3670,9 +3669,9 @@
       "category": "Watchlist",
       "categoryClass": "badge-watchlist",
       "prevCategory": null,
-      "livePrice": 21.0,
+      "livePrice": 20.38,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:01:03Z",
+      "livePriceAsOf": "2026-12-23T12:10:22Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3701,7 +3700,7 @@
           "value": "Competitive risk - sitting out"
         }
       ],
-      "appr": "+16%",
+      "appr": "+19%",
       "collections": [],
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -3712,9 +3711,9 @@
       "yfSymbol": "DUOL",
       "displaySym": "DUOL",
       "lastUpdated": "2026-08-26T16:12:38.544826+00:00",
-      "livePrice": 177.41,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePrice": 172.66,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-08-05)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3743,7 +3742,7 @@
           "value": "$39 (1.618 Fib)"
         }
       ],
-      "appr": "+123%",
+      "appr": "+126%",
       "collections": [
         "Watchlist"
       ],
@@ -3756,9 +3755,9 @@
       "yfSymbol": "DKNG",
       "displaySym": "DKNG",
       "lastUpdated": "2026-07-21T21:12:10.862366+00:00",
-      "livePrice": 17.45,
+      "livePrice": 17.25,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:02:47Z",
+      "livePriceAsOf": "2026-12-23T10:54:25Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3796,10 +3795,10 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 1339.23,
+      "livePrice": 1341.76,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:04:36Z",
-      "appr": "+89%",
+      "livePriceAsOf": "2026-12-23T12:00:01Z",
+      "appr": "+88%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -3852,9 +3851,9 @@
       "yfSymbol": "PYPL",
       "displaySym": "PYPL",
       "lastUpdated": "2026-11-03T13:06:14.462096+00:00",
-      "livePrice": 55.55,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:03:00Z",
+      "livePrice": 55.62,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-07-28)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3888,9 +3887,9 @@
       "collections": [],
       "analyst": "Moderate Buy",
       "analystTarget": "$159.48",
-      "livePrice": 185.18,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePrice": 184.61,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-08-06)",
       "analystAsOf": "2026-12-18",
       "appr": "+22%",
@@ -3935,7 +3934,7 @@
           "value": "$49 (1.618 Fib)"
         }
       ],
-      "appr": "+123%",
+      "appr": "+125%",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-hold",
       "recClass": "rec-wait",
@@ -3946,9 +3945,9 @@
       "category": "Buy Zone",
       "categoryClass": "badge-buy-zone",
       "prevCategory": null,
-      "livePrice": 21.97,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:51:39Z",
+      "livePrice": 21.76,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-08-04)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -3986,10 +3985,10 @@
       "analystTarget": "$103.01",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-12-03)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 77.94,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:08:26Z",
-      "appr": "+132%",
+      "livePrice": 75.62,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
+      "appr": "+139%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -4027,7 +4026,7 @@
           "value": "$5,600 (200 WMA)"
         }
       ],
-      "appr": "-4%",
+      "appr": "-3%",
       "waveClass": "wave-correct",
       "analystClass": "analyst-none",
       "recClass": "rec-wait",
@@ -4038,9 +4037,9 @@
       "category": "Buy Zone",
       "categoryClass": "badge-buy-zone",
       "prevCategory": null,
-      "livePrice": 5823.0,
+      "livePrice": 5788.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:59:48Z",
+      "livePriceAsOf": "2026-12-23T11:59:02Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "apprBasis": "live"
@@ -4076,12 +4075,12 @@
       "company": "Target Corp · NYSE",
       "analyst": "Hold",
       "analystTarget": "$164.89",
-      "livePrice": 159.19,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePrice": 160.64,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-11-18)",
       "analystAsOf": "2026-12-18",
-      "appr": "+83%",
+      "appr": "+82%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -4126,10 +4125,10 @@
       "analystTarget": "$247.78",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-05)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 175.56,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
-      "appr": "+75%",
+      "livePrice": 174.89,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
+      "appr": "+76%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -4163,7 +4162,7 @@
         "Watchlist"
       ],
       "target": "$4 (Wave 3)",
-      "appr": "+1235%",
+      "appr": "+1279%",
       "analystTarget": "N/A",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -4174,9 +4173,9 @@
       "yfSymbol": "SLNH",
       "displaySym": "SLNH",
       "lastUpdated": "2026-08-18T16:12:59.914758+00:00",
-      "livePrice": 0.2996,
+      "livePrice": 0.29,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:51Z",
+      "livePriceAsOf": "2026-12-23T12:10:16Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -4205,7 +4204,7 @@
           "value": "$138"
         }
       ],
-      "appr": "+53%",
+      "appr": "+50%",
       "collections": [
         "Watchlist"
       ],
@@ -4218,9 +4217,9 @@
       "yfSymbol": "LULU",
       "displaySym": "LULU",
       "lastUpdated": "2026-10-26T13:21:43.256145+00:00",
-      "livePrice": 89.94,
+      "livePrice": 92.2,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
+      "livePriceAsOf": "2026-12-23T12:08:10Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-12-08)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -4249,7 +4248,7 @@
           "value": "$317 (Wave 3)"
         }
       ],
-      "appr": "+171%",
+      "appr": "+172%",
       "waveClass": "wave-correct",
       "analystClass": "analyst-hold",
       "recClass": "rec-wait",
@@ -4260,9 +4259,9 @@
       "category": "Watchlist",
       "categoryClass": "badge-watchlist",
       "prevCategory": null,
-      "livePrice": 116.81,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePrice": 116.67,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-10-20)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -4291,7 +4290,7 @@
           "value": "Wave 3 → 4"
         }
       ],
-      "appr": "+8%",
+      "appr": "+7%",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-none",
       "recClass": "rec-wait",
@@ -4302,9 +4301,9 @@
       "category": "Watchlist",
       "categoryClass": "badge-watchlist",
       "prevCategory": null,
-      "livePrice": 73.4,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
+      "livePrice": 73.7,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "apprBasis": "live"
@@ -4333,7 +4332,7 @@
           "value": "$101 (Wave 3)"
         }
       ],
-      "appr": "+98%",
+      "appr": "+97%",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-mod-buy",
       "recClass": "rec-wait",
@@ -4344,9 +4343,9 @@
       "category": "Watchlist",
       "categoryClass": "badge-watchlist",
       "prevCategory": null,
-      "livePrice": 51.06,
+      "livePrice": 51.2,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T09:22:14Z",
+      "livePriceAsOf": "2026-12-23T12:02:01Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-07-23)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -4375,7 +4374,7 @@
           "value": "$251 (50 WMA)"
         }
       ],
-      "appr": "+75%",
+      "appr": "+80%",
       "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
       "recClass": "rec-wait",
@@ -4386,9 +4385,9 @@
       "category": "Watchlist",
       "categoryClass": "badge-watchlist",
       "prevCategory": null,
-      "livePrice": 143.27,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
+      "livePrice": 139.39,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-12-08)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -4413,9 +4412,9 @@
       "target": "$8 (1.618 Fib, Wave 3)",
       "analyst": "N/A",
       "analystTarget": "N/A",
-      "livePrice": 32.38,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:15:55Z",
+      "livePrice": 32.54,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "appr": "-75%",
@@ -4468,9 +4467,9 @@
       "category": "At Target / Invalidated",
       "categoryClass": "badge-at-target",
       "prevCategory": null,
-      "livePrice": 279.3,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T10:53:15Z",
+      "livePrice": 278.02,
+      "livePriceSource": "IBKR (prior close)",
+      "livePriceAsOf": "2026-12-22T21:00:00Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-11-19)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -4479,38 +4478,34 @@
       "sym": "QQQ",
       "company": "Invesco QQQ Trust · NASDAQ",
       "category": "Watchlist",
-      "wave": "Wave 5 topped near $750; dominant count is a Wave B bounce off the 0.236 Fib $620 before another leg lower",
-      "entry": "Cautious on bounces into $685 - $703; Bull Case only above $729. Real Buy Zone $532 - $460 below the $540 line (200 WMA ~$510)",
-      "target": "$731.78 (2 Fib, bull case line); aggregate holdings target ~$917",
-      "summary": "QQQ rose almost 2% to $656, sitting on the lower edge of its rising channel just below the 50 WMA near $666, with the 0.236 Fib at $620 holding for five weeks. TLI treats this as a likely Wave B bounce after a Wave 5 top near $750 and could see a rally into January, but says the chart does not confirm a reversal. A break above $729 would confirm the Bull Case toward $795, while a weekly close below $620 hands control to bears. He would happily start a position if QQQ reaches the $532-$460 Buy Zone in 2027.",
-      "levels": [
-        {
-          "label": "Bull Case trigger",
-          "value": "$729"
-        },
-        {
-          "label": "Wave B bounce zone (0.5 - 0.618 Fib)",
-          "value": "$685 - $703"
-        },
-        {
-          "label": "0.236 Fib (floor)",
-          "value": "$620"
-        },
-        {
-          "label": "Buy Zone (200 WMA ~$510)",
-          "value": "$532 - $460"
-        }
-      ],
       "collections": [
         "Top 20"
       ],
+      "wave": "3-wave Wave B bounce into the confluence of the 50 and 200 Day MAs, the 0.5 Fib and the channel bottom; Wave C remains the dominant count",
+      "entry": "Watch closely: a rejection here activates Wave C; needs to break $701 and reach $727 to escape the structure",
+      "target": "$731.78 (2 Fib, bull case line); aggregate holdings target ~$917",
+      "summary": "QQQ has delivered the 3-wave bounce TLI flagged in the weekend review, straight into a strong confluence of the 50 and 200 Day MAs, the 0.5 Fib Wave B resistance and the bottom of the channel. A rejection here would mean Wave C is active, which has always been the dominant count, and a lower low would point to a difficult six months. Price needs to break $701 and push to $727 to have a chance of breaking out of the structure. TLI is watching very closely.",
+      "levels": [
+        {
+          "label": "Breakout confirmation",
+          "value": "$727"
+        },
+        {
+          "label": "First hurdle",
+          "value": "$701"
+        },
+        {
+          "label": "Wave B resistance",
+          "value": "50/200 Day MA + 0.5 Fib"
+        }
+      ],
       "analyst": "N/A",
       "analystTarget": "N/A",
-      "analystSource": "none",
-      "analystAsOf": "2026-12-19",
       "livePrice": 669.65,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:06Z",
+      "livePriceAsOf": "2026-12-23T12:13:19Z",
+      "analystSource": "none",
+      "analystAsOf": "2026-12-19",
       "appr": "+9%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
@@ -4521,7 +4516,7 @@
       "prevCategory": null,
       "yfSymbol": "QQQ",
       "displaySym": "QQQ",
-      "lastUpdated": "2026-12-21T12:04:50.700477+00:00"
+      "lastUpdated": "2026-12-23T12:03:34.918594+00:00"
     },
     {
       "sym": "SPY",
@@ -4556,9 +4551,9 @@
       "analystTarget": "N/A",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
-      "livePrice": 729.07,
+      "livePrice": 730.2,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:04:04Z",
+      "livePriceAsOf": "2026-12-23T12:13:14Z",
       "appr": "+14%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
@@ -4604,10 +4599,10 @@
       "analystTarget": "$114.77",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-07-28)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 112.34,
+      "livePrice": 113.2,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
-      "appr": "+39%",
+      "livePriceAsOf": "2026-12-23T12:11:36Z",
+      "appr": "+38%",
       "apprBasis": "live",
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-impulse",
@@ -4647,12 +4642,12 @@
           "value": "$444"
         }
       ],
-      "livePrice": 727.8,
+      "livePrice": 733.65,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:01:58Z",
+      "livePriceAsOf": "2026-12-23T11:38:37Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-01-28)",
       "analystAsOf": "2026-12-18",
-      "appr": "+32%",
+      "appr": "+31%",
       "apprBasis": "live",
       "collections": [],
       "categoryClass": "badge-watchlist",
@@ -4691,7 +4686,7 @@
         "Watchlist"
       ],
       "target": "$42 (if $23 breaks)",
-      "appr": "+743%",
+      "appr": "+771%",
       "analystTarget": "$21.75",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
@@ -4702,9 +4697,9 @@
       "yfSymbol": "CLSK",
       "displaySym": "CLSK",
       "lastUpdated": "2026-09-28T13:19:01.449470+00:00",
-      "livePrice": 4.98,
+      "livePrice": 4.82,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:11Z",
+      "livePriceAsOf": "2026-12-23T12:07:26Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-11-24)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -4750,9 +4745,9 @@
       "yfSymbol": "RBLX",
       "displaySym": "RBLX",
       "lastUpdated": "2026-07-17T21:13:32.752142+00:00",
-      "livePrice": 77.25,
+      "livePrice": 74.9,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:47:10Z",
+      "livePriceAsOf": "2026-12-23T12:04:59Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-07-30)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -4782,12 +4777,12 @@
       "collections": [],
       "analyst": "Moderate Buy",
       "analystTarget": "N/A",
-      "livePrice": 52.65,
+      "livePrice": 52.5,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:07:34Z",
+      "livePriceAsOf": "2026-12-23T11:51:12Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+489%",
+      "appr": "+490%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -4830,9 +4825,9 @@
       "yfSymbol": "AEHR",
       "displaySym": "AEHR",
       "lastUpdated": "2026-07-20T19:15:14.970724+00:00",
-      "livePrice": 53.6,
+      "livePrice": 52.3,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:38:07Z",
+      "livePriceAsOf": "2026-12-23T10:19:20Z",
       "analystSource": "IBKR (rating: avg <1.5; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -4868,12 +4863,12 @@
       ],
       "analyst": "Hold",
       "analystTarget": "$102.92",
-      "livePrice": 57.02,
+      "livePrice": 56.23,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:02:41Z",
+      "livePriceAsOf": "2026-12-23T12:08:53Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-07-23)",
       "analystAsOf": "2026-12-18",
-      "appr": "+195%",
+      "appr": "+199%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -4920,9 +4915,9 @@
       "yfSymbol": "ACHR",
       "displaySym": "ACHR",
       "lastUpdated": "2026-08-14T16:22:02.496882+00:00",
-      "livePrice": 2.95,
+      "livePrice": 2.89,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:00Z",
+      "livePriceAsOf": "2026-12-23T12:08:16Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -4957,12 +4952,12 @@
       ],
       "company": "Amgen Inc · NASDAQ",
       "analyst": "Hold",
-      "livePrice": 475.4,
+      "livePrice": 466.96,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:02Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-08-04)",
       "analystAsOf": "2026-12-18",
-      "appr": "+27%",
+      "appr": "+30%",
       "apprBasis": "live",
       "analystTarget": "$364.06",
       "categoryClass": "badge-bull-case",
@@ -4999,7 +4994,7 @@
           "value": "$805 (Wave 5)"
         }
       ],
-      "appr": "+22%",
+      "appr": "+20%",
       "collections": [],
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-impulse",
@@ -5010,9 +5005,9 @@
       "yfSymbol": "MA",
       "displaySym": "MA",
       "lastUpdated": "2026-08-28T16:10:04.389871+00:00",
-      "livePrice": 658.99,
+      "livePrice": 669.88,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-30)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -5037,9 +5032,9 @@
       "target": "$6,688–$8,433 (0.618–1.0 Fib, Wave 5)",
       "analyst": "N/A",
       "analystTarget": "N/A",
-      "livePrice": 329.02,
+      "livePrice": 329.87,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:04:34Z",
+      "livePriceAsOf": "2026-12-23T12:09:18Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "appr": null,
@@ -5081,12 +5076,12 @@
         }
       ],
       "target": "$281 (1.618 Fib, next impulse); $190 (1 Fib) first",
-      "livePrice": 59.19,
+      "livePrice": 56.44,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:13Z",
+      "livePriceAsOf": "2026-12-23T12:05:45Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+375%",
+      "appr": "+398%",
       "apprBasis": "live",
       "collections": [
         "Watchlist"
@@ -5125,9 +5120,9 @@
         }
       ],
       "target": "$200 (wedge breakout / psychological resistance)",
-      "livePrice": 118.11,
+      "livePrice": 118.13,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:12Z",
+      "livePriceAsOf": "2026-12-23T12:08:53Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-12-14)",
       "analystAsOf": "2026-12-18",
       "appr": "+69%",
@@ -5173,10 +5168,10 @@
       "analystTarget": "$95.76",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-08-19)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 104.33,
+      "livePrice": 103.51,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
-      "appr": "+74%",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
+      "appr": "+76%",
       "apprBasis": "live",
       "collections": [
         "Watchlist"
@@ -5220,7 +5215,7 @@
           "value": "~4.1% yield"
         }
       ],
-      "appr": "+140%",
+      "appr": "+143%",
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-correct",
       "analystClass": "analyst-hold",
@@ -5230,9 +5225,9 @@
       "yfSymbol": "DOW",
       "displaySym": "DOW",
       "lastUpdated": "2026-07-24T21:19:27.422251+00:00",
-      "livePrice": 26.25,
+      "livePrice": 25.94,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:03Z",
+      "livePriceAsOf": "2026-12-23T11:59:19Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-10-22)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -5269,12 +5264,12 @@
       ],
       "analyst": "Hold",
       "analystTarget": "$24.59",
-      "livePrice": 23.85,
+      "livePrice": 23.64,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:21Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-08-05)",
       "analystAsOf": "2026-12-18",
-      "appr": "+46%",
+      "appr": "+48%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-impulse",
@@ -5317,9 +5312,9 @@
       "yfSymbol": "NESN",
       "displaySym": "NESN",
       "lastUpdated": "2026-07-24T21:19:28.604806+00:00",
-      "livePrice": 85.95,
+      "livePrice": 86.505,
       "livePriceSource": "IBKR (daily bar)",
-      "livePriceAsOf": "2026-12-22T12:10:00Z",
+      "livePriceAsOf": "2026-12-23T08:00:00Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -5363,9 +5358,9 @@
       "yfSymbol": "AML",
       "displaySym": "AML",
       "lastUpdated": "2026-07-24T21:19:57.302141+00:00",
-      "livePrice": 32.36,
+      "livePrice": 32.62,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:53:25Z",
+      "livePriceAsOf": "2026-12-23T11:44:08Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -5409,60 +5404,60 @@
       "yfSymbol": "BRK.B",
       "displaySym": "BRK.B",
       "lastUpdated": "2026-07-28T21:19:05.648866+00:00",
-      "livePrice": 583.6,
+      "livePrice": 586.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:02:24Z",
+      "livePriceAsOf": "2026-12-23T12:01:25Z",
       "analystSource": "IBKR (rating: not rated; target: preview 2026-02-28)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "entry"
     },
     {
       "sym": "DELL",
+      "company": "Dell Technologies Inc · NYSE",
       "category": "Buy Zone",
       "collections": [
         "Watchlist"
       ],
-      "wave": "Wave C appears complete at the 0.618 Fib $268 after the Wave 5 top at $595",
-      "entry": "Buy Zone holding above the 50 WMA $334 / 0.5 Fib $330; members may add here",
+      "wave": "ABC correction from the $595 Wave 5 top into the Buy Zone; bounce off the confluence of the 0.5 Fib $331 and rising 50 WMA $330",
+      "entry": "Buy Zone holding above the 50 WMA at $330; Bull Case on a break and hold above the 0.382 Fib at $393",
       "target": "$674 and $896 (long-term Bull Case targets)",
-      "summary": "TLI believes DELL completed Wave C at the 0.618 Fib near $268, after a 44% ABC decline from the $595 Wave 5 top, and price is holding above the 50 WMA at $334 and 0.5 Fib at $330. Monday's drop came from an AI hardware sell-off despite raised guidance and a record AI backlog. A reclaim of $392 would return DELL to the Bull Case, while a weekly close below $268 opens the Bear Case. It isn't his first pick in the sector, but he expects members to add here.",
+      "summary": "DELL is about $346 pre-market, up more than 7% this week after bouncing off the rising 50 WMA at $330. The ABC correction from the $595 Wave 5 top dropped straight into the Buy Zone, and buyers defended the confluence of the 0.5 Fib at $331 and the 50 WMA. Bulls want to hold $330 and flip $393 to support to enter the Bull Case. Losing the 50 WMA and the 0.618 Fib at $269 would open $180 and the 200 WMA at $160.",
       "levels": [
         {
-          "label": "0.618 Fib (Bear Case below)",
-          "value": "$268"
+          "label": "Bull Case trigger (0.382 Fib)",
+          "value": "$393"
         },
         {
-          "label": "0.5 Fib / 50 WMA",
-          "value": "$330 / $334"
+          "label": "Buy Zone support (0.5 Fib / 50 WMA)",
+          "value": "$331 / $330"
         },
         {
-          "label": "Bull Case trigger",
-          "value": "$392"
+          "label": "0.618 Fib (bear trigger)",
+          "value": "$269"
         },
         {
-          "label": "Bull Case targets",
-          "value": "$674 / $896"
+          "label": "200 WMA",
+          "value": "$160"
         }
       ],
-      "company": "Dell Technologies Inc · NYSE",
       "analyst": "Moderate Buy",
       "analystTarget": "$573.20",
+      "livePrice": 348.5,
+      "livePriceSource": "IBKR",
+      "livePriceAsOf": "2026-12-23T10:53:50Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-11-24)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 337.2,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:08:58Z",
-      "appr": "+100%",
+      "appr": "+93%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
-      "waveClass": "wave-top",
+      "waveClass": "wave-correct",
       "analystClass": "analyst-mod-buy",
       "recClass": "rec-wait",
       "rec": "WAIT",
       "prevCategory": null,
       "yfSymbol": "DELL",
       "displaySym": "DELL",
-      "lastUpdated": "2026-12-09T12:02:04.301307+00:00"
+      "lastUpdated": "2026-12-23T12:03:34.715760+00:00"
     },
     {
       "sym": "KO",
@@ -5491,60 +5486,60 @@
       "yfSymbol": "KO",
       "displaySym": "KO",
       "lastUpdated": "2026-07-28T21:19:05.911870+00:00",
-      "livePrice": 94.09,
+      "livePrice": 93.4,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:07:16Z",
+      "livePriceAsOf": "2026-12-23T12:02:07Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-07-28)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
     },
     {
       "sym": "SNDK",
+      "company": "Sandisk Corp · NASDAQ",
       "category": "Buy Zone",
-      "wave": "ABC pullback from the Wave 1 top at the 0.65 Fib $105 back onto the 0.5 Fib $87, at the top of the Buy Zone (down to the 0.618 Fib $82)",
-      "entry": "Add inside the Buy Zone while $82 holds (price ~$86 PM); reclaiming $105 and the 50 Day MA ~$120 opens the Bull Case",
-      "target": "$185 (2.618 Fib, Wave 5)",
-      "summary": "SNDK is about 5% lower pre-market at $86, leading memory names down on the China export bill amid reports of Beijing weighing countermeasures, with a Wells Fargo $100 target and softer NAND prices also weighing. The ABC pullback from the $105 Wave 1 top has reached the 0.5 Fib at $87, with the Buy Zone extending to the 0.618 Fib at $82. Bulls need to hold that zone, retake $105 and then the 50 Day MA near $120 for the Bull Case, with Wave 3 at $146 and Wave 5 at $185, while a break of $82 brings the Bear Case into play.",
-      "levels": [
-        {
-          "label": "50 Day MA (Bull Case)",
-          "value": "~$120"
-        },
-        {
-          "label": "Wave 1 high (0.65 Fib)",
-          "value": "$105"
-        },
-        {
-          "label": "0.5 Fib / 0.618 Fib (Buy Zone)",
-          "value": "$87 / $82"
-        },
-        {
-          "label": "Wave 3 target",
-          "value": "$146"
-        }
-      ],
       "collections": [
         "Watchlist"
       ],
-      "company": "Sandisk Corp · NASDAQ",
+      "wave": "Subwave 2 pullback inside Wave 3: Wave 2 bottomed at the 0.786 Fib $65 on the lower channel line, 5-wave rally to the 0.65 Fib $105, now back in the 0.5-0.618 Fib Buy Zone",
+      "entry": "Buy Zone between $87 (0.5 Fib) and $82 (0.618 Fib); hold $82",
+      "target": "$146 (1.618 Fib, Wave 3); $185 (2.618 Fib, Wave 5)",
+      "summary": "SNDK is about $86.58 pre-market, back inside the Buy Zone after a 6% drop as memory stocks were hit by the China chip-export selloff and Micron's warning on NAND demand. TLI says the structure is intact: Wave 2 bottomed at $65, a 5-wave rally reached $105, and this is Subwave 2 into the $87-$82 zone. Holding $82 opens the 50 Day MA at $117, the 200 Day MA at $162 and the Wave 3 and Wave 5 targets at $146 and $185; losing $82 brings $65 back into play. TLI is very bullish here.",
+      "levels": [
+        {
+          "label": "50 Day MA / 200 Day MA",
+          "value": "$117 / $162"
+        },
+        {
+          "label": "Subwave 1 high (0.65 Fib)",
+          "value": "$105"
+        },
+        {
+          "label": "Buy Zone (0.5-0.618 Fib)",
+          "value": "$87 - $82"
+        },
+        {
+          "label": "Wave 2 low (0.786 Fib)",
+          "value": "$65"
+        }
+      ],
       "analyst": "Buy",
       "analystTarget": "N/A",
-      "livePrice": 87.04,
+      "livePrice": 85.92,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:05Z",
+      "livePriceAsOf": "2026-12-23T12:09:48Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+113%",
+      "appr": "+70%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
-      "waveClass": "wave-correct",
+      "waveClass": "wave-impulse",
       "analystClass": "analyst-buy",
       "recClass": "rec-buy",
       "rec": "BUY",
       "prevCategory": null,
       "yfSymbol": "SNDK",
       "displaySym": "SNDK",
-      "lastUpdated": "2026-12-22T12:02:35.545754+00:00"
+      "lastUpdated": "2026-12-23T12:03:34.771815+00:00"
     },
     {
       "sym": "GIS",
@@ -5569,7 +5564,7 @@
         }
       ],
       "target": "$46 (COVID low) → $54 (200 Monthly MA)",
-      "appr": "+50%",
+      "appr": "+51%",
       "analystTarget": "$36.42",
       "collections": [
         "Watchlist",
@@ -5584,9 +5579,9 @@
       "yfSymbol": "GIS",
       "displaySym": "GIS",
       "lastUpdated": "2026-08-21T16:20:29.023942+00:00",
-      "livePrice": 30.6,
+      "livePrice": 30.46,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:03:30Z",
+      "livePriceAsOf": "2026-12-23T12:00:00Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-12-17)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -5624,9 +5619,9 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 615.84,
+      "livePrice": 618.72,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:13:11Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "appr": "+37%",
       "apprBasis": "live",
       "categoryClass": "badge-bull-case",
@@ -5663,7 +5658,7 @@
           "value": "Higher low"
         }
       ],
-      "appr": "+103%",
+      "appr": "+101%",
       "collections": [],
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -5674,9 +5669,9 @@
       "yfSymbol": "ADBE",
       "displaySym": "ADBE",
       "lastUpdated": "2026-08-28T16:10:04.427600+00:00",
-      "livePrice": 204.0,
+      "livePrice": 206.4,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T10:44:22Z",
+      "livePriceAsOf": "2026-12-23T11:59:50Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-12-09)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -5711,7 +5706,7 @@
           "value": "Wave 5 in progress"
         }
       ],
-      "appr": "+75%",
+      "appr": "+76%",
       "analystTarget": "$98.80",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-top",
@@ -5722,9 +5717,9 @@
       "yfSymbol": "WFC",
       "displaySym": "WFC",
       "lastUpdated": "2026-08-14T16:22:02.495343+00:00",
-      "livePrice": 78.76,
+      "livePrice": 78.3,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:40:23Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-10-13)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -5757,7 +5752,7 @@
           "value": "$19.85"
         }
       ],
-      "appr": "+118%",
+      "appr": "+119%",
       "analystTarget": "$15.33",
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-top",
@@ -5768,9 +5763,9 @@
       "yfSymbol": "PATH",
       "displaySym": "PATH",
       "lastUpdated": "2026-08-14T16:22:02.495394+00:00",
-      "livePrice": 9.1,
+      "livePrice": 9.06,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T10:58:42Z",
+      "livePriceAsOf": "2026-12-23T11:05:11Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-12-03)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -5805,7 +5800,7 @@
           "value": "$36 channel, $41.58 blue line"
         }
       ],
-      "appr": "+34%",
+      "appr": "+31%",
       "analystTarget": "$26.93",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
@@ -5816,9 +5811,9 @@
       "yfSymbol": "HPQ",
       "displaySym": "HPQ",
       "lastUpdated": "2026-08-14T16:22:02.495927+00:00",
-      "livePrice": 31.0,
+      "livePrice": 31.78,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:00Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-11-24)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -5857,7 +5852,7 @@
           "value": "$200 (1.618 Fib)"
         }
       ],
-      "appr": "+180%",
+      "appr": "+169%",
       "analystTarget": "N/A",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-impulse",
@@ -5868,9 +5863,9 @@
       "yfSymbol": "REMX",
       "displaySym": "REMX",
       "lastUpdated": "2026-08-14T16:22:02.496651+00:00",
-      "livePrice": 45.7,
+      "livePrice": 47.61,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T08:00:06Z",
+      "livePriceAsOf": "2026-12-23T12:00:00Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "apprBasis": "live"
@@ -5905,9 +5900,9 @@
       "company": "AppLovin Corp · NASDAQ",
       "analyst": "Buy",
       "target": "$679 (1.618 Fib, Wave 3)",
-      "livePrice": 497.2,
+      "livePrice": 496.76,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:09:37Z",
+      "livePriceAsOf": "2026-12-23T12:00:01Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-05)",
       "analystAsOf": "2026-12-18",
       "appr": "+37%",
@@ -5943,7 +5938,7 @@
           "value": "$398"
         }
       ],
-      "appr": "+36%",
+      "appr": "+35%",
       "analystTarget": "$328.34",
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-impulse",
@@ -5954,9 +5949,9 @@
       "yfSymbol": "SNOW",
       "displaySym": "SNOW",
       "lastUpdated": "2026-08-14T16:22:02.496939+00:00",
-      "livePrice": 292.69,
+      "livePrice": 294.21,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:02:20Z",
+      "livePriceAsOf": "2026-12-23T12:00:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-09-02)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -5990,12 +5985,12 @@
       "analyst": "Moderate Buy",
       "analystTarget": "N/A",
       "target": "$583 (Wave 5)",
-      "livePrice": 390.18,
+      "livePrice": 387.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:02Z",
+      "livePriceAsOf": "2026-12-23T11:40:16Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+49%",
+      "appr": "+51%",
       "apprBasis": "live",
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-impulse",
@@ -6031,7 +6026,7 @@
           "value": "$657"
         }
       ],
-      "appr": "+43%",
+      "appr": "+42%",
       "analystTarget": "$394.87",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
@@ -6042,9 +6037,9 @@
       "yfSymbol": "CPAY",
       "displaySym": "CPAY",
       "lastUpdated": "2026-08-14T16:22:02.497067+00:00",
-      "livePrice": 459.6,
+      "livePrice": 464.1,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T09:25:28Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-05)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -6077,7 +6072,7 @@
         }
       ],
       "collections": [],
-      "appr": "+89%",
+      "appr": "+86%",
       "analystTarget": "$70.01",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -6088,9 +6083,9 @@
       "yfSymbol": "GXO",
       "displaySym": "GXO",
       "lastUpdated": "2026-08-17T16:13:30.675607+00:00",
-      "livePrice": 56.15,
+      "livePrice": 56.9,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-04)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -6123,7 +6118,7 @@
         }
       ],
       "collections": [],
-      "appr": "+85%",
+      "appr": "+88%",
       "analystTarget": "N/A",
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-correct",
@@ -6134,9 +6129,9 @@
       "yfSymbol": "TEAM",
       "displaySym": "TEAM",
       "lastUpdated": "2026-08-17T16:13:31.665021+00:00",
-      "livePrice": 129.55,
+      "livePrice": 127.43,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:08:26Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -6180,9 +6175,9 @@
       "yfSymbol": "WMT",
       "displaySym": "WMT",
       "lastUpdated": "2026-08-17T16:13:31.927951+00:00",
-      "livePrice": 123.61,
+      "livePrice": 123.39,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:56:44Z",
+      "livePriceAsOf": "2026-12-23T12:06:54Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-11-19)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -6217,7 +6212,7 @@
       "collections": [
         "Watchlist"
       ],
-      "appr": "+285%",
+      "appr": "+328%",
       "analystTarget": "N/A",
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-top",
@@ -6228,9 +6223,9 @@
       "yfSymbol": "MRAM",
       "displaySym": "MRAM",
       "lastUpdated": "2026-09-28T13:19:02.623627+00:00",
-      "livePrice": 13.38,
+      "livePrice": 12.02,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:00Z",
+      "livePriceAsOf": "2026-12-23T12:03:03Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -6258,7 +6253,7 @@
           "value": "$15–$15.50 (200 WMA)"
         }
       ],
-      "appr": "+60%",
+      "appr": "+58%",
       "analystTarget": "N/A",
       "collections": [],
       "categoryClass": "badge-bull-case",
@@ -6270,9 +6265,9 @@
       "yfSymbol": "OWL",
       "displaySym": "OWL",
       "lastUpdated": "2026-08-18T16:13:00.029161+00:00",
-      "livePrice": 9.4,
+      "livePrice": 9.5,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T09:09:34Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -6312,9 +6307,9 @@
       "yfSymbol": "TMDX",
       "displaySym": "TMDX",
       "lastUpdated": "2026-08-19T16:10:29.279836+00:00",
-      "livePrice": 95.54,
+      "livePrice": 96.42,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:08:26Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-08-04)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -6348,12 +6343,12 @@
       "collections": [],
       "analyst": "Buy",
       "analystTarget": "$298.60",
-      "livePrice": 58.41,
+      "livePrice": 61.97,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:12:11Z",
+      "livePriceAsOf": "2026-12-23T12:10:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-30)",
       "analystAsOf": "2026-12-18",
-      "appr": "+112%",
+      "appr": "+100%",
       "apprBasis": "live",
       "categoryClass": "badge-at-target",
       "waveClass": "wave-correct",
@@ -6389,7 +6384,7 @@
           "value": "$28 (50 WMA / wedge)"
         }
       ],
-      "appr": "+122%",
+      "appr": "+118%",
       "collections": [],
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -6400,9 +6395,9 @@
       "yfSymbol": "BMNR",
       "displaySym": "BMNR",
       "lastUpdated": "2026-08-28T16:10:04.807958+00:00",
-      "livePrice": 12.59,
+      "livePrice": 12.84,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:08:56Z",
+      "livePriceAsOf": "2026-12-23T12:07:15Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -6442,9 +6437,9 @@
       "yfSymbol": "ELF",
       "displaySym": "ELF",
       "lastUpdated": "2026-08-26T16:12:38.591040+00:00",
-      "livePrice": 101.29,
+      "livePrice": 96.75,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
+      "livePriceAsOf": "2026-12-23T12:00:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-05)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -6475,7 +6470,7 @@
       "collections": [
         "Watchlist"
       ],
-      "appr": "+171%",
+      "appr": "+175%",
       "analystTarget": "$92.32",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
@@ -6486,9 +6481,9 @@
       "yfSymbol": "CAVA",
       "displaySym": "CAVA",
       "lastUpdated": "2026-08-21T16:20:29.459675+00:00",
-      "livePrice": 54.99,
+      "livePrice": 54.22,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:08:26Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-08-11)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -6524,9 +6519,9 @@
       "yfSymbol": "TTD",
       "displaySym": "TTD",
       "lastUpdated": "2026-08-26T16:12:39.082209+00:00",
-      "livePrice": 15.2,
+      "livePrice": 15.44,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:48:18Z",
+      "livePriceAsOf": "2026-12-23T12:09:21Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-08-06)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -6562,9 +6557,9 @@
       "yfSymbol": "WDC",
       "displaySym": "WDC",
       "lastUpdated": "2026-08-26T16:12:39.128889+00:00",
-      "livePrice": 347.06,
+      "livePrice": 347.52,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
+      "livePriceAsOf": "2026-12-23T12:02:57Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-10-22)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -6600,9 +6595,9 @@
       "yfSymbol": "XLV",
       "displaySym": "XLV",
       "lastUpdated": "2026-08-26T16:12:39.173769+00:00",
-      "livePrice": 180.02,
+      "livePrice": 179.1,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:02:38Z",
+      "livePriceAsOf": "2026-12-23T10:15:01Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "apprBasis": "live"
@@ -6633,7 +6628,7 @@
       "collections": [
         "Safe Haven"
       ],
-      "appr": "+92%",
+      "appr": "+91%",
       "analystTarget": "N/A",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -6644,9 +6639,9 @@
       "yfSymbol": "PALLADIUM",
       "displaySym": "PALLADIUM",
       "lastUpdated": "2026-09-28T13:19:03.258948+00:00",
-      "livePrice": 904.5,
+      "livePrice": 909.5,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:57:25Z",
+      "livePriceAsOf": "2026-12-23T12:00:00Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "apprBasis": "live"
@@ -6675,7 +6670,7 @@
           "value": "$42, then $46 (Bull Case line)"
         }
       ],
-      "appr": "+49%",
+      "appr": "+46%",
       "collections": [],
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
@@ -6686,9 +6681,9 @@
       "yfSymbol": "FXI",
       "displaySym": "FXI",
       "lastUpdated": "2026-08-28T16:10:04.322148+00:00",
-      "livePrice": 30.96,
+      "livePrice": 31.48,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:33:12Z",
+      "livePriceAsOf": "2026-12-23T09:20:21Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "apprBasis": "live"
@@ -6717,7 +6712,7 @@
           "value": "$160"
         }
       ],
-      "appr": "+83%",
+      "appr": "+82%",
       "collections": [],
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-correct",
@@ -6728,9 +6723,9 @@
       "yfSymbol": "ZM",
       "displaySym": "ZM",
       "lastUpdated": "2026-08-28T16:10:04.357378+00:00",
-      "livePrice": 87.58,
+      "livePrice": 87.83,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:25:40Z",
+      "livePriceAsOf": "2026-12-23T12:10:21Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -6770,10 +6765,10 @@
       "analystTarget": "N/A",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
-      "livePrice": 41.0575,
+      "livePrice": 41.384,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
-      "appr": "+290%",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
+      "appr": "+287%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -6822,9 +6817,9 @@
       "yfSymbol": "EWZ",
       "displaySym": "EWZ",
       "lastUpdated": "2026-10-26T13:21:42.840826+00:00",
-      "livePrice": 29.86,
+      "livePrice": 30.05,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:05:59Z",
+      "livePriceAsOf": "2026-12-23T11:02:20Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "apprBasis": null
@@ -6866,9 +6861,9 @@
       "yfSymbol": "MCD",
       "displaySym": "MCD",
       "lastUpdated": "2026-09-28T13:19:02.453959+00:00",
-      "livePrice": 284.22,
+      "livePrice": 285.15,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T10:09:29Z",
+      "livePriceAsOf": "2026-12-23T10:05:12Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-05-07)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -6904,12 +6899,12 @@
       "company": "McCormick & Company · NYSE",
       "analyst": "Moderate Buy",
       "analystTarget": "$59.81",
-      "livePrice": 46.1,
+      "livePrice": 46.62,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T10:49:44Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-10-01)",
       "analystAsOf": "2026-12-18",
-      "appr": "+117%",
+      "appr": "+115%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -6932,12 +6927,12 @@
       "analyst": "N/A",
       "analystTarget": "N/A",
       "target": "$526.32 (1.618 Fib, Wave 3 target)",
-      "livePrice": 57.28,
+      "livePrice": 59.12,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:04Z",
+      "livePriceAsOf": "2026-12-23T12:14:02Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
-      "appr": "+819%",
+      "appr": "+790%",
       "apprBasis": "live",
       "levels": [
         {
@@ -6998,12 +6993,12 @@
           "value": "$139"
         }
       ],
-      "livePrice": 198.86,
+      "livePrice": 204.56,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:02:41Z",
+      "livePriceAsOf": "2026-12-23T12:05:59Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+142%",
+      "appr": "+135%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-top",
@@ -7046,12 +7041,12 @@
       ],
       "analyst": "Buy",
       "analystTarget": "$225.30",
-      "livePrice": 151.25,
+      "livePrice": 152.83,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-04)",
       "analystAsOf": "2026-12-18",
-      "appr": "+118%",
+      "appr": "+116%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -7087,7 +7082,7 @@
           "value": "$34"
         }
       ],
-      "appr": "+174%",
+      "appr": "+163%",
       "collections": [],
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
@@ -7098,9 +7093,9 @@
       "yfSymbol": "CLF",
       "displaySym": "CLF",
       "lastUpdated": "2026-10-26T13:21:42.445198+00:00",
-      "livePrice": 12.42,
+      "livePrice": 12.92,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:11Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-10-19)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -7140,9 +7135,9 @@
       "yfSymbol": "CMG",
       "displaySym": "CMG",
       "lastUpdated": "2026-10-26T13:21:42.507011+00:00",
-      "livePrice": 36.08,
+      "livePrice": 36.81,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-07-29)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -7175,7 +7170,7 @@
           "value": "$37"
         }
       ],
-      "appr": "+145%",
+      "appr": "+138%",
       "collections": [],
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-impulse",
@@ -7186,9 +7181,9 @@
       "yfSymbol": "LYFT",
       "displaySym": "LYFT",
       "lastUpdated": "2026-10-26T13:21:43.322977+00:00",
-      "livePrice": 15.1,
+      "livePrice": 15.56,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:10Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-08-06)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -7224,12 +7219,12 @@
       "company": "Uber Technologies · NYSE",
       "analyst": "Buy",
       "analystTarget": "$104.82",
-      "livePrice": 60.64,
+      "livePrice": 61.48,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:01Z",
+      "livePriceAsOf": "2026-12-23T11:52:13Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-05)",
       "analystAsOf": "2026-12-18",
-      "appr": "+68%",
+      "appr": "+66%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -7272,7 +7267,7 @@
       "collections": [
         "India ETF"
       ],
-      "appr": "+6%",
+      "appr": "+5%",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
       "analystClass": "analyst-none",
@@ -7282,9 +7277,9 @@
       "yfSymbol": "INDA",
       "displaySym": "INDA",
       "lastUpdated": "2026-11-03T13:02:55.438907+00:00",
-      "livePrice": 52.09,
+      "livePrice": 52.29,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T09:38:47Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "none",
       "analystAsOf": "2026-12-19",
       "apprBasis": "live"
@@ -7320,12 +7315,12 @@
       "company": "LVMH Moet Hennessy Louis Vuitton",
       "analyst": "Moderate Buy",
       "analystTarget": "N/A",
-      "livePrice": 395.3,
+      "livePrice": 392.5,
       "livePriceSource": "IBKR (LVMUY ADR x5)",
-      "livePriceAsOf": "2026-12-22T12:06:32Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+138%",
+      "appr": "+139%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -7366,7 +7361,7 @@
           "value": "$13.56"
         }
       ],
-      "appr": "+60%",
+      "appr": "+57%",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-top",
       "analystClass": "analyst-buy",
@@ -7376,9 +7371,9 @@
       "yfSymbol": "LINC",
       "displaySym": "LINC",
       "lastUpdated": "2026-11-07T06:21:07.975212+00:00",
-      "livePrice": 26.61,
+      "livePrice": 27.03,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:08:26Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
       "apprBasis": "live"
@@ -7414,12 +7409,12 @@
         }
       ],
       "target": "$327 (1.618 Fib, Wave 3); $395 if measured as cycle Wave 1-2",
-      "livePrice": 145.85,
+      "livePrice": 148.22,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:07:46Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-07)",
       "analystAsOf": "2026-12-18",
-      "appr": "+124%",
+      "appr": "+121%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -7461,12 +7456,12 @@
       "company": "Onto Innovation · NYSE",
       "analyst": "Buy",
       "target": "$643 (1.618 Fib); $457 (1 Fib)",
-      "livePrice": 175.0,
+      "livePrice": 167.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:01Z",
+      "livePriceAsOf": "2026-12-23T08:00:06Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-06)",
       "analystAsOf": "2026-12-18",
-      "appr": "+267%",
+      "appr": "+285%",
       "apprBasis": "live",
       "analystTarget": "$351.38",
       "categoryClass": "badge-buy-zone",
@@ -7508,9 +7503,9 @@
       "collections": [],
       "analyst": "Buy",
       "analystTarget": "$506.48",
-      "livePrice": 383.56,
+      "livePrice": 386.39,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:04:50Z",
+      "livePriceAsOf": "2026-12-23T12:11:11Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-12-09)",
       "analystAsOf": "2026-12-18",
       "appr": null,
@@ -7527,49 +7522,49 @@
     },
     {
       "sym": "TSM",
+      "company": "Taiwan Semiconductor Manufacturing ADR · NYSE",
       "category": "Watchlist",
-      "wave": "Wave A low tagged the 0.38 Fib $317; Wave B relief rally underway (~$352) toward $403-$423 before Wave C",
-      "entry": "Patient plan: wait for Wave C into the Buy Zone $265-$212, ideally the rising 200 WMA ~$220. Wave B bounce is optional for traders",
-      "summary": "TSM bounced to about $352 after this week's low tagged the 0.38 Fib at $317 almost exactly, which TLI reads as the Wave A low. He expects a Wave B relief rally toward $403-$423, with the 50 WMA near $390 in the way, before Wave C brings the real opportunity in the $265-$212 Buy Zone around the rising 200 WMA. Some members may trade the bounce, and if Wave B pushes through its resistance a return to the highs near $490 is possible; TLI prefers to wait for Wave C.",
+      "wave": "Wave B bounce after Wave A dropped to the 0.382 Fib at $317; Wave 5 rising wedge topped near $490, Wave C expected into the Buy Zone",
+      "entry": "$265-$212 Buy Zone (0.5-0.618 Fib, rising 200 WMA at $223) once Wave B finishes; don't chase the bounce",
+      "target": "$541 (4.618 Fib) on a break above the $490 Wave 5 top",
+      "summary": "TSM is around $340 pre-market after losing the 50 WMA at $393 and finding buyers at the 0.382 Fib near $317, a classic Wave A target. TLI reads the current move as a Wave B bounce into resistance between the 50 WMA at $393 and the 0.618 Fib at $423. A rejection there would set up Wave C into the Buy Zone between $265 and $212, where the 200 WMA sits at $223. Bulls need the 50 WMA back as support; only a break above $490 opens $541.",
       "levels": [
         {
-          "label": "Prior high (Bull Case flip)",
-          "value": "$490"
+          "label": "Wave B resistance (50 WMA-0.618 Fib)",
+          "value": "$393 - $423"
         },
         {
-          "label": "Wave B ceiling (0.5-0.618)",
-          "value": "$403 - $423"
-        },
-        {
-          "label": "Wave A low / 0.38 Fib",
+          "label": "Wave A low (0.382 Fib)",
           "value": "$317"
         },
         {
-          "label": "Buy Zone / 200 WMA",
-          "value": "$265 - $212 / ~$220"
+          "label": "Buy Zone (0.5-0.618 Fib)",
+          "value": "$265 - $212"
+        },
+        {
+          "label": "200 WMA",
+          "value": "$223"
         }
       ],
-      "collections": [],
-      "company": "Taiwan Semiconductor Manufacturing ADR · NYSE",
       "analyst": "Buy",
       "analystTarget": "N/A",
-      "target": "Not specified by TLI",
-      "livePrice": 342.0,
+      "livePrice": 340.79,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:07:16Z",
+      "livePriceAsOf": "2026-12-23T12:13:14Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": null,
-      "apprBasis": null,
+      "appr": "+59%",
+      "apprBasis": "live",
+      "collections": [],
       "categoryClass": "badge-watchlist",
-      "waveClass": "wave-correct",
+      "waveClass": "wave-top",
       "analystClass": "analyst-buy",
       "recClass": "rec-wait",
       "rec": "WAIT",
       "prevCategory": null,
       "yfSymbol": "TSM",
       "displaySym": "TSM",
-      "lastUpdated": "2026-12-19T12:02:49.752828+00:00"
+      "lastUpdated": "2026-12-23T12:03:55.382164+00:00"
     },
     {
       "sym": "TJX",
@@ -7600,9 +7595,9 @@
       "analyst": "Buy",
       "analystTarget": "$167.24",
       "target": null,
-      "livePrice": 136.33,
+      "livePrice": 137.51,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-11-18)",
       "analystAsOf": "2026-12-18",
       "appr": null,
@@ -7648,9 +7643,9 @@
       "yfSymbol": "CRH",
       "displaySym": "CRH",
       "lastUpdated": "2026-11-16T12:04:23.884480+00:00",
-      "livePrice": 87.12,
+      "livePrice": 86.36,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-30)",
       "analystAsOf": "2026-12-18",
       "apprBasis": null
@@ -7684,12 +7679,12 @@
       "company": "Palo Alto Networks · NASDAQ",
       "analyst": "Buy",
       "analystTarget": "$401.69",
-      "livePrice": 489.11,
+      "livePrice": 497.5,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:46Z",
+      "livePriceAsOf": "2026-12-23T12:13:53Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-11-15)",
       "analystAsOf": "2026-12-19",
-      "appr": "+4%",
+      "appr": "+2%",
       "apprBasis": "live",
       "categoryClass": "badge-at-target",
       "waveClass": "wave-correct",
@@ -7741,10 +7736,10 @@
       "rec": "WAIT",
       "prevCategory": null,
       "lastUpdated": "2026-11-18T12:05:22.181471+00:00",
-      "livePrice": 330.28,
+      "livePrice": 332.56,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:54Z",
-      "analystAsOf": "2026-12-15",
+      "livePriceAsOf": "2026-12-23T12:08:39Z",
+      "analystAsOf": "2026-12-23",
       "apprBasis": null
     },
     {
@@ -7777,9 +7772,9 @@
       "analystTarget": "N/A",
       "analystSource": "none",
       "analystAsOf": "2026-12-20",
-      "livePrice": 266.77,
+      "livePrice": 266.27,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:12:42Z",
+      "livePriceAsOf": "2026-12-23T12:13:14Z",
       "appr": "+21%",
       "apprBasis": "live",
       "collections": [],
@@ -7818,9 +7813,9 @@
       "summary": "CRWD has climbed back to the 3.618 Fib at $265, the same level that rejected it in November, after several brokers raised targets on post-quantum security demand, but it slipped pre-market after a high-profile short was disclosed. TLI's preferred count is that a rejection here forms a double top and a Wave B, followed by a Wave C down; holding above $265 would instead keep Wave 5 alive. TLI says not to buy at these levels and to wait for the Buy Zone near the 0.38 Fib and 50 WMA around $180.",
       "analyst": "Moderate Buy",
       "analystTarget": "$207.04",
-      "livePrice": 252.7,
+      "livePrice": 256.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:02:07Z",
+      "livePriceAsOf": "2026-12-23T11:46:50Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-08-26)",
       "analystAsOf": "2026-12-17",
       "appr": null,
@@ -7839,36 +7834,36 @@
       "sym": "KOSPI",
       "company": "KOSPI Index · KRX",
       "category": "Watchlist",
-      "wave": "Standard ABC pullback after rejection at the upper trendline, back into the 0.5-0.618 Fib support zone",
-      "entry": "Wait for confirmation: support holding at the 0.618 Fib 5,007, or a breakout above the 5,453 confluence",
-      "target": "6,759 (1.618 Fib); 7,840 (2.618 Fib) over 6-9 months",
+      "wave": "ABC correction from the 9,406 Wave 5 top inside a descending wedge; Wave C bottomed at the 0.618 Fib 4,521 in late November, smaller ABC pullback held 5,010-4,835",
+      "entry": "Wait for a daily close above the 0.5 Fib at 5,454; support 5,010-4,835",
+      "target": "6,613 (1.618 Fib); 7,703 (2.618 Fib); 200 Day MA ~6,483",
+      "summary": "KOSPI closed at 5,173 (-2.21%) on 22 December, giving back most of Monday's gain as SK hynix and Samsung fell after the US House passed tighter AI-chip export controls. The index is testing the upper wedge line and the 50 Day MA near 5,321 after its smaller pullback held between 5,010 and 4,835. Clearing the 0.5 Fib at 5,454 opens the Bull Case toward the 200 Day MA near 6,483, then 6,613 and 7,703; losing 4,835 brings 4,521 back into play. TLI wants a daily close above 5,454 before trusting a breakout.",
       "levels": [
         {
-          "label": "Resistance (0.5 Fib / trendline / 50 DMA)",
-          "value": "5,453"
+          "label": "Bull Case trigger (0.5 Fib)",
+          "value": "5,454"
         },
         {
-          "label": "0.5 Fib support",
-          "value": "5,135"
+          "label": "50 Day MA / upper trendline",
+          "value": "~5,321"
         },
         {
-          "label": "0.618 Fib support",
-          "value": "5,007"
+          "label": "Support (0.618-0.786 Fib)",
+          "value": "5,010 - 4,835"
         },
         {
-          "label": "Downside risk (0.618 Fib, Wave C low)",
-          "value": "4,520"
+          "label": "Wave C low (0.618 Fib)",
+          "value": "4,521"
         }
       ],
-      "collections": [],
-      "summary": "KOSPI fell 5.4% to 5,064 as AI data-center financing fears hit Korean chipmakers, after the prior day's push was turned back at the upper trendline. TLI reads this as a routine ABC pullback into the 0.5-0.618 Fib support band at 5,135-5,007 and wants that zone to hold, noting the same pattern on SNDK, NBIS and BE. A weekly close above the 5,453 confluence would open the Bull Case toward 6,759 and 7,840, while a break of 5,007 exposes 4,520. TLI is waiting for either confirmation before acting.",
       "analyst": "N/A",
       "analystTarget": "N/A",
-      "analystSource": "none",
-      "analystAsOf": "2026-12-17",
       "livePriceSource": "none",
       "livePriceAsOf": "2026-12-02T12:30:00Z",
-      "appr": "+1093589%",
+      "analystSource": "none",
+      "analystAsOf": "2026-12-17",
+      "appr": "+1322500%",
+      "collections": [],
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
       "analystClass": "analyst-none",
@@ -7877,7 +7872,7 @@
       "prevCategory": null,
       "yfSymbol": "KOSPI",
       "displaySym": "KOSPI",
-      "lastUpdated": "2026-12-11T12:03:03.165296+00:00",
+      "lastUpdated": "2026-12-23T12:03:35.172131+00:00",
       "apprBasis": "entry"
     },
     {
@@ -7910,12 +7905,12 @@
       ],
       "company": "Marvell Technology · NASDAQ",
       "analyst": "Buy",
-      "livePrice": 163.99,
+      "livePrice": 159.5,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:07:16Z",
+      "livePriceAsOf": "2026-12-23T12:10:52Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-12-01)",
       "analystAsOf": "2026-12-17",
-      "appr": "+153%",
+      "appr": "+160%",
       "apprBasis": "live",
       "analystTarget": "$300.80",
       "categoryClass": "badge-buy-zone",
@@ -7965,9 +7960,9 @@
       "yfSymbol": "NI225",
       "displaySym": "NI225",
       "lastUpdated": "2026-11-23T12:06:12.879859+00:00",
-      "livePrice": 60530.0,
+      "livePrice": 60510.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:54:43Z",
+      "livePriceAsOf": "2026-12-23T11:52:24Z",
       "apprBasis": null
     },
     {
@@ -8011,9 +8006,9 @@
       "yfSymbol": "NTRA",
       "displaySym": "NTRA",
       "lastUpdated": "2026-11-23T12:06:12.928871+00:00",
-      "livePrice": 325.06,
+      "livePrice": 315.41,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePriceAsOf": "2026-12-23T12:00:00Z",
       "apprBasis": null
     },
     {
@@ -8047,9 +8042,9 @@
       "analystTarget": "N/A",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: no preview)",
       "analystAsOf": "2026-12-19",
-      "livePrice": 4305.3,
+      "livePrice": 4472.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:46:04Z",
+      "livePriceAsOf": "2026-12-23T11:53:59Z",
       "appr": "+2332%",
       "apprBasis": "entry",
       "categoryClass": "badge-buy-zone",
@@ -8065,48 +8060,48 @@
     {
       "sym": "ANT",
       "company": "ANT · NASDAQ (recent IPO)",
-      "category": "Bull Case",
-      "wave": "Wave C pushed above the 0.618 Fib $144 and tagged $156, just short of the 1 Fib $164, on the Nasdaq 100 inclusion front run",
-      "entry": "Do not chase on index-inclusion day (~$151 PM); buy a pullback that holds $119 - $115 (0.5 Fib / blue Bull Case line). Below $115 returns it to the Bear Case",
+      "category": "Watchlist",
+      "wave": "Rejected higher and lost the 0.618 Fib at $143, forming a lower high; a lower low below $136 would confirm a downtrend toward the Fib supports",
+      "entry": "Not a buy here; wait for the $115 blue line (or $108 / $93 / $74) to be defended",
       "target": "$197 (1.618 Fib); $164 (1 Fib)",
-      "summary": "ANT closed at a record $155 on Friday after a 12.8% jump as traders front ran its Nasdaq 100 inclusion, and it is slightly lower pre-market as the index buying is now done. Wave C cleared the 0.618 Fib at $144 and nearly reached the 1 Fib at $164. TLI expects a cool-off and would rather buy a pullback that holds the $119-$115 area, with $144 and the rising 50 MA near $129 as intermediate support. Losing $115 would put it back in the Bear Case toward $108 and $93.",
+      "summary": "ANT fell almost 4% after being rejected on the way up and has already slipped below the 0.618 Fib at $143, leaving a lower high on the chart. A lower low under the prior day's $136 would confirm the downtrend, with the main target at the $115 blue line. Bulls would then need to defend $115 or the lower supports at $108, $93 and $74. TLI says ANT is not a buy at this point.",
       "levels": [
         {
-          "label": "1 Fib",
-          "value": "$164"
+          "label": "Lost support (0.618 Fib)",
+          "value": "$143"
         },
         {
-          "label": "0.618 Fib (first support)",
-          "value": "$144"
+          "label": "Lower-low trigger",
+          "value": "$136"
         },
         {
-          "label": "50 MA (rising)",
-          "value": "~$129"
+          "label": "Main target (blue line)",
+          "value": "$115"
         },
         {
-          "label": "0.5 Fib / Bull Case line",
-          "value": "$119 / $115"
+          "label": "Deeper supports",
+          "value": "$108 / $93 / $74"
         }
       ],
-      "collections": [],
       "analyst": "Buy",
       "analystTarget": "N/A",
+      "livePrice": 140.75,
+      "livePriceSource": "IBKR",
+      "livePriceAsOf": "2026-12-23T12:13:14Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: no preview)",
       "analystAsOf": "2026-12-19",
-      "livePrice": 144.9,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:07:56Z",
-      "appr": "+36%",
+      "appr": "+40%",
       "apprBasis": "live",
-      "categoryClass": "badge-bull-case",
+      "collections": [],
+      "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
       "recClass": "rec-wait",
       "rec": "WAIT",
-      "prevCategory": null,
+      "prevCategory": "Bull Case",
       "yfSymbol": "ANT",
       "displaySym": "ANT",
-      "lastUpdated": "2026-12-21T12:04:49.940330+00:00"
+      "lastUpdated": "2026-12-23T12:03:35.050234+00:00"
     },
     {
       "sym": "JPM",
@@ -8136,9 +8131,9 @@
         }
       ],
       "target": "$256 (0.38 Fib Buy Zone, downside)",
-      "livePrice": 307.9,
+      "livePrice": 308.32,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:07:23Z",
+      "livePriceAsOf": "2026-12-23T09:53:42Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-10-10)",
       "analystAsOf": "2026-12-19",
       "appr": "-17%",
@@ -8182,9 +8177,9 @@
       "company": "Costco Wholesale · NASDAQ",
       "analyst": "Moderate Buy",
       "analystTarget": "$1,098.33",
-      "livePrice": 1045.0,
+      "livePrice": 1047.7,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:01Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-12-10)",
       "analystAsOf": "2026-12-17",
       "appr": "+15%",
@@ -8229,7 +8224,7 @@
       "analyst": "Buy",
       "analystTarget": "$416.53",
       "target": "$410 (TLI valuation target)",
-      "appr": "+42%",
+      "appr": "+41%",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
@@ -8239,9 +8234,9 @@
       "yfSymbol": "GOOGL",
       "displaySym": "GOOGL",
       "lastUpdated": "2026-12-03T12:03:32.130276+00:00",
-      "livePrice": 288.15,
+      "livePrice": 290.95,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:04:00Z",
+      "livePriceAsOf": "2026-12-23T12:10:00Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-19)",
       "analystAsOf": "2026-12-19",
       "apprBasis": "live"
@@ -8275,7 +8270,7 @@
       "collections": [],
       "analyst": "Moderate Buy",
       "analystTarget": "$170.54",
-      "appr": "+37%",
+      "appr": "+35%",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-mod-buy",
@@ -8285,12 +8280,12 @@
       "yfSymbol": "ANF",
       "displaySym": "ANF",
       "lastUpdated": "2026-12-05T12:03:35.922769+00:00",
-      "livePrice": 179.52,
+      "livePrice": 182.85,
       "livePriceSource": "IBKR",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-11-24)",
-      "livePriceAsOf": "2026-12-22T12:08:26Z",
+      "livePriceAsOf": "2026-12-23T10:56:23Z",
       "apprBasis": "live",
-      "analystAsOf": "2026-12-15"
+      "analystAsOf": "2026-12-23"
     },
     {
       "sym": "GNRC",
@@ -8323,7 +8318,7 @@
       ],
       "analyst": "Buy",
       "analystTarget": "$288.65",
-      "appr": "+125%",
+      "appr": "+132%",
       "categoryClass": "badge-bull-case",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-buy",
@@ -8333,12 +8328,12 @@
       "yfSymbol": "GNRC",
       "displaySym": "GNRC",
       "lastUpdated": "2026-12-05T12:03:36.192129+00:00",
-      "livePrice": 228.43,
+      "livePrice": 221.53,
       "livePriceSource": "IBKR",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-29)",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "apprBasis": "live",
-      "analystAsOf": "2026-12-15"
+      "analystAsOf": "2026-12-23"
     },
     {
       "sym": "FE",
@@ -8369,7 +8364,7 @@
       "collections": [],
       "analyst": "Moderate Buy",
       "analystTarget": "$50.57",
-      "appr": "+65%",
+      "appr": "+64%",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-impulse",
       "analystClass": "analyst-mod-buy",
@@ -8379,9 +8374,9 @@
       "yfSymbol": "FE",
       "displaySym": "FE",
       "lastUpdated": "2026-12-08T12:02:53.685192+00:00",
-      "livePrice": 44.9,
+      "livePrice": 45.09,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-10-27)",
       "analystAsOf": "2026-12-16",
       "apprBasis": "live"
@@ -8390,47 +8385,47 @@
       "sym": "IBKR",
       "company": "Interactive Brokers Group · NASDAQ",
       "category": "Watchlist",
-      "wave": "ABC correction after Wave 5 topped at $98; Wave A still unfolding",
-      "entry": "Not buying above the Buy Zone; want the 200 WMA $48 / 0.5 Fib $51 confluence to hold before adding",
-      "target": "$98 (prior Wave 5 high)",
-      "summary": "IBKR is near $75 premarket after slipping below 50 WMA support at $80, following a Wave 5 peak at the $98 line in August. TLI sees an ABC correction that is still well above the Buy Zone, which begins at the 0.38 Fib $62 and extends to the 0.5 Fib $51 and 0.618 Fib $40. The key area is the rising 200 WMA at $48 converging with $51; a reclaim of the 50 WMA would likely only be a Wave B bounce. No buying above the Buy Zone, though it could become attractive in 6-12 months.",
+      "wave": "Wave B bounce into the 50 WMA after a Wave 5 top at $99 and a Wave A low near $70; Wave C expected into the Buy Zone",
+      "entry": "$62-$40 Buy Zone (focus on $51 just above the 200 WMA at $50) once Wave B finishes, or a clean breakout above $99",
+      "target": "$99 (prior Wave 5 high) breakout",
+      "summary": "IBKR is around $82 and pushing into the 50 WMA, which TLI sees as a Wave B bounce rather than a breakout. After the Wave 5 top at $99 and a Wave A drop to about $70, resistance is stacked between $82 and $93 (50 WMA and the 0.5-0.786 Fibs). A rejection there should send Wave C into the Buy Zone from $62 down to $40, with $51 just above the rising 200 WMA at $50 the key level. Patience is the play until Wave B completes or price clears $99.",
       "levels": [
         {
-          "label": "50 WMA (now resistance)",
-          "value": "$80"
+          "label": "Wave B resistance",
+          "value": "$82 - $93"
         },
         {
-          "label": "Buy Zone start (0.38 Fib)",
-          "value": "$62"
+          "label": "Wave A low",
+          "value": "~$70"
         },
         {
-          "label": "200 WMA / 0.5 Fib confluence",
-          "value": "$48-$51"
+          "label": "Buy Zone (0.382-0.618 Fib)",
+          "value": "$62 - $40"
         },
         {
-          "label": "0.618 Fib",
-          "value": "$40"
+          "label": "Key level / 200 WMA",
+          "value": "$51 / $50"
         }
       ],
-      "collections": [],
       "analyst": "Buy",
       "analystTarget": "$105.63",
-      "appr": "+19%",
+      "livePrice": 81.97,
+      "livePriceSource": "IBKR",
+      "livePriceAsOf": "2026-12-23T12:00:07Z",
+      "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-10-15)",
+      "analystAsOf": "2026-12-16",
+      "appr": "+21%",
+      "apprBasis": "live",
+      "collections": [],
       "categoryClass": "badge-watchlist",
-      "waveClass": "wave-correct",
+      "waveClass": "wave-top",
       "analystClass": "analyst-buy",
       "recClass": "rec-wait",
       "rec": "WAIT",
       "prevCategory": null,
       "yfSymbol": "IBKR",
       "displaySym": "IBKR",
-      "lastUpdated": "2026-12-08T12:02:53.804279+00:00",
-      "livePrice": 82.46,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T09:23:29Z",
-      "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-10-15)",
-      "analystAsOf": "2026-12-16",
-      "apprBasis": "live"
+      "lastUpdated": "2026-12-23T12:03:55.422754+00:00"
     },
     {
       "sym": "DE",
@@ -8461,7 +8456,7 @@
       "summary": "DE has pulled back to its 3.618 Fib near $656 after topping around $720, as farm-equipment names sold off when a peer cut its outlook following a cyber incident. TLI believes the impulse wave is complete and expects a larger, healthy ABC correction, which a break below the 50 WMA at $603 would confirm. TLI will not chase in Wave 5 and plans to wait for the Buy Zone at the 0.38 Fib around $456, near the old Wave 3 high at $447.",
       "analyst": "Moderate Buy",
       "analystTarget": "$681.81",
-      "appr": "+15%",
+      "appr": "+14%",
       "categoryClass": "badge-at-target",
       "waveClass": "wave-correct",
       "analystClass": "analyst-mod-buy",
@@ -8471,11 +8466,11 @@
       "yfSymbol": "DE",
       "displaySym": "DE",
       "lastUpdated": "2026-12-10T12:03:23.792504+00:00",
-      "livePrice": 627.04,
+      "livePrice": 630.77,
       "livePriceSource": "IBKR",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-11-25)",
       "analystAsOf": "2026-12-18",
-      "livePriceAsOf": "2026-12-22T12:08:26Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "apprBasis": "live"
     },
     {
@@ -8507,7 +8502,7 @@
       "analyst": "Buy",
       "analystTarget": "$152.70",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-10-10)",
-      "analystAsOf": "2026-12-15",
+      "analystAsOf": "2026-12-23",
       "target": null,
       "appr": null,
       "categoryClass": "badge-watchlist",
@@ -8519,9 +8514,9 @@
       "yfSymbol": "C",
       "displaySym": "C",
       "lastUpdated": "2026-12-13T12:03:31.110302+00:00",
-      "livePrice": 110.84,
+      "livePrice": 111.0,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:58:10Z",
+      "livePriceAsOf": "2026-12-23T12:00:11Z",
       "apprBasis": null
     },
     {
@@ -8555,7 +8550,7 @@
       "analystTarget": "N/A",
       "analystSource": "none",
       "analystAsOf": "2026-12-20",
-      "appr": "-24%",
+      "appr": "-25%",
       "categoryClass": "badge-at-target",
       "waveClass": "wave-correct",
       "analystClass": "analyst-none",
@@ -8565,41 +8560,47 @@
       "yfSymbol": "DAX",
       "displaySym": "DAX",
       "lastUpdated": "2026-12-14T12:03:35.044106+00:00",
-      "livePrice": 25954.19,
+      "livePrice": 26310.49,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:54:03Z",
+      "livePriceAsOf": "2026-12-23T11:59:21Z",
       "apprBasis": "live"
     },
     {
       "sym": "GME",
       "company": "GameStop Corp · NYSE",
       "category": "Watchlist",
-      "wave": "Squeezed inside a large wedge between the falling upper line near $28 and the rising lower line near $21; closed Friday on the lower trendline after losing the 50 WMA (~$23) and 200 WMA (~$22)",
-      "entry": "No entry: wait for the wedge to resolve. Breakout above $28 makes it interesting; a break below $21 is a breakdown. TLI would not consider a position",
-      "target": "$35 (PT 1) / $43 (PT 2) on a breakout above $28",
-      "summary": "GME fell 17.5% on the week to $20.80 after filing an at-the-market programme for up to 600 million new shares, which could more than double the share count and dilute holders' claim on cash and the eBay stake. Q3 brought record operating income but net income halved. Price now sits on the wedge's lower line below both weekly moving averages, so bulls must defend $21. A move over $28 opens $35 and $43, while a break under $21 targets about $12.80, then $10 and $5; TLI says it is not a position they would take.",
+      "wave": "Sitting on the lower support line of a multi-year triangle, below both the 50 WMA and 200 WMA; direction undecided",
+      "entry": "No edge yet: wait for $20.50 to hold and the 200 WMA at $22 to flip back to support (weekly close); don't rush a buy",
+      "target": "$36 (PT 1) / $44 (PT 2) on a breakout above $27-$28",
+      "summary": "GME is near $20.60 pre-market, right on the lower line of its multi-year triangle after slipping under the 50 and 200 WMAs. Holding $20.50 is the key: a break would target $13 and then $5. If bulls defend it, they need to reclaim the 200 WMA at $22, the 50 WMA at $23 and break the falling trendline at $27-$28 to open $36 and $44. TLI would not rush a buy and is waiting for the weekly close.",
       "levels": [
         {
-          "label": "Wedge top (breakout)",
-          "value": "$28"
+          "label": "Triangle breakout",
+          "value": "$27 - $28"
         },
         {
           "label": "50 WMA / 200 WMA",
-          "value": "~$23 / ~$22"
+          "value": "$23 / $22"
         },
         {
-          "label": "Wedge bottom (breakdown)",
-          "value": "$21"
+          "label": "Triangle support",
+          "value": "$20.50"
         },
         {
-          "label": "Breakdown PT 1",
-          "value": "~$12.80"
+          "label": "Bear targets",
+          "value": "$13 / $5"
         }
       ],
-      "collections": [],
       "analyst": "Buy",
       "analystTarget": "$33.00",
-      "appr": "+72%",
+      "livePrice": 20.62,
+      "livePriceSource": "IBKR",
+      "livePriceAsOf": "2026-12-23T12:00:00Z",
+      "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-12-05)",
+      "analystAsOf": "2026-12-23",
+      "appr": "+75%",
+      "apprBasis": "live",
+      "collections": [],
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
@@ -8608,13 +8609,7 @@
       "prevCategory": null,
       "yfSymbol": "GME",
       "displaySym": "GME",
-      "lastUpdated": "2026-12-15T12:02:35.224725+00:00",
-      "livePrice": 20.4,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:01Z",
-      "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-12-05)",
-      "analystAsOf": "2026-12-15",
-      "apprBasis": "live"
+      "lastUpdated": "2026-12-23T12:03:34.553280+00:00"
     },
     {
       "sym": "ONON",
@@ -8647,7 +8642,7 @@
       ],
       "analyst": "Buy",
       "analystTarget": "N/A",
-      "appr": "+162%",
+      "appr": "+168%",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
@@ -8657,11 +8652,11 @@
       "yfSymbol": "ONON",
       "displaySym": "ONON",
       "lastUpdated": "2026-12-15T12:02:35.385563+00:00",
-      "livePrice": 28.59,
+      "livePrice": 27.95,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:00:00Z",
+      "livePriceAsOf": "2026-12-23T09:31:05Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
-      "analystAsOf": "2026-12-15",
+      "analystAsOf": "2026-12-23",
       "apprBasis": "live"
     },
     {
@@ -8699,9 +8694,9 @@
       "yfSymbol": "RYA",
       "displaySym": "RYA",
       "lastUpdated": "2026-12-16T12:02:38.718905+00:00",
-      "livePrice": 26.46,
+      "livePrice": 26.47,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:26:14Z",
+      "livePriceAsOf": "2026-12-23T11:26:00Z",
       "analystSource": "IBKR (rating: no screener coverage for ISED; target: none)",
       "analystAsOf": "2026-12-16",
       "apprBasis": "live"
@@ -8741,39 +8736,49 @@
       "yfSymbol": "ETOR",
       "displaySym": "ETOR",
       "lastUpdated": "2026-12-16T12:02:38.785445+00:00",
-      "livePrice": 17.57,
+      "livePrice": 17.48,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-21T21:00:00Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-16",
       "apprBasis": "live"
     },
     {
       "sym": "CAT",
-      "analyst": "Moderate Buy",
-      "analystTarget": "$903.60",
       "company": "Caterpillar Inc · NYSE",
       "category": "Buy Zone",
-      "wave": "Wave C correction has dropped into the Buy Zone below the 0.5 Fib $577",
-      "entry": "In the Buy Zone; TLI prefers waiting for a test of the 0.618 Fib $460 / 200 WMA ~$450 confluence",
-      "target": "$770 (50 WMA, larger ceiling)",
-      "collections": [],
-      "summary": "Caterpillar is down about 3% this week near $530 and has fallen into the Buy Zone in Wave C. The 0.5 Fib at $577 now caps the top of the zone, with the 50 WMA near $770 as the larger ceiling. The key confluence is the 0.618 Fib at $460 with the rising 200 WMA around $450; a weekly close below $460 means Wave C is not finished. Given broad market weakness, TLI would wait for that test.",
+      "wave": "Correction from the $1,073 high landed in the 0.5-0.618 Fib Buy Zone with the rising 200 WMA underneath; buyers stepped in from the lower half of the zone",
+      "entry": "Accumulate in the Buy Zone between $577 (0.5 Fib) and $461 (0.618 Fib) while the 200 WMA at $450 holds",
+      "target": "$764 (50 WMA) next; prior high $1,073",
+      "summary": "CAT is near $574 pre-market, up almost 4% this week and pressing on the top of the Buy Zone at the 0.5 Fib at $577. The pullback from the $1,073 high fell neatly into the zone between $577 and $461, with the rising 200 WMA at $450 just below, and buyers responded. Bulls need to flip $577 to support and then test the 50 WMA near $764. Losing $461 and the 200 WMA would invalidate the bounce; until then TLI is comfortable accumulating.",
       "levels": [
         {
-          "label": "50 WMA (ceiling)",
-          "value": "~$770"
+          "label": "50 WMA",
+          "value": "$764"
         },
         {
-          "label": "0.5 Fib (Buy Zone top)",
+          "label": "Buy Zone top (0.5 Fib)",
           "value": "$577"
         },
         {
-          "label": "0.618 Fib / 200 WMA",
-          "value": "$460 / ~$450"
+          "label": "0.618 Fib",
+          "value": "$461"
+        },
+        {
+          "label": "200 WMA (invalidation)",
+          "value": "$450"
         }
       ],
-      "appr": "+37%",
+      "analyst": "Moderate Buy",
+      "analystTarget": "$903.60",
+      "livePrice": 574.32,
+      "livePriceSource": "IBKR",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
+      "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-10-29)",
+      "analystAsOf": "2026-12-16",
+      "appr": "+33%",
+      "apprBasis": "live",
+      "collections": [],
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
       "analystClass": "analyst-mod-buy",
@@ -8782,13 +8787,7 @@
       "prevCategory": null,
       "yfSymbol": "CAT",
       "displaySym": "CAT",
-      "lastUpdated": "2026-12-16T12:02:38.975162+00:00",
-      "livePrice": 563.85,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T11:37:08Z",
-      "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-10-29)",
-      "analystAsOf": "2026-12-16",
-      "apprBasis": "live"
+      "lastUpdated": "2026-12-23T12:03:34.595161+00:00"
     },
     {
       "sym": "AER",
@@ -8830,9 +8829,9 @@
       "yfSymbol": "AER",
       "displaySym": "AER",
       "lastUpdated": "2026-12-17T12:04:51.453138+00:00",
-      "livePrice": 172.04,
+      "livePrice": 172.67,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:08:26Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystAsOf": "2026-12-17",
       "apprBasis": "live"
     },
@@ -8878,9 +8877,9 @@
       "yfSymbol": "KRE",
       "displaySym": "KRE",
       "lastUpdated": "2026-12-17T12:04:51.693921+00:00",
-      "livePrice": 60.7,
+      "livePrice": 60.61,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:15:39Z",
+      "livePriceAsOf": "2026-12-23T12:14:54Z",
       "analystAsOf": "2026-12-17",
       "apprBasis": "live"
     },
@@ -8895,9 +8894,9 @@
       "analystTarget": "$71.19",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-11-23)",
       "analystAsOf": "2026-12-18",
-      "livePrice": 46.5,
+      "livePrice": 48.4,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-22T12:09:04Z",
+      "livePriceAsOf": "2026-12-23T11:58:00Z",
       "summary": "HPE traded near $45 pre-market and is fighting with the 200 Day MA at $44, after AI hardware names rallied on Jabil's raised outlook for AI-related revenue. TLI wants that average turned into support, followed by a test of the 50 Day MA near $51 from below, with the blue all-time-high line at $73 as the larger objective. Bulls should wait for the 200 Day MA to hold as support before adding.",
       "collections": [],
       "levels": [
@@ -8914,7 +8913,7 @@
           "value": "$44"
         }
       ],
-      "appr": "+57%",
+      "appr": "+51%",
       "apprBasis": "live",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-top",
