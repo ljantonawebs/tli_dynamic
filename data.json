@@ -2,14 +2,14 @@
   "meta": {
     "title": "The Long Investor — Asset Recommendations Dashboard",
     "subtitle": "Elliott Wave analysis from TLI emails (last 30 days) · Assets & collections parsed from email subjects ($TICKER - COLLECTION) · Click any ticker for full TLI summary",
-    "analysisDate": "December 24, 2026",
-    "lastUpdated": "2026-12-24T12:13:35.787800+00:00",
+    "analysisDate": "December 25, 2026",
+    "lastUpdated": "2026-12-25T12:02:35.271777+00:00",
     "marketData": {
-      "updatedAt": "2026-12-24T12:13:35.783834+00:00",
-      "assetsUpdatedThisRun": 191,
+      "updatedAt": "2026-12-25T12:02:35.270248+00:00",
+      "assetsUpdatedThisRun": 1,
       "priceSources": {
         "IBKR": 191,
-        "none": 1
+        "none": 2
       },
       "analystSources": {
         "IBKR (rating: avg 1.5–2.0; target: none)": 33,
@@ -5055,27 +5055,30 @@
     {
       "sym": "RKLB",
       "company": "Rocket Lab USA · NASDAQ",
-      "analyst": "Buy",
-      "analystTarget": "N/A",
       "category": "Buy Zone",
-      "wave": "Wave C down from the ~$150 Wave 5 high into a tightening wedge, price just under the 0.618 Fib $59",
-      "entry": "0.618 Fib $59 flipped back to support is the lower-risk entry; scaling in within the Buy Zone is possible for bulls",
-      "summary": "RKLB has corrected in Wave C from its Wave 5 high near $150 and now trades inside a narrowing wedge just below the 0.618 Fib at $59. TLI sees a reclaim and hold of $59 as the first sign the correction is over, with the 0.5 Fib and 50 WMA near $77 as the next hurdle that opens the Bull Case. Bulls can scale in within the Buy Zone, but the safer entry comes after $59 turns into support.",
+      "collections": [
+        "Watchlist"
+      ],
+      "wave": "ABC pullback from the $152 top into the Buy Zone; attempting a falling-wedge breakout at the 0.618 Fib $60",
+      "entry": "Buy Zone around the 0.618 Fib $60 (price ~$58 PM); holding the wedge breakout is the confirmation",
+      "target": "$281 (1.618 Fib, next impulse); $190 (1 Fib) first",
+      "summary": "RKLB is around $58 pre-market and trying to break out of its falling wedge at the 0.618 Fib near $60, after an ABC correction from the $152 top into the Buy Zone. The 50 WMA and 0.5 Fib confluence at $77 is the level that flips it into the Bull Case. Falling back into the wedge and losing the 0.78 Fib and 200 WMA would break the setup, so bulls have a clear risk line to work with.",
       "levels": [
         {
-          "label": "0.5 Fib / 50 WMA (resistance)",
+          "label": "0.5 Fib / 50 WMA (Bull Case trigger)",
           "value": "$77"
         },
         {
-          "label": "0.618 Fib (flip to support)",
-          "value": "$59"
+          "label": "0.618 Fib (wedge breakout)",
+          "value": "$60"
         },
         {
-          "label": "Wave 5 high",
-          "value": "~$150"
+          "label": "Prior top",
+          "value": "$152"
         }
       ],
-      "target": "$281 (1.618 Fib, next impulse); $190 (1 Fib) first",
+      "analyst": "Buy",
+      "analystTarget": "N/A",
       "livePrice": 57.5,
       "livePriceSource": "IBKR",
       "livePriceAsOf": "2026-12-24T12:13Z",
@@ -5083,18 +5086,15 @@
       "analystAsOf": "2026-12-18",
       "appr": "+389%",
       "apprBasis": "live",
-      "collections": [
-        "Watchlist"
-      ],
       "categoryClass": "badge-buy-zone",
-      "waveClass": "wave-top",
+      "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
       "recClass": "rec-buy",
       "rec": "BUY",
       "prevCategory": null,
       "yfSymbol": "RKLB",
       "displaySym": "RKLB",
-      "lastUpdated": "2026-12-16T12:02:43.177108+00:00"
+      "lastUpdated": "2026-12-25T12:02:15.774358+00:00"
     },
     {
       "sym": "ORCL",
@@ -5501,13 +5501,13 @@
       "sym": "SNDK",
       "company": "Sandisk Corp · NASDAQ",
       "category": "Buy Zone",
-      "wave": "Wave C pullback to the top edge of the Buy Zone; Wave 3 next",
-      "entry": "Buy Zone $87 (0.5 Fib) to $82 (0.618 Fib), price ~$87 PM; reclaim the 50 MA $89 and 200 MA $92 (TLI Christmas gift #4)",
-      "target": "$146 (1.618 Fib, Wave 3); $185 (2.618 Fib, Wave 5)",
       "collections": [
         "Watchlist"
       ],
-      "summary": "SNDK sits around $87 pre-market, at the top edge of the $87–$82 Buy Zone after pulling back in Wave C. Bulls need to defend that zone and reclaim the 50 MA at $89 and 200 MA at $92, which would open $105 and the next leg up toward $146 (Wave 3) and $185 (Wave 5). A break below the 0.78 Fib at $65 invalidates the count. TLI has no concerns at these levels and named SNDK Christmas gift #4, expecting it to double.",
+      "wave": "Wave C pullback to the top edge of the Buy Zone; Wave 3 next",
+      "entry": "BUY ALERT @$87 (buy #5, now 100% allocated) inside the $87 (0.5 Fib) to $82 (0.618 Fib) Buy Zone; reclaim the 50 MA $89 and 200 MA $92",
+      "target": "$146 (1.618 Fib, Wave 3); $185 (2.618 Fib, Wave 5)",
+      "summary": "TLI sent a BUY ALERT on SNDK at $87, its fifth buy, bringing the position to full allocation. Price sits at the top of the $87–$82 Buy Zone after a Wave C pullback, and reclaiming the 50 MA at $89 and 200 MA at $92 would open $105 and the next leg toward $146 (Wave 3) and $185 (Wave 5). A break below the 0.78 Fib at $65 invalidates the count; TLI named SNDK a Christmas gift and expects it to double.",
       "levels": [
         {
           "label": "Wave 3 / Wave 5 targets",
@@ -5543,7 +5543,7 @@
       "prevCategory": null,
       "yfSymbol": "SNDK",
       "displaySym": "SNDK",
-      "lastUpdated": "2026-12-24T12:02:35.560215+00:00"
+      "lastUpdated": "2026-12-25T12:02:15.658148+00:00"
     },
     {
       "sym": "GIS",
@@ -7290,33 +7290,33 @@
     },
     {
       "sym": "LVMHF",
+      "company": "LVMH Moet Hennessy Louis Vuitton",
       "category": "Buy Zone",
-      "wave": "Monthly Wave C of the ABC correction from the $1,002 Wave 5 high reached $381 on the 0.65 Fib, where the rising 200 Month MA meets the Buy Zone",
-      "entry": "Build a position inside the $412 (0.618 Fib) to $381 (0.65 Fib) Buy Zone while $381 holds (Friday close $391)",
-      "target": "$940, then the $1,002.77 Wave 5 high",
-      "summary": "LVMH closed Friday at $391 after Wave C touched $381, with buyers stepping in where the 0.65 Fib lines up with the rising 200 Month MA, even as Barclays and Bernstein downgrades pushed European luxury to a four-year low. TLI sees this as strong long-term support at the end of the ABC correction from the $1,002 high. If a base forms, the next step is a move toward the Bull Case and the 50 Month MA near $700, and bulls can accumulate while $381 holds.",
-      "levels": [
-        {
-          "label": "50 Month MA",
-          "value": "~$700"
-        },
-        {
-          "label": "0.618 Fib (Buy Zone top)",
-          "value": "$412"
-        },
-        {
-          "label": "Friday close",
-          "value": "$391"
-        },
-        {
-          "label": "0.65 Fib + 200 Month MA (Buy Zone floor)",
-          "value": "$381"
-        }
-      ],
       "collections": [
         "Watchlist"
       ],
-      "company": "LVMH Moet Hennessy Louis Vuitton",
+      "wave": "Monthly Wave C of the ABC correction from the $1,002 high, landing on the 200 Month MA between the 0.618 and 0.65 Fibs",
+      "entry": "Accumulate patiently in the $414 (0.618) to $384 (0.65) Buy Zone on the 200 Month MA near $400 (price ~$398); long-term hold, not a swing trade",
+      "target": "$1,002 (prior cycle high)",
+      "summary": "LVMHF trades near $398, sitting on the 200 Month MA inside the $414–$384 Wave C Buy Zone after a roughly 60% multi-year drawdown that reflects a global slowdown in luxury demand. TLI notes luxury is cyclical and tends to bottom before the macro news improves, making this a rare long-term accumulation zone. Breaking out of the descending channel and reclaiming $527 (0.5 Fib) triggers the Bull Case, with the 50 Month MA at $700 and the $1,002 prior high beyond; a monthly close under $384 opens $254, which TLI would also buy.",
+      "levels": [
+        {
+          "label": "50 Month MA",
+          "value": "$700"
+        },
+        {
+          "label": "Bull Case trigger (0.5 Fib)",
+          "value": "$527"
+        },
+        {
+          "label": "Buy Zone (0.618-0.65 Fib)",
+          "value": "$414 - $384"
+        },
+        {
+          "label": "Bear Case (0.786 Fib)",
+          "value": "$254"
+        }
+      ],
       "analyst": "Moderate Buy",
       "analystTarget": "N/A",
       "livePrice": 396.45,
@@ -7324,7 +7324,7 @@
       "livePriceAsOf": "2026-12-24T12:13Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
-      "appr": "+137%",
+      "appr": "+153%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
@@ -7334,7 +7334,7 @@
       "prevCategory": null,
       "yfSymbol": "LVMHF",
       "displaySym": "LVMHF",
-      "lastUpdated": "2026-12-22T12:02:35.349236+00:00"
+      "lastUpdated": "2026-12-25T12:02:15.718632+00:00"
     },
     {
       "sym": "LINC",
@@ -7748,40 +7748,40 @@
     },
     {
       "sym": "IWM",
+      "company": "iShares Russell 2000 ETF · NYSE Arca",
       "category": "Watchlist",
-      "wave": "Pullback back below the 50 WMA after the run to $305; retesting the 2022-25 base breakout",
-      "entry": "Let it come down: Buy Zone 0.38 Fib $254, Bull Case line $245, 0.5 Fib $238 to the 0.618 Fib $222 (200 WMA + multi-year trendline confluence)",
-      "target": "$323 first target; $396 second target",
+      "collections": [],
+      "wave": "Pullback from just over $300 to test the area just under the 50 WMA; above the $245 multi-year breakout floor",
+      "entry": "Add on a dip into the $238–$222 Buy Zone (0.5–0.618 Fib, rising 200 WMA and 2020 trendline); first support $254 (0.382 Fib) and $245",
+      "target": "$325 first target; $397 second target",
+      "summary": "IWM sits around $268 after pulling back from just above $300 and is testing just below the 50 WMA near $274. Bulls need to reclaim that average and hold the $245 breakout floor to keep the path to $325 and then $397 open. The $238–$222 Buy Zone, where the 200 WMA meets the long-term trendline, is where TLI would add; only a break of the $170 multi-year floor invalidates the structure.",
       "levels": [
         {
           "label": "50 WMA (resistance)",
-          "value": "$276"
+          "value": "$274"
         },
         {
-          "label": "0.38 Fib / Bull Case line",
+          "label": "0.382 Fib / breakout floor",
           "value": "$254 / $245"
         },
         {
-          "label": "0.618 Fib + 200 WMA + trendline",
-          "value": "$222"
+          "label": "Buy Zone (0.5-0.618 Fib)",
+          "value": "$238 - $222"
         },
         {
-          "label": "Base support",
+          "label": "Bear Case floor",
           "value": "$170"
         }
       ],
-      "summary": "IWM fell about 3% to $264 after the Fed hike, and this week's candle slipped back under the 50 WMA at $276, which is now resistance. The Buy Zone runs from $254 down to the $222 triple confluence of the 0.618 Fib, rising 200 WMA and multi-year trendline. Reclaiming the 50 WMA brings the $323 first target and $396 second target back into play, while a weekly close below $222 would expose the $170 base. TLI prefers to wait for price to come down into the zone.",
-      "company": "iShares Russell 2000 ETF · NYSE Arca",
       "analyst": "N/A",
       "analystTarget": "N/A",
-      "analystSource": "none",
-      "analystAsOf": "2026-12-20",
       "livePrice": 267.58,
       "livePriceSource": "IBKR",
       "livePriceAsOf": "2026-12-24T12:13Z",
+      "analystSource": "none",
+      "analystAsOf": "2026-12-20",
       "appr": "+21%",
       "apprBasis": "live",
-      "collections": [],
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-top",
       "analystClass": "analyst-none",
@@ -7790,7 +7790,7 @@
       "prevCategory": null,
       "yfSymbol": "IWM",
       "displaySym": "IWM",
-      "lastUpdated": "2026-12-12T12:02:30.500573+00:00"
+      "lastUpdated": "2026-12-25T12:02:11.831218+00:00"
     },
     {
       "sym": "CRWD",
@@ -8295,49 +8295,49 @@
       "sym": "GNRC",
       "company": "Generac Holdings · NYSE",
       "category": "Bull Case",
-      "wave": "Entering Wave 3: Wave 1 topped at the 1.618 Fib $302, Wave 2 found its floor above the 0.5 Fib $187, strong weekly candle off the 50 WMA",
-      "entry": "Hold the 0.5 Fib $187 on any retest; losing it brings the 0.618 Fib $162 into play",
-      "target": "$514 (1.618 Fib, Wave 3); $730 Wave 5 (2.618 Fib)",
-      "summary": "GNRC printed a strong weekly candle, up about 9% off the 50 WMA to close near $235. TLI sees Wave 1 topping at the 1.618 Fib around $302 and a controlled Wave 2 that found support above the 0.5 Fib at $187, which bulls want to hold on any retest. If this is Wave 3, the 1.618 Fib at $514 sits at the old all-time high, with $730 as the Wave 5 target; losing $187 would bring the 0.618 Fib at $162 into view.",
-      "levels": [
-        {
-          "label": "Wave 1 top (1.618 Fib)",
-          "value": "$302"
-        },
-        {
-          "label": "0.5 Fib support",
-          "value": "$187"
-        },
-        {
-          "label": "0.618 Fib risk",
-          "value": "$162"
-        },
-        {
-          "label": "Wave 3 target (1.618 Fib)",
-          "value": "$514"
-        }
-      ],
       "collections": [
         "Watchlist"
       ],
+      "wave": "Wave (2) bottomed at the 0.5 Fib $188; breaking back above the 50 WMA with higher highs and higher lows, setting up Wave (3)",
+      "entry": "Hold the 50 WMA (~$220) as support; pullbacks toward the 0.5 Fib $188 are a strong spot to add (price ~$239)",
+      "target": "$515 (1.618 Fib, Wave 3); $730 (2.618 Fib, Wave 5)",
+      "summary": "GNRC trades around $239 and is pushing back above the 50 WMA after holding the 0.5 Fib at $188. A sequence of higher highs and higher lows suggests the 50 WMA near $220 is close to being confirmed as support, which would mark Wave (2) complete and start Wave (3) toward $515, just under the $526 blue line, and later $730. Slipping back below the 50 WMA would reopen a retest of the 0.618 Fib and 200 WMA at $162; the structure only breaks below $80.",
+      "levels": [
+        {
+          "label": "Wave 3 / Wave 5 targets",
+          "value": "$515 / $730"
+        },
+        {
+          "label": "50 WMA (support to confirm)",
+          "value": "$220"
+        },
+        {
+          "label": "0.5 Fib support",
+          "value": "$188"
+        },
+        {
+          "label": "0.618 Fib + 200 WMA",
+          "value": "$162"
+        }
+      ],
       "analyst": "Buy",
       "analystTarget": "$288.65",
-      "appr": "+128%",
+      "livePrice": 225.12,
+      "livePriceSource": "IBKR",
+      "livePriceAsOf": "2026-12-24T12:13Z",
+      "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-29)",
+      "analystAsOf": "2026-12-23",
+      "appr": "+129%",
+      "apprBasis": "live",
       "categoryClass": "badge-bull-case",
-      "waveClass": "wave-impulse",
+      "waveClass": "wave-top",
       "analystClass": "analyst-buy",
       "recClass": "rec-wait",
       "rec": "WAIT",
       "prevCategory": null,
       "yfSymbol": "GNRC",
       "displaySym": "GNRC",
-      "lastUpdated": "2026-12-05T12:03:36.192129+00:00",
-      "livePrice": 225.12,
-      "livePriceSource": "IBKR",
-      "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-07-29)",
-      "livePriceAsOf": "2026-12-24T12:13Z",
-      "apprBasis": "live",
-      "analystAsOf": "2026-12-23"
+      "lastUpdated": "2026-12-25T12:02:15.594858+00:00"
     },
     {
       "sym": "FE",
@@ -8932,6 +8932,49 @@
       "yfSymbol": "HPE",
       "displaySym": "HPE",
       "lastUpdated": "2026-12-18T12:04:50.185882+00:00"
+    },
+    {
+      "sym": "LLY",
+      "company": "Eli Lilly & Co · NYSE",
+      "category": "Watchlist",
+      "collections": [],
+      "wave": "Wave 5 inside a bearish rising wedge after breaking out above the $974 Wave 3 high; small pullback within the channel",
+      "entry": "Do not chase at ~$1,330; wait for a pullback to the 50 WMA (~$1,140) or the $922–$751 Buy Zone (200 WMA ~$830)",
+      "target": "$1,514 (1 Fib extension, Wave 5)",
+      "summary": "LLY trades near $1,330 after a small pullback inside a rising Wave 5 wedge, with momentum still on the buyers' side since the breakout above $974. Holding the lower channel edge around $1,178 and the 50 WMA near $1,140 keeps the $1,514 Wave 5 target alive. TLI stresses this is not a place to chase: the bearish wedge leaves room for a sharp drop, and the preferred area to add is the $922–$751 Buy Zone around the rising 200 WMA. Losing $579 would break the long-term structure.",
+      "levels": [
+        {
+          "label": "Wave 5 target (1 Fib ext.)",
+          "value": "$1,514"
+        },
+        {
+          "label": "Channel low / 50 WMA",
+          "value": "$1,178 / $1,140"
+        },
+        {
+          "label": "Wave 3 high (breakout floor)",
+          "value": "$974"
+        },
+        {
+          "label": "Buy Zone (200 WMA ~$830)",
+          "value": "$922 - $751"
+        }
+      ],
+      "analyst": "N/A",
+      "analystTarget": "N/A",
+      "appr": "+14%",
+      "categoryClass": "badge-watchlist",
+      "waveClass": "wave-impulse",
+      "analystClass": "analyst-none",
+      "recClass": "rec-wait",
+      "rec": "WAIT",
+      "prevCategory": null,
+      "yfSymbol": "LLY",
+      "displaySym": "LLY",
+      "lastUpdated": "2026-12-25T12:02:11.788124+00:00",
+      "analystSource": "pending (IBKR unavailable)",
+      "analystAsOf": "2026-12-25",
+      "apprBasis": "entry"
     }
   ]
 }
