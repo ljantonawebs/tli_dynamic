@@ -2,14 +2,14 @@
   "meta": {
     "title": "The Long Investor — Asset Recommendations Dashboard",
     "subtitle": "Elliott Wave analysis from TLI emails (last 30 days) · Assets & collections parsed from email subjects ($TICKER - COLLECTION) · Click any ticker for full TLI summary",
-    "analysisDate": "December 29, 2026",
-    "lastUpdated": "2026-12-29T12:03:17.539210+00:00",
+    "analysisDate": "December 30, 2026",
+    "lastUpdated": "2026-12-30T12:03:14.316187+00:00",
     "marketData": {
-      "updatedAt": "2026-12-29T12:03:17.537815+00:00",
+      "updatedAt": "2026-12-30T12:03:14.314907+00:00",
       "assetsUpdatedThisRun": 0,
       "priceSources": {
         "IBKR": 191,
-        "none": 2
+        "none": 3
       },
       "analystSources": {
         "IBKR (rating: avg 1.5–2.0; target: none)": 33,
@@ -148,7 +148,8 @@
       "NVDA",
       "ONON",
       "NOW",
-      "MSFT"
+      "MSFT",
+      "DLTR"
     ],
     "Safe Haven": [
       "PFE",
@@ -1044,33 +1045,33 @@
     },
     {
       "sym": "NFLX",
-      "company": "Netflix Inc · NASDAQ",
       "category": "Buy Zone",
-      "wave": "ABC correction from the $134 high looks complete; price breaking out from the $61 - $57 Buy Zone, still well below the 200 WMA",
-      "entry": "Buy Zone $61 - $57; continuing to accumulate for the long term is fine. Weekly close above $70 confirms the bull case",
+      "wave": "ABC correction complete at the ~$57 Wave C low; falling-wedge breakout holding as price retests the 50 DMA $62",
+      "entry": "Buy Zone at the 0.618 Fib $61 (price ~$63 PM); scaling in for the long term is fine, or wait for a higher low. Reclaim $70 Bull/Bear line",
       "target": "$134 (prior high, long-term)",
-      "summary": "TLI thinks the ABC correction from the $134 high is complete and NFLX is breaking out. The key line is a weekly close back above $70, which separates the bull and bear cases, then $75; flipping the 200 WMA to support would confirm the bottom. Long-term buying in or near the $61 to $57 Buy Zone is considered reasonable, with patience needed for the $134 target; below $57 opens the 0.78 Fib at $42.",
+      "summary": "NFLX is about $63 pre-market and its falling-wedge breakout is holding while price retests the 50 Day MA at $62. TLI sees the ABC correction as done at the Wave C low near $57, just under the 0.65 Fib, and wants a clear higher low to confirm the bottom. Bulls need to defend the $61 Buy Zone and reclaim the $70 Bull/Bear line; TLI says reward now clearly outweighs risk, so scaling in long term is reasonable.",
       "levels": [
         {
-          "label": "Next resistance",
-          "value": "$75"
-        },
-        {
-          "label": "Bull/Bear line (weekly close)",
+          "label": "Bull/Bear line",
           "value": "$70"
         },
         {
-          "label": "Buy Zone",
-          "value": "$61 - $57"
+          "label": "50 DMA",
+          "value": "$62"
         },
         {
-          "label": "Bear case (0.78 Fib)",
-          "value": "$42"
+          "label": "Buy Zone (0.618 Fib)",
+          "value": "$61"
+        },
+        {
+          "label": "Wave C low",
+          "value": "~$57"
         }
       ],
       "collections": [
         "Watchlist"
       ],
+      "company": "Netflix Inc · NASDAQ",
       "analyst": "Moderate Buy",
       "analystTarget": "$93.68",
       "livePrice": 65.26,
@@ -1088,7 +1089,7 @@
       "prevCategory": null,
       "yfSymbol": "NFLX",
       "displaySym": "NFLX",
-      "lastUpdated": "2026-12-29T12:03:13.039483+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.523620+00:00"
     },
     {
       "sym": "REGN",
@@ -1747,35 +1748,31 @@
     {
       "sym": "NVDA",
       "category": "Buy Zone",
-      "wave": "Wave 2 pullback: rejected at the 200 MA $142 and may need a deeper Wave C of Wave 2 into the $135-$129 Buy Zone before Wave 3",
-      "entry": "DCA on a test of the $135-$129 Buy Zone (0.38-0.618 Fib, price ~$138 PM); DCA area extends to $122",
+      "wave": "Wave 2 still in play: price ~$140 caught between the rising 50 MA and a flattening 200 MA (1h); a higher low above $129 and a high above $146 would confirm Wave 2 is done",
+      "entry": "DCA in the Buy Zone $135 - $129, keeping cash for the deeper DCA area to $122",
       "target": "$177 (Wave 3); $204 (Wave 5)",
+      "summary": "NVDA is near $140 pre-market, squeezed between the rising 50 MA and a flattening 200 MA on the hourly chart. If the 50 MA fails, TLI expects one more pullback to complete Wave 2; bulls need a higher low above $129, a flip of the 200 MA and a higher high above $146 to confirm. TLI calls a DCA approach in the Buy Zone smart while holding cash back for the deeper area, and calls NVDA a no-brainer.",
+      "levels": [
+        {
+          "label": "Wave 3 target",
+          "value": "$177"
+        },
+        {
+          "label": "Confirmation high",
+          "value": "$146"
+        },
+        {
+          "label": "Higher-low line",
+          "value": "$129"
+        },
+        {
+          "label": "Deep DCA area",
+          "value": "$122"
+        }
+      ],
       "collections": [
         "Top 20",
         "Watchlist"
-      ],
-      "summary": "NVDA closed the week up almost 3% at $141 but is near $138 pre-market after rejecting at the 200 MA ($142) in a market-wide selloff tied to the US strikes on Cuba. TLI is open to a deeper Wave C of Wave 2 into the Buy Zone between the 0.38 Fib at $135 and the 0.618 Fib at $129; a flip of $142 to support then opens $151–$153, with Wave 3 at $177 and Wave 5 at $204. Below the zone the DCA area runs to $122, and losing $122 revives the Bear Case. TLI sees no concern in adding on a test of $135–$129, noting improving fundamentals.",
-      "levels": [
-        {
-          "label": "Wave 3 / Wave 5 targets",
-          "value": "$177 / $204"
-        },
-        {
-          "label": "Breakout zone",
-          "value": "$151 - $153"
-        },
-        {
-          "label": "200 MA (flip to support)",
-          "value": "$142"
-        },
-        {
-          "label": "Buy Zone (0.38-0.618 Fib)",
-          "value": "$135 - $129"
-        },
-        {
-          "label": "DCA floor (Bear Case below)",
-          "value": "$122"
-        }
       ],
       "company": "NVIDIA Corp · NASDAQ",
       "analyst": "Buy",
@@ -1788,14 +1785,14 @@
       "appr": "+26%",
       "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
-      "waveClass": "wave-impulse",
+      "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
       "recClass": "rec-buy",
       "rec": "BUY",
       "prevCategory": null,
       "yfSymbol": "NVDA",
       "displaySym": "NVDA",
-      "lastUpdated": "2026-12-28T12:04:21.768517+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.624875+00:00"
     },
     {
       "sym": "TOST",
@@ -1940,31 +1937,32 @@
     },
     {
       "sym": "HIMS",
-      "category": "Buy Zone",
-      "wave": "Extreme sell-off into Long Term Support ($13 - $9) after the Q3 miss; TLI expects a reversion to the $26 level next",
-      "entry": "BUY at ~$13 (TLI Christmas gift #2); TLI doubled the position at $14.71 earlier in 2026 and sees a chance to add below that",
+      "category": "Watchlist",
+      "wave": "Possible Wave C of a large descending wedge from the 2025 highs; at the top of the Long Term Support box with no reversal yet",
+      "entry": "Wait for a base and a move back above $18 (price ~$12.58 PM); a dip to $11.50 - $11 is possible. Tempting at these levels",
       "target": "$56 (0.618 Fib); $83 (1 Fib)",
-      "summary": "TLI named HIMS its second Christmas gift and a BUY at about $13, arguing the sell-off has gone too far relative to revenue, margins and growth. The first target is a return to the $26 area, roughly a 100% gain over the next few months. TLI doubled the position at $14.71 and expects HIMS to follow earlier Christmas picks with around +200% over 12 to 18 months.",
+      "summary": "HIMS is about $12.58 pre-market at the top of its Long Term Support box and has not reversed yet. TLI treats the leg from the July high as a possible Wave C that could still tag the lower wedge line near $11.50 or the 0.887 Fib at $11. First resistance is the $18 0.78 Fib and the 50 Day MA near $19, with the Bull Case needing $25 and the 200 Day MA near $26; a daily close under $9.20 activates the Bear Case. TLI says to wait for a base and $18, though the price is very tempting.",
       "levels": [
         {
-          "label": "Bull Case line / reversion target",
-          "value": "$25.35 / $26"
+          "label": "Bull Case (blue line / 200 DMA)",
+          "value": "$25 / ~$26"
         },
         {
-          "label": "TLI doubled position",
-          "value": "$14.71"
+          "label": "Initial resistance (0.78 Fib / 50 DMA)",
+          "value": "$18 / ~$19"
         },
         {
-          "label": "Christmas gift buy",
-          "value": "~$13"
+          "label": "Possible Wave C low",
+          "value": "$11.50 - $11"
         },
         {
-          "label": "Long Term Support",
-          "value": "$13 - $9"
+          "label": "Bear Case (daily close)",
+          "value": "$9.20"
         }
       ],
       "collections": [
-        "Top 10"
+        "Top 10",
+        "Watchlist"
       ],
       "company": "Hims & Hers Health · NYSE",
       "analyst": "Hold",
@@ -1976,15 +1974,15 @@
       "analystAsOf": "2026-12-18",
       "appr": "+316%",
       "apprBasis": "live",
-      "categoryClass": "badge-buy-zone",
-      "waveClass": "wave-correct",
+      "categoryClass": "badge-watchlist",
+      "waveClass": "wave-top",
       "analystClass": "analyst-hold",
       "recClass": "rec-wait",
       "rec": "WAIT",
-      "prevCategory": null,
+      "prevCategory": "Buy Zone",
       "yfSymbol": "HIMS",
       "displaySym": "HIMS",
-      "lastUpdated": "2026-12-22T12:02:35.308863+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.591177+00:00"
     },
     {
       "sym": "SOFI",
@@ -2222,33 +2220,37 @@
     },
     {
       "sym": "NBIS",
-      "company": "Nebius Group N.V. · NASDAQ",
       "category": "Buy Zone",
-      "wave": "Wave 2 low at $85 above the 0.78 Fib, first push to $106; pullback now holding the 0.618 Fib $92 and the rising trendline inside the wedge (1h chart)",
-      "entry": "Buy Zone $92 - $88 (price ~$94 PM); hold $88, reclaim the 50/200 MA ($96-$97) and $100",
+      "wave": "Impulse count intact: Wave 1 top $117, Wave 2 higher low near $84; price ~$91.82 testing the rising trendline from the November $75 low inside a narrowing wedge",
+      "entry": "Buy Zone $92 - $88 (0.618-0.78 Fib); scale in with 5 buys. Reclaim $92 and the 50/200 MA at $96-$97",
       "target": "$190 (Wave 5); $149 (Wave 3); first $123",
-      "summary": "NBIS is about $94 pre-market and in the Buy Zone on the 1-hour chart. After Wave 2 bottomed at $85 and the first rally reached $106, the pullback is holding the 0.618 Fib at $92 and the rising trendline from the November low. Bulls need to reclaim the 50 and 200 MAs at $96 to $97 and the falling trendline near $100; a break over $123 opens Wave 3 at $149 and Wave 5 at $190, while below $75 invalidates the count.",
+      "summary": "NBIS is about $91.82 pre-market, just under the 0.618 Fib at $92 and testing the rising trendline from the November Wave C low near $75. Price is coiling in a narrowing wedge capped near $101, and the higher Wave 2 low near $84 keeps the impulse count alive. Bulls need $92, then the 50 and 200 MAs at $96–$97; a wedge breakout and a move above $123 would open Wave 3 at $149 and Wave 5 at $190. TLI calls the Buy Zone an attractive entry, scaled in over five buys; losing $75 cancels the count.",
       "levels": [
         {
           "label": "Wave 3 trigger",
           "value": "$123"
         },
         {
-          "label": "Falling trendline / psych level",
-          "value": "$100"
+          "label": "Wedge cap",
+          "value": "~$101"
         },
         {
-          "label": "50 MA / 200 MA",
+          "label": "50/200 MA",
           "value": "$96 - $97"
         },
         {
           "label": "Buy Zone",
           "value": "$92 - $88"
+        },
+        {
+          "label": "Invalidation",
+          "value": "$75"
         }
       ],
       "collections": [
         "Watchlist"
       ],
+      "company": "Nebius Group N.V. · NASDAQ",
       "analyst": "Moderate Buy",
       "analystTarget": "N/A",
       "livePrice": 95.5,
@@ -2266,7 +2268,7 @@
       "prevCategory": null,
       "yfSymbol": "NBIS",
       "displaySym": "NBIS",
-      "lastUpdated": "2026-12-29T12:03:13.004214+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.658438+00:00"
     },
     {
       "sym": "IREN",
@@ -3097,35 +3099,39 @@
     },
     {
       "sym": "MP",
-      "category": "Buy Zone",
-      "wave": "Wave 2 completing at the bottom of a falling wedge; bounced off the 200 WMA $34, Wave 3 on a breakout above $44 and the 50 WMA",
-      "entry": "Hold/add while the 200 WMA $34 holds (price ~$43 PM); confirmation on a clear of the 0.618 Fib $44 and the $48-$50 wedge line",
+      "category": "Watchlist",
+      "wave": "Wave 2 ABC correction inside the falling wedge ended near the 200 WMA $34; price pressing the 0.618 Fib $44 again (+8% week, ~$43 PM)",
+      "entry": "Wait for the wedge breakout above $44 (or a 200 WMA $34 retest) before adding",
       "target": "$178 (1.618 Fib, Wave 3)",
-      "summary": "MP is near $43 pre-market after a clean bounce off the 200 WMA at $34 and the floor of its Wave 2 falling wedge. Bulls need to push through the 0.618 Fib at $44, the $48–$50 wedge line and the 50 WMA around $52–$53 to confirm Wave 2 is done, opening Wave 3 toward the 1.618 Fib at $178. A loss of $29 and a break below the wedge would hand control to the bears. TLI says the evidence points to Wave 3 starting.",
+      "summary": "MP is about $43 pre-market, up roughly 8% on the week and testing the 0.618 Fib at $44 again. TLI counts the ABC inside the falling wedge as a finished Wave 2 that bottomed near the 200 WMA at $34. Overhead sit the 50 WMA at $52 and the $100 Wave 1 high; a breakout would start Wave 3 toward $178, with a later Wave 4 near $122–$105. TLI now wants the wedge breakout, or a fresh 200 WMA retest, before adding.",
       "levels": [
         {
+          "label": "Wave 3 target (1.618 Fib)",
+          "value": "$178"
+        },
+        {
+          "label": "Wave 1 high",
+          "value": "$100"
+        },
+        {
           "label": "50 WMA",
-          "value": "$52 - $53"
+          "value": "$52"
         },
         {
-          "label": "Wedge breakout line",
-          "value": "$48 - $50"
-        },
-        {
-          "label": "0.618 Fib (first resistance)",
+          "label": "0.618 Fib / breakout",
           "value": "$44"
         },
         {
-          "label": "200 WMA / 0.78 Fib (Bear Case below)",
-          "value": "$34 / $29"
+          "label": "200 WMA (Wave 2 low)",
+          "value": "$34"
         }
+      ],
+      "collections": [
+        "Watchlist"
       ],
       "company": "MP Materials Corp · NYSE",
       "analyst": "Buy",
       "analystTarget": "$77.77",
-      "collections": [
-        "Watchlist"
-      ],
       "livePrice": 38.06,
       "livePriceSource": "IBKR",
       "livePriceAsOf": "2026-12-24T12:13Z",
@@ -3133,15 +3139,15 @@
       "analystAsOf": "2026-12-18",
       "appr": "+368%",
       "apprBasis": "live",
-      "categoryClass": "badge-buy-zone",
-      "waveClass": "wave-impulse",
+      "categoryClass": "badge-watchlist",
+      "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
-      "recClass": "rec-buy",
-      "rec": "BUY",
-      "prevCategory": null,
+      "recClass": "rec-wait",
+      "rec": "WAIT",
+      "prevCategory": "Buy Zone",
       "yfSymbol": "MP",
       "displaySym": "MP",
-      "lastUpdated": "2026-12-28T12:04:20.898583+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.454146+00:00"
     },
     {
       "sym": "HOOD",
@@ -4199,47 +4205,55 @@
     },
     {
       "sym": "LULU",
-      "company": "Lululemon Athletica · NASDAQ",
       "category": "Watchlist",
-      "wave": "Post-wedge breakout, testing 50 DMA",
-      "entry": "Wait for 50 DMA ($104) to flip to support",
-      "target": "$138 (200 DMA)",
-      "analyst": "Hold",
-      "analystTarget": "$108.76",
-      "summary": "LULU broke out of its wedge and tested the 50 day MA at $104, then slipped about 4% but remains outside the wedge. TLI wants the 50 DMA flipped to support before getting excited and sees no need to rush. A break above $104 targets $111, then the 200 DMA at $138, and he considers the stock undervalued.",
+      "wave": "Wave 5 of C finishing on the lower trendline of a large falling wedge (five waves down from the ~$420 Wave B high); weekly RSI bullish divergence",
+      "entry": "Accumulation Zone $78 - $59 (price ~$97.50 PM); lower-risk entry on a weekly close above the ~$100 wedge line and a higher low",
+      "target": "$275 (200 WMA, Bull Case)",
+      "summary": "LULU is near $97.50 pre-market, and TLI thinks Wave 5 of C is wrapping up after touching the lower line of a large falling wedge, with weekly RSI making a higher low. Bulls need a weekly close above the upper wedge line around $100 and then a higher low; resistance follows at the $111 0.78 Fib and the 50 WMA near $130. Above $198 and $224 the 200 WMA near $275 is the Bull Case target, while a weekly close below $59 would mean Wave C is extending. Buying here is understandable, but TLI prefers waiting for the higher low.",
       "levels": [
         {
-          "label": "50 DMA",
-          "value": "$104"
+          "label": "Bull Case target (200 WMA)",
+          "value": "$275"
         },
         {
-          "label": "Next resistance",
+          "label": "50 WMA",
+          "value": "~$130"
+        },
+        {
+          "label": "Resistance (0.78 Fib)",
           "value": "$111"
         },
         {
-          "label": "200 DMA",
-          "value": "$138"
+          "label": "Wedge line",
+          "value": "~$100"
+        },
+        {
+          "label": "Accumulation Zone",
+          "value": "$78 - $59"
         }
       ],
-      "appr": "+44%",
       "collections": [
         "Watchlist"
       ],
-      "categoryClass": "badge-watchlist",
-      "waveClass": "wave-correct",
-      "analystClass": "analyst-hold",
-      "recClass": "rec-wait",
-      "rec": "WAIT",
-      "prevCategory": "Buy Zone",
-      "yfSymbol": "LULU",
-      "displaySym": "LULU",
-      "lastUpdated": "2026-10-26T13:21:43.256145+00:00",
+      "company": "Lululemon Athletica · NASDAQ",
+      "analyst": "Hold",
+      "analystTarget": "$108.76",
       "livePrice": 95.9,
       "livePriceSource": "IBKR",
       "livePriceAsOf": "2026-12-24T12:13Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-12-08)",
       "analystAsOf": "2026-12-18",
-      "apprBasis": "live"
+      "appr": "+187%",
+      "apprBasis": "live",
+      "categoryClass": "badge-watchlist",
+      "waveClass": "wave-top",
+      "analystClass": "analyst-hold",
+      "recClass": "rec-wait",
+      "rec": "WAIT",
+      "prevCategory": null,
+      "yfSymbol": "LULU",
+      "displaySym": "LULU",
+      "lastUpdated": "2026-12-30T12:03:04.489212+00:00"
     },
     {
       "sym": "GPC",
@@ -5451,33 +5465,29 @@
     },
     {
       "sym": "DELL",
-      "company": "Dell Technologies Inc · NYSE",
       "category": "Buy Zone",
-      "collections": [
-        "Watchlist"
-      ],
-      "wave": "ABC correction from the $595 Wave 5 top into the Buy Zone; bounce off the confluence of the 0.5 Fib $331 and rising 50 WMA $330",
-      "entry": "Buy Zone holding above the 50 WMA at $330; Bull Case on a break and hold above the 0.382 Fib at $393",
+      "wave": "ABC correction from the October Wave 5 top into the Buy Zone; five weeks of basing on the 0.5 Fib $331 / rising 50 WMA",
+      "entry": "Buy Zone $331 - $269 (price ~$359); keep defending the 50 WMA. Bull Case on a weekly close above $393",
       "target": "$674 and $896 (long-term Bull Case targets)",
-      "summary": "DELL is about $346 pre-market, up more than 7% this week after bouncing off the rising 50 WMA at $330. The ABC correction from the $595 Wave 5 top dropped straight into the Buy Zone, and buyers defended the confluence of the 0.5 Fib at $331 and the 50 WMA. Bulls want to hold $330 and flip $393 to support to enter the Bull Case. Losing the 50 WMA and the 0.618 Fib at $269 would open $180 and the 200 WMA at $160.",
+      "summary": "DELL is near $359 and still holding above the 50 WMA after an ABC correction from the October Wave 5 top dropped straight into the Buy Zone. Wave C found support where the 0.5 Fib at $331 meets the rising 50 WMA, and price has based there for five weeks. Bulls need a weekly close above the 0.38 Fib at $393 for the Bull Case, while a drop under $269 would open $180.",
       "levels": [
         {
-          "label": "Bull Case trigger (0.382 Fib)",
+          "label": "Bull Case (weekly close)",
           "value": "$393"
         },
         {
-          "label": "Buy Zone support (0.5 Fib / 50 WMA)",
-          "value": "$331 / $330"
+          "label": "Buy Zone",
+          "value": "$331 - $269"
         },
         {
-          "label": "0.618 Fib (bear trigger)",
-          "value": "$269"
-        },
-        {
-          "label": "200 WMA",
-          "value": "$160"
+          "label": "Bear Case target",
+          "value": "$180"
         }
       ],
+      "collections": [
+        "Watchlist"
+      ],
+      "company": "Dell Technologies Inc · NYSE",
       "analyst": "Moderate Buy",
       "analystTarget": "$573.20",
       "livePrice": 360.79,
@@ -5495,7 +5505,7 @@
       "prevCategory": null,
       "yfSymbol": "DELL",
       "displaySym": "DELL",
-      "lastUpdated": "2026-12-23T12:03:34.715760+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.788927+00:00"
     },
     {
       "sym": "KO",
@@ -5533,33 +5543,33 @@
     },
     {
       "sym": "SNDK",
-      "company": "Sandisk Corp · NASDAQ",
       "category": "Buy Zone",
-      "wave": "Wave 2 ended at $82 on the 0.618 Fib after a clean five-wave Wave 1 off the November low; a month of sideways coiling on the 0.5 Fib $86 under the 50/200 MA and falling trendline ($89 - $91)",
-      "entry": "Buy Zone $87 - $82 (price ~$87 PM); keep the $82 low intact. A break of the $89 - $91 lid starts Wave 3",
+      "wave": "Wave 1 top ~$105, ABC Wave 2 ended at the 0.618 Fib $82; price ~$87.80 trying to reclaim the 0.5 Fib $87 under converging 50/200 MA and the falling trendline",
+      "entry": "Build inside the Buy Zone $87 - $82; add more once the 200 MA flips to support",
       "target": "$185 (Wave 5); $146 (Wave 3); first $105",
-      "summary": "SNDK is about $87 pre-market after a month of sideways action on the 0.5 Fib at $86, following a Wave 2 low at $82 on the 0.618. The 50 MA, 200 MA (1h) and falling trendline cluster between $89 and $91 form the lid; a break should start Wave 3, confirmed above $105 toward $146, then $185 for Wave 5. TLI is comfortable adding in the Buy Zone with $82 as the line in the sand and lists SNDK, NBIS and NVDA as buys on significant dips.",
+      "summary": "SNDK is near $87.80 pre-market as buyers try to lift it back over the 0.5 Fib at $87. TLI counts Wave 2 as finished at the 0.618 Fib at $82, with the 50 and 200 MAs converging just below the falling trendline from the $105 Wave 1 top. Holding $82–$87 and breaking that trendline and the 200 MA is the task; clearing $105 opens Wave 3 at $146 and Wave 5 at $185, while losing $76 points back to $65. TLI says building a position in the Buy Zone is reasonable.",
       "levels": [
         {
-          "label": "Wave 3 confirmation",
+          "label": "Wave 3 trigger",
           "value": "$105"
         },
         {
-          "label": "Lid (50/200 MA, trendline)",
-          "value": "$89 - $91"
+          "label": "Buy Zone",
+          "value": "$87 - $82"
         },
         {
-          "label": "Wave 2 low (line in the sand)",
-          "value": "$82"
-        },
-        {
-          "label": "Bear case",
+          "label": "Bear Case (0.78 Fib)",
           "value": "$76"
+        },
+        {
+          "label": "November Wave C low",
+          "value": "$65"
         }
       ],
       "collections": [
         "Watchlist"
       ],
+      "company": "Sandisk Corp · NASDAQ",
       "analyst": "Buy",
       "analystTarget": "N/A",
       "livePrice": 86.79,
@@ -5577,7 +5587,7 @@
       "prevCategory": null,
       "yfSymbol": "SNDK",
       "displaySym": "SNDK",
-      "lastUpdated": "2026-12-29T12:03:13.074344+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.691175+00:00"
     },
     {
       "sym": "GIS",
@@ -5911,25 +5921,26 @@
     {
       "sym": "APP",
       "category": "Watchlist",
-      "wave": "Wave 1 topped at the December high near the top of the rising channel; waiting for a Wave 2 pullback while price holds above the white 0.5 Fib $378",
-      "entry": "Don't add at ~$432; wait for the Wave 2 Buy Zone from the 0.38 Fib $370 to the 0.618 Fib $315, ideally the 0.5 Fib / rising 50 DMA at $342",
-      "summary": "APP is in the Bull Case above the $378 line after the rally off the Wave C low, but is pausing near the top of its rising channel with Wave 1 marked at the December high. TLI wants a Wave 2 pullback into the $370–$315 Buy Zone, with the 0.5 Fib at $342 and the rising 50 Day MA as the low-risk entry. Patience is preferred over buying near the top.",
+      "wave": "Wave 1 topped near $510; waiting for a Wave 2 pullback into Fib support aligned with the 200 DMA ~$405 and 50 DMA ~$380",
+      "entry": "Be patient at ~$494; buy in the Wave 2 Buy Zone $402 - $334 (0.38/0.5/0.618 Fib)",
+      "target": "$829 (Wave 3, 1.618 Fib); $1,114 (Wave 5)",
+      "summary": "APP is near $494 pre-market after Wave 1 topped around $510, and TLI wants the Wave 2 pullback to come sooner rather than later. The Buy Zone runs from the 0.38 Fib at $402 through $369 to the 0.618 Fib at $334, where the 200 and 50 Day MAs are converging. Wave 3 targets the 1.618 Fib at $829 after resistance at $747, then a Wave 4 near $653 and Wave 5 at $1,114. TLI advises patience and buying only once Wave 2 reaches the zone.",
       "levels": [
         {
-          "label": "Bull Case floor (white 0.5 Fib)",
-          "value": "$378"
+          "label": "Wave 5 target",
+          "value": "$1,114"
         },
         {
-          "label": "0.38 Fib (Buy Zone top)",
-          "value": "$370"
+          "label": "Wave 3 target",
+          "value": "$829"
         },
         {
-          "label": "0.5 Fib / 50 DMA",
-          "value": "$342"
+          "label": "Wave 1 top",
+          "value": "~$510"
         },
         {
-          "label": "0.618 Fib (Buy Zone floor)",
-          "value": "$315"
+          "label": "Wave 2 Buy Zone",
+          "value": "$402 / $369 / $334"
         }
       ],
       "collections": [
@@ -5937,15 +5948,14 @@
       ],
       "company": "AppLovin Corp · NASDAQ",
       "analyst": "Buy",
-      "target": "$679 (1.618 Fib, Wave 3)",
+      "analystTarget": "$654.04",
       "livePrice": 500.0,
       "livePriceSource": "IBKR",
       "livePriceAsOf": "2026-12-24T12:13Z",
       "analystSource": "IBKR (rating: avg 1.5–2.0; target: preview 2026-08-05)",
       "analystAsOf": "2026-12-18",
-      "appr": "+36%",
+      "appr": "+66%",
       "apprBasis": "live",
-      "analystTarget": "$654.04",
       "categoryClass": "badge-watchlist",
       "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
@@ -5954,7 +5964,7 @@
       "prevCategory": null,
       "yfSymbol": "APP",
       "displaySym": "APP",
-      "lastUpdated": "2026-12-17T12:04:51.602516+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.557757+00:00"
     },
     {
       "sym": "SNOW",
@@ -7514,31 +7524,31 @@
     },
     {
       "sym": "AVGO",
-      "company": "Broadcom Inc · NASDAQ",
       "category": "Watchlist",
-      "wave": "Deep in Wave C of the correction from the ~$495 Wave 5 top (May); price below the 0.38 Fib $354 and the 50 WMA",
-      "entry": "Add gradually around the 0.5 Fib $289 only once support confirms (price ~$306-$312 pre-earnings)",
+      "wave": "Wave A $490 → $283; current rally is Wave B testing the 0.618 Fib $410, also a possible head-and-shoulders right shoulder (neckline $283)",
+      "entry": "Don't chase at ~$404; a rejection at $410 sets up Wave C into the Buy Zone $253 - $196, where the rising 200 WMA is heading",
       "target": "Not specified by TLI",
-      "summary": "Ahead of Q4 earnings AVGO traded near $306-$312 after a chip-sector selloff tied to reports that OpenAI revenue is trailing its targets. TLI counts the drop from the ~$495 Wave 5 top as a deep Wave C that has already lost the 0.38 Fib ($354) and the 50 WMA. He would start adding gradually near the 0.5 Fib at $289, but only after support confirms.",
+      "summary": "AVGO is near $404 and testing the 0.618 Fib at $410 in what TLI reads as a Wave B bounce after the Wave A drop from $490 to $283. The pattern may also be the right shoulder of a head-and-shoulders top with a $283 neckline. A rejection at $410 would set up Wave C into the $253–$196 Buy Zone, where the rising 200 WMA should add support; a weekly close above $468 cancels the bearish pattern. TLI sees no need to chase here.",
       "levels": [
         {
-          "label": "Wave 5 top",
-          "value": "~$495"
+          "label": "H&S invalidation (weekly close)",
+          "value": "$468"
         },
         {
-          "label": "50 WMA (needs to flip to support)",
-          "value": "$363"
+          "label": "Resistance (0.618 Fib)",
+          "value": "$410"
         },
         {
-          "label": "0.38 Fib (lost)",
-          "value": "$354"
+          "label": "Neckline",
+          "value": "$283"
         },
         {
-          "label": "0.5 Fib (add zone)",
-          "value": "$289"
+          "label": "Buy Zone",
+          "value": "$253 - $196"
         }
       ],
       "collections": [],
+      "company": "Broadcom Inc · NASDAQ",
       "analyst": "Buy",
       "analystTarget": "$506.48",
       "livePrice": 400.39,
@@ -7556,7 +7566,7 @@
       "prevCategory": null,
       "yfSymbol": "AVGO",
       "displaySym": "AVGO",
-      "lastUpdated": "2026-12-10T12:03:23.893809+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.822081+00:00"
     },
     {
       "sym": "TSM",
@@ -8651,36 +8661,42 @@
     },
     {
       "sym": "ONON",
-      "company": "On Holding AG · NYSE",
       "category": "Buy Zone",
-      "wave": "Corrective decline from the ~$64 early-2025 peak forming a falling wedge; price inside the Buy Zone below the 0.618 Fib, October low near $27 on the wedge's lower line",
-      "entry": "Buy Zone between the 0.618 Fib $34 and the 0.78 Fib $26; TLI prefers to add near the $26 confluence once it holds rather than chase",
-      "target": "$75 / $105 (Bull Case targets)",
-      "summary": "ONON dropped 5% last week to $29.46 as Birkenstock's weak 2027 outlook and reports of discounting at Foot Locker weighed, despite solid Q3 sales growth. On the weekly chart the decline from the 2025 peak has formed a falling wedge, and price is inside the Buy Zone with the 0.618 Fib at $34 now resistance. The wedge's lower line and the 0.78 Fib meet near $26, where TLI expects buyers. A weekly close over $34 would hint the correction is over, while a close under $26 opens the Bear Case toward $21 and $16.",
+      "wave": "Extended ABCDE correction from the $64 ATH in a falling wedge; price ~$28 retesting the Wave E low above the 0.786 Fib $26",
+      "entry": "Buy Zone down to the 0.786 Fib $26; TLI is in no rush and wants $26 to hold before adding",
+      "target": "$75 (1 Fib); $105 (1.618 Fib)",
+      "summary": "ONON is about $28 and pulling back to retest the Wave E low of an extended ABCDE correction from the $64 all-time high. The key level is the 0.786 Fib at $26: a higher low there keeps the falling wedge intact, and bulls then need to reclaim $34–$35 and break out, opening the 1 Fib at $75 and the 1.618 at $105. A weekly close below $26 risks a return to the $15 low. TLI likes the brand but would wait for $26 to hold before adding.",
       "levels": [
         {
-          "label": "200 WMA / 50 WMA",
-          "value": "~$39 / ~$38"
+          "label": "Targets",
+          "value": "$75 / $105"
         },
         {
-          "label": "0.618 Fib (resistance)",
-          "value": "$34"
+          "label": "All-time high",
+          "value": "$64"
         },
         {
-          "label": "0.78 Fib (Buy Zone floor)",
+          "label": "Resistance (0.618 Fib)",
+          "value": "$34 - $35"
+        },
+        {
+          "label": "Support (0.786 Fib)",
           "value": "$26"
-        },
-        {
-          "label": "Bear Case (0.88 Fib)",
-          "value": "$21"
         }
       ],
       "collections": [
         "Watchlist"
       ],
+      "company": "On Holding AG · NYSE",
       "analyst": "Buy",
       "analystTarget": "N/A",
+      "livePrice": 28.21,
+      "livePriceSource": "IBKR",
+      "livePriceAsOf": "2026-12-24T12:13Z",
+      "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
+      "analystAsOf": "2026-12-23",
       "appr": "+166%",
+      "apprBasis": "live",
       "categoryClass": "badge-buy-zone",
       "waveClass": "wave-correct",
       "analystClass": "analyst-buy",
@@ -8689,13 +8705,7 @@
       "prevCategory": null,
       "yfSymbol": "ONON",
       "displaySym": "ONON",
-      "lastUpdated": "2026-12-15T12:02:35.385563+00:00",
-      "livePrice": 28.21,
-      "livePriceSource": "IBKR",
-      "livePriceAsOf": "2026-12-24T12:13Z",
-      "analystSource": "IBKR (rating: avg 1.5–2.0; target: none)",
-      "analystAsOf": "2026-12-23",
-      "apprBasis": "live"
+      "lastUpdated": "2026-12-30T12:03:04.724853+00:00"
     },
     {
       "sym": "RYA",
@@ -9012,6 +9022,51 @@
       "lastUpdated": "2026-12-25T12:02:11.788124+00:00",
       "analystSource": "pending (IBKR unavailable)",
       "analystAsOf": "2026-12-25",
+      "apprBasis": "entry"
+    },
+    {
+      "sym": "DLTR",
+      "category": "Bull Case",
+      "company": "Dollar Tree Inc · NASDAQ",
+      "wave": "Wave 3 of a new impulse: Subwave 2 completed in the $111-$115 Buy Zone in October (50 WMA, 200 WMA, 0.5 Fib); price up 30%+ since",
+      "entry": "Let it run from ~$152; a weekly close above the $177 all-time high opens $219",
+      "target": "$219 (Wave 3, 1.618 Fib); $301 (Wave 5)",
+      "summary": "DLTR is near $152 after dipping into TLI's $111–$115 Buy Zone in October, where the 50 WMA, 200 WMA and 0.5 Fib met, and rallying more than 30%. TLI counts that dip as Subwave 2 and says Wave 3 is now underway. The next hurdle is the $177 all-time high; a weekly close above it targets the 1.618 Fib at $219, then $301 for Wave 5, while a break below $92 is the bear case. Holders from the Buy Zone can let it run.",
+      "levels": [
+        {
+          "label": "Wave 5 target",
+          "value": "$301"
+        },
+        {
+          "label": "Wave 3 target",
+          "value": "$219"
+        },
+        {
+          "label": "All-time high",
+          "value": "$177"
+        },
+        {
+          "label": "Bear Case (0.618 Fib)",
+          "value": "$92"
+        }
+      ],
+      "collections": [
+        "Watchlist"
+      ],
+      "analyst": "N/A",
+      "analystTarget": "N/A",
+      "analystSource": "pending (IBKR unavailable)",
+      "analystAsOf": "2026-12-30",
+      "appr": "+44%",
+      "categoryClass": "badge-bull-case",
+      "waveClass": "wave-impulse",
+      "analystClass": "analyst-none",
+      "recClass": "rec-wait",
+      "rec": "WAIT",
+      "prevCategory": null,
+      "yfSymbol": "DLTR",
+      "displaySym": "DLTR",
+      "lastUpdated": "2026-12-30T12:03:04.756856+00:00",
       "apprBasis": "entry"
     }
   ]
