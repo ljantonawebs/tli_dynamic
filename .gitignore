@@ -1,0 +1,5 @@
+__pycache__/
+/positions*.json
+/market.json
+/entry.json
+/holdings.json

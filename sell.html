@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- This page shows private data: it may only talk to its own site. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex" />
+  <title>Sell side: my holdings</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+
+<nav class="tabs">
+  <a class="tab" href="index.html">Buy side</a>
+  <a class="tab active" href="sell.html">Sell side</a>
+</nav>
+
+<div class="header">
+  <h1>📉 My Holdings: Sell or Hold</h1>
+  <div class="subtitle">Interactive Brokers positions checked against the latest TLI analysis · Click any ticker for the TLI summary</div>
+  <div class="date" id="as-of"></div>
+</div>
+
+<div class="panel" id="message" role="status">Loading…</div>
+
+<div class="panel" id="setup" hidden>
+  <h2>Set up the sell side (once)</h2>
+  <p>This site is public, so your positions are stored encrypted. Only your passphrase opens them. It never leaves this browser, and nobody can recover it if you lose it.</p>
+  <form id="setup-form">
+    <label>Passphrase (at least 16 characters)
+      <input type="text" id="new-pass" autocomplete="off" autocapitalize="off" spellcheck="false" required minlength="16" /></label>
+    <button type="button" class="secondary" id="suggest">Suggest a strong one</button>
+    <button type="submit">Create key</button>
+  </form>
+  <div id="setup-result" hidden>
+    <p><strong>1.</strong> Save the passphrase in your password manager now.</p>
+    <p><strong>2.</strong> Add this as <code>holdings-key.json</code> in your repository. It is safe to publish.</p>
+    <textarea id="key-json" readonly aria-label="holdings-key.json content"></textarea>
+    <p style="margin-top:12px"><a class="btn" id="commit-link" target="_blank" rel="noopener" hidden>Open on GitHub to commit</a>
+      <button type="button" class="secondary" id="copy">Copy</button></p>
+    <p>Your positions appear here after the next scheduled run.</p>
+  </div>
+</div>
+
+<div class="panel" id="unlock" hidden>
+  <h2>Unlock your holdings</h2>
+  <form id="unlock-form">
+    <input type="text" name="username" value="tli-dashboard" autocomplete="username" hidden />
+    <label>Passphrase <input type="password" id="pass" autocomplete="current-password" required /></label>
+    <label><input type="checkbox" id="remember" /> Remember on this device</label>
+    <button type="submit" id="unlock-btn">Unlock</button>
+    <p class="err" id="unlock-err" role="alert"></p>
+  </form>
+</div>
+
+<div id="content" hidden>
+  <div class="summary-row">
+    <div class="summary-card"><div class="num num-total" id="sum-total">0</div><div class="lbl">Holdings</div></div>
+    <div class="summary-card"><div class="num num-sell" id="sum-sell">0</div><div class="lbl">Sell</div></div>
+    <div class="summary-card"><div class="num num-watchlist" id="sum-hold">0</div><div class="lbl">Hold</div></div>
+    <div class="summary-card"><div class="num num-none" id="sum-none">0</div><div class="lbl">No TLI view</div></div>
+  </div>
+  <div class="status-bar">
+    <div class="status-left"><span class="status-dot" id="status-dot"></span><span id="status-text"></span></div>
+    <div class="status-right"><button class="collection-back-btn" id="lock">Lock</button></div>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr>
+        <th>#</th><th>Asset</th><th>Overall</th><th>Why</th><th>TLI Stage</th><th class="col-narrow">TLI Wave</th>
+        <th>Quantity</th><th>Avg Cost</th><th>Price</th><th>Value</th><th>Gain</th>
+        <th>TLI Exit Below</th><th>TLI LT Target</th><th>Upside Left</th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+</div>
+
+<div class="footnote">
+  <p><strong>SELL</strong> = TLI tells holders to sell or trim, the price is below TLI's Bear Case or invalidation level,
+    the price is near or above the TLI target, or the TLI stage is At Target / Invalidated.
+    <strong>HOLD</strong> = none of these. <strong>NO VIEW</strong> = TLI does not cover the position.</p>
+  <p style="margin-top:6px">Prices are daily snapshots from the scheduled run, not live quotes. TLI exit levels are often weekly closes: check the chart before you act.</p>
+  <p style="margin-top:6px">For informational purposes only. Not financial advice.</p>
+</div>
+
+<div id="modal-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-ticker">
+  <div class="modal-card">
+    <button class="modal-close" id="modal-close" aria-label="Close">×</button>
+    <div class="modal-ticker" id="modal-ticker"></div>
+    <div class="modal-company" id="modal-company"></div>
+    <div class="modal-badges" id="modal-badges"></div>
+    <div class="modal-section"><div class="modal-section-title">TLI Analysis</div><div class="modal-summary" id="modal-summary"></div></div>
+    <div class="modal-section"><div class="modal-section-title">Key Levels</div><div class="modal-levels" id="modal-levels"></div></div>
+  </div>
+</div>
+
+<script type="module" src="sell.mjs"></script>
+</body>
+</html>
