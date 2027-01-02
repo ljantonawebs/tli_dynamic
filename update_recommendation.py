@@ -14,6 +14,14 @@ entry.json / --json must contain at minimum:
     sym, company, category, wave, entry, target, analyst, analystTarget,
     summary, collections (list), levels (list of {label, value})
 
+Sell-side fields (used by sell.html, optional but set them on every email):
+    holderAction  "sell" | "trim" | "hold" | null - only what TLI explicitly
+                  tells HOLDERS to do. null when the email does not say.
+    holderNote    one short sentence of context for holderAction, own words
+    invalidBelow  number | null - the price below which TLI's Bear Case starts
+                  or the wave count is invalid. Omit it to keep the old value.
+    currency      listing currency of the TLI levels, default USD
+
 `category` is one of:
     "Buy Zone"               - price sitting in the named accumulation range
                                 (0.5-0.618 Fib, 200 WMA, "load the boat" range),
@@ -108,6 +116,16 @@ def rec_for(category, analyst):
     return "rec-wait", "WAIT"
 
 
+def check_sell_fields(entry):
+    """Return an error message, or None. Bad sell data must never be merged."""
+    if entry.get("holderAction") not in (None, "sell", "trim", "hold"):
+        return "holderAction must be sell, trim, hold or null"
+    level = entry.get("invalidBelow")
+    if level is not None and (isinstance(level, bool) or not isinstance(level, (int, float)) or level <= 0):
+        return "invalidBelow must be a positive number or null"
+    return None
+
+
 def load_data():
     if not DATA_PATH.exists():
         return {
@@ -141,6 +159,11 @@ def merge_entry(data, entry):
         print(f"ERROR: entry is missing required fields: {missing}", file=sys.stderr)
         sys.exit(1)
 
+    problem = check_sell_fields(entry)
+    if problem:
+        print(f"ERROR: {problem}", file=sys.stderr)
+        sys.exit(1)
+
     sym = entry["sym"].upper().strip()
     entry["sym"] = sym
 
@@ -148,6 +171,10 @@ def merge_entry(data, entry):
     prev_category = existing["category"] if existing else None
 
     entry.setdefault("target", existing.get("target") if existing else None)
+    # holderAction is NOT carried over: old advice must not outlive a new email
+    for f in ("invalidBelow", "currency"):
+        if existing and existing.get(f) is not None:
+            entry.setdefault(f, existing[f])
     # keep live-price / analyst-source fields written by update_market_data.py
     for f in ("livePrice", "livePriceSource", "livePriceAsOf", "analystSource", "analystAsOf"):
         if existing and existing.get(f) is not None:

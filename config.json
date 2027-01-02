@@ -1,0 +1,16 @@
+{
+  "title": "The Long Investor — Asset Recommendations",
+  "recencyWeeks": 3,
+  "email": {
+    "query": "label:TLI",
+    "processedLabel": "tli-processed",
+    "firstRunDays": 30
+  },
+  "sell": {
+    "targetProximityPct": 3,
+    "staleWeeks": 6,
+    "symbolAliases": {
+      "MC:EUR": "LVMHF"
+    }
+  }
+}

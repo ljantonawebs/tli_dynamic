@@ -283,7 +283,8 @@
       "prevCategory": null,
       "yfSymbol": "ZETA",
       "displaySym": "ZETA",
-      "lastUpdated": "2026-12-18T12:04:31.072689+00:00"
+      "lastUpdated": "2026-12-18T12:04:31.072689+00:00",
+      "invalidBelow": 26
     },
     {
       "sym": "WYFI",
@@ -331,7 +332,8 @@
       "prevCategory": null,
       "yfSymbol": "WYFI",
       "displaySym": "WYFI",
-      "lastUpdated": "2026-12-21T12:04:51.141583+00:00"
+      "lastUpdated": "2026-12-21T12:04:51.141583+00:00",
+      "invalidBelow": 8
     },
     {
       "sym": "ADUR",
@@ -525,7 +527,8 @@
       "prevCategory": null,
       "yfSymbol": "SE",
       "displaySym": "SE",
-      "lastUpdated": "2026-12-28T12:04:22.072914+00:00"
+      "lastUpdated": "2026-12-28T12:04:22.072914+00:00",
+      "invalidBelow": 53
     },
     {
       "sym": "PFE",
@@ -711,7 +714,8 @@
       "prevCategory": null,
       "yfSymbol": "AMZN",
       "displaySym": "AMZN",
-      "lastUpdated": "2026-12-28T12:04:21.606116+00:00"
+      "lastUpdated": "2026-12-28T12:04:21.606116+00:00",
+      "invalidBelow": 230
     },
     {
       "sym": "AAPL",
@@ -759,7 +763,8 @@
       "prevCategory": null,
       "yfSymbol": "AAPL",
       "displaySym": "AAPL",
-      "lastUpdated": "2026-12-28T12:04:21.714666+00:00"
+      "lastUpdated": "2026-12-28T12:04:21.714666+00:00",
+      "invalidBelow": 260
     },
     {
       "sym": "MSFT",
@@ -900,7 +905,8 @@
       "prevCategory": "Watchlist",
       "yfSymbol": "PLTR",
       "displaySym": "PLTR",
-      "lastUpdated": "2026-12-28T12:04:21.362939+00:00"
+      "lastUpdated": "2026-12-28T12:04:21.362939+00:00",
+      "invalidBelow": 148
     },
     {
       "sym": "BIDU",
@@ -994,7 +1000,8 @@
       "prevCategory": null,
       "yfSymbol": "NVO",
       "displaySym": "NVO",
-      "lastUpdated": "2026-12-28T12:04:21.111922+00:00"
+      "lastUpdated": "2026-12-28T12:04:21.111922+00:00",
+      "invalidBelow": 35
     },
     {
       "sym": "CRM",
@@ -1226,7 +1233,8 @@
       "livePriceAsOf": "2027-01-02T06:29Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2027-01-02",
-      "apprBasis": "live"
+      "apprBasis": "live",
+      "invalidBelow": 2.99
     },
     {
       "sym": "NKE",
@@ -1316,7 +1324,8 @@
       "prevCategory": null,
       "yfSymbol": "OSCR",
       "displaySym": "OSCR",
-      "lastUpdated": "2026-12-28T12:04:21.413432+00:00"
+      "lastUpdated": "2026-12-28T12:04:21.413432+00:00",
+      "invalidBelow": 16
     },
     {
       "sym": "BTC",
@@ -1364,7 +1373,8 @@
       "prevCategory": null,
       "yfSymbol": "BTC-USD",
       "displaySym": "BTC",
-      "lastUpdated": "2026-12-28T12:04:22.021266+00:00"
+      "lastUpdated": "2026-12-28T12:04:22.021266+00:00",
+      "invalidBelow": 27500
     },
     {
       "sym": "PEP",
@@ -1551,7 +1561,10 @@
       "prevCategory": null,
       "yfSymbol": "V",
       "displaySym": "V",
-      "lastUpdated": "2026-12-28T12:04:22.167763+00:00"
+      "lastUpdated": "2026-12-28T12:04:22.167763+00:00",
+      "holderAction": "hold",
+      "holderNote": "$412 has to hold as support on the way to $484.",
+      "invalidBelow": 412
     },
     {
       "sym": "UNH",
@@ -1602,7 +1615,8 @@
       "prevCategory": null,
       "yfSymbol": "UNH",
       "displaySym": "UNH",
-      "lastUpdated": "2026-12-28T12:04:22.121722+00:00"
+      "lastUpdated": "2026-12-28T12:04:22.121722+00:00",
+      "invalidBelow": 300
     },
     {
       "sym": "DCTH",
@@ -1696,7 +1710,8 @@
       "prevCategory": null,
       "yfSymbol": "ZVRA",
       "displaySym": "ZVRA",
-      "lastUpdated": "2026-12-31T12:04:43.099725+00:00"
+      "lastUpdated": "2026-12-31T12:04:43.099725+00:00",
+      "invalidBelow": 3.91
     },
     {
       "sym": "MELI",
@@ -1886,7 +1901,8 @@
       "prevCategory": null,
       "yfSymbol": "JD",
       "displaySym": "JD",
-      "lastUpdated": "2026-12-29T12:03:12.826969+00:00"
+      "lastUpdated": "2026-12-29T12:03:12.826969+00:00",
+      "invalidBelow": 21
     },
     {
       "sym": "ONDS",
@@ -1983,7 +1999,8 @@
       "prevCategory": "Buy Zone",
       "yfSymbol": "HIMS",
       "displaySym": "HIMS",
-      "lastUpdated": "2026-12-30T12:03:04.591177+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.591177+00:00",
+      "invalidBelow": 9.2
     },
     {
       "sym": "SOFI",
@@ -2031,7 +2048,8 @@
       "prevCategory": "Watchlist",
       "yfSymbol": "SOFI",
       "displaySym": "SOFI",
-      "lastUpdated": "2026-12-29T12:03:13.112154+00:00"
+      "lastUpdated": "2026-12-29T12:03:13.112154+00:00",
+      "invalidBelow": 4
     },
     {
       "sym": "OPEN",
@@ -2694,7 +2712,8 @@
       "prevCategory": null,
       "yfSymbol": "CELH",
       "displaySym": "CELH",
-      "lastUpdated": "2026-12-19T12:02:49.664671+00:00"
+      "lastUpdated": "2026-12-19T12:02:49.664671+00:00",
+      "invalidBelow": 22
     },
     {
       "sym": "RACE",
@@ -2916,7 +2935,8 @@
       "prevCategory": null,
       "yfSymbol": "GRAB",
       "displaySym": "GRAB",
-      "lastUpdated": "2026-12-24T12:02:35.287982+00:00"
+      "lastUpdated": "2026-12-24T12:02:35.287982+00:00",
+      "invalidBelow": 2.19
     },
     {
       "sym": "ASTI",
@@ -3008,7 +3028,8 @@
       "prevCategory": "At Target / Invalidated",
       "yfSymbol": "EBAY",
       "displaySym": "EBAY",
-      "lastUpdated": "2026-12-24T12:02:35.208053+00:00"
+      "lastUpdated": "2026-12-24T12:02:35.208053+00:00",
+      "invalidBelow": 81
     },
     {
       "sym": "ABCL",
@@ -3418,7 +3439,8 @@
       "livePriceAsOf": "2026-12-31T13:00Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "apprBasis": "live"
+      "apprBasis": "live",
+      "currency": "EUR"
     },
     {
       "sym": "BUD",
@@ -3598,7 +3620,8 @@
       "prevCategory": "Bull Case",
       "yfSymbol": "KKR",
       "displaySym": "KKR",
-      "lastUpdated": "2026-12-07T12:04:02.177491+00:00"
+      "lastUpdated": "2026-12-07T12:04:02.177491+00:00",
+      "invalidBelow": 70
     },
     {
       "sym": "ON",
@@ -3828,7 +3851,8 @@
       "prevCategory": null,
       "yfSymbol": "ASML",
       "displaySym": "ASML",
-      "lastUpdated": "2026-12-29T12:03:12.645618+00:00"
+      "lastUpdated": "2026-12-29T12:03:12.645618+00:00",
+      "invalidBelow": 890
     },
     {
       "sym": "PYPL",
@@ -3876,7 +3900,9 @@
       "livePriceAsOf": "2027-01-02T12:00Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: preview 2026-07-28)",
       "analystAsOf": "2027-01-02",
-      "apprBasis": "live"
+      "apprBasis": "live",
+      "holderAction": "hold",
+      "holderNote": "No change to the chart; the 50 WMA near $54 is support and $76 is the target."
     },
     {
       "sym": "ABNB",
@@ -4018,7 +4044,8 @@
       "prevCategory": "Bull Case",
       "yfSymbol": "VSXY",
       "displaySym": "VSXY",
-      "lastUpdated": "2026-12-04T12:04:43.400334+00:00"
+      "lastUpdated": "2026-12-04T12:04:43.400334+00:00",
+      "invalidBelow": 67
     },
     {
       "sym": "COCOA",
@@ -4334,7 +4361,8 @@
       "livePriceAsOf": "2026-12-31T20:59Z",
       "analystSource": "none",
       "analystAsOf": "2027-01-02",
-      "apprBasis": "live"
+      "apprBasis": "live",
+      "currency": "CAD"
     },
     {
       "sym": "FCX",
@@ -4500,7 +4528,9 @@
       "livePriceAsOf": "2027-01-02T12:00Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: preview 2026-11-19)",
       "analystAsOf": "2027-01-02",
-      "apprBasis": null
+      "apprBasis": null,
+      "holderAction": "trim",
+      "holderNote": "Use the bounce toward $534 to trim before the next leg down."
     },
     {
       "sym": "QQQ",
@@ -4596,7 +4626,9 @@
       "prevCategory": "Watchlist",
       "yfSymbol": "SPY",
       "displaySym": "SPY",
-      "lastUpdated": "2027-01-01T12:02:16.898910+00:00"
+      "lastUpdated": "2027-01-01T12:02:16.898910+00:00",
+      "holderAction": "trim",
+      "holderNote": "Cut leverage and reduce risk until the 200 WMA retest plays out."
     },
     {
       "sym": "UPS",
@@ -4645,7 +4677,8 @@
       "prevCategory": null,
       "yfSymbol": "UPS",
       "displaySym": "UPS",
-      "lastUpdated": "2026-12-29T12:03:13.147117+00:00"
+      "lastUpdated": "2026-12-29T12:03:13.147117+00:00",
+      "invalidBelow": 82
     },
     {
       "sym": "META",
@@ -4783,7 +4816,8 @@
       "prevCategory": "Buy Zone",
       "yfSymbol": "RBLX",
       "displaySym": "RBLX",
-      "lastUpdated": "2027-01-01T12:02:06.867496+00:00"
+      "lastUpdated": "2027-01-01T12:02:06.867496+00:00",
+      "invalidBelow": 36
     },
     {
       "sym": "CRWV",
@@ -5189,7 +5223,8 @@
       "prevCategory": null,
       "yfSymbol": "ORCL",
       "displaySym": "ORCL",
-      "lastUpdated": "2026-12-24T12:02:35.480909+00:00"
+      "lastUpdated": "2026-12-24T12:02:35.480909+00:00",
+      "invalidBelow": 73
     },
     {
       "sym": "EL",
@@ -5332,7 +5367,8 @@
       "prevCategory": null,
       "yfSymbol": "KHC",
       "displaySym": "KHC",
-      "lastUpdated": "2026-12-29T12:03:12.861855+00:00"
+      "lastUpdated": "2026-12-29T12:03:12.861855+00:00",
+      "invalidBelow": 20
     },
     {
       "sym": "NESN",
@@ -5370,7 +5406,8 @@
       "livePriceAsOf": "2026-12-30T16:32Z",
       "analystSource": "IBKR (rating: avg 2.0–2.5; target: none)",
       "analystAsOf": "2026-12-18",
-      "apprBasis": null
+      "apprBasis": null,
+      "currency": "CHF"
     },
     {
       "sym": "AML",
@@ -5416,7 +5453,8 @@
       "livePriceAsOf": "2026-12-31T12:35Z",
       "analystSource": "IBKR (rating: avg 2.5–5.0; target: none)",
       "analystAsOf": "2026-12-18",
-      "apprBasis": null
+      "apprBasis": null,
+      "currency": "GBP"
     },
     {
       "sym": "BRK.B",
@@ -5588,7 +5626,8 @@
       "prevCategory": null,
       "yfSymbol": "SNDK",
       "displaySym": "SNDK",
-      "lastUpdated": "2026-12-31T12:04:43.179089+00:00"
+      "lastUpdated": "2026-12-31T12:04:43.179089+00:00",
+      "invalidBelow": 76
     },
     {
       "sym": "GIS",
@@ -6831,7 +6870,8 @@
       "prevCategory": null,
       "yfSymbol": "SILVER",
       "displaySym": "SILVER",
-      "lastUpdated": "2027-01-01T12:02:06.941037+00:00"
+      "lastUpdated": "2027-01-01T12:02:06.941037+00:00",
+      "invalidBelow": 38
     },
     {
       "sym": "EWZ",
@@ -7287,7 +7327,8 @@
       "prevCategory": null,
       "yfSymbol": "UBER",
       "displaySym": "UBER",
-      "lastUpdated": "2026-12-28T12:04:21.065542+00:00"
+      "lastUpdated": "2026-12-28T12:04:21.065542+00:00",
+      "invalidBelow": 51
     },
     {
       "sym": "INDA",
@@ -7383,7 +7424,8 @@
       "prevCategory": null,
       "yfSymbol": "LVMHF",
       "displaySym": "LVMHF",
-      "lastUpdated": "2026-12-25T12:02:15.718632+00:00"
+      "lastUpdated": "2026-12-25T12:02:15.718632+00:00",
+      "invalidBelow": 254
     },
     {
       "sym": "LINC",
@@ -7477,7 +7519,8 @@
       "prevCategory": null,
       "yfSymbol": "VST",
       "displaySym": "VST",
-      "lastUpdated": "2026-12-16T12:02:38.850428+00:00"
+      "lastUpdated": "2026-12-16T12:02:38.850428+00:00",
+      "invalidBelow": 83
     },
     {
       "sym": "ONTO",
@@ -7525,7 +7568,8 @@
       "prevCategory": null,
       "yfSymbol": "ONTO",
       "displaySym": "ONTO",
-      "lastUpdated": "2026-12-24T12:02:35.442159+00:00"
+      "lastUpdated": "2026-12-24T12:02:35.442159+00:00",
+      "invalidBelow": 151
     },
     {
       "sym": "AVGO",
@@ -7747,7 +7791,9 @@
       "prevCategory": "Watchlist",
       "yfSymbol": "PANW",
       "displaySym": "PANW",
-      "lastUpdated": "2026-12-19T12:02:49.706447+00:00"
+      "lastUpdated": "2026-12-19T12:02:49.706447+00:00",
+      "holderAction": "trim",
+      "holderNote": "Trim at least half if Wave 5 is rejected at $509."
     },
     {
       "sym": "HD",
@@ -7885,7 +7931,10 @@
       "prevCategory": "Watchlist",
       "yfSymbol": "CRWD",
       "displaySym": "CRWD",
-      "lastUpdated": "2026-12-31T12:02:41.911628+00:00"
+      "lastUpdated": "2026-12-31T12:02:41.911628+00:00",
+      "holderAction": "trim",
+      "holderNote": "Trim into strength up to $332.",
+      "invalidBelow": 265
     },
     {
       "sym": "KOSPI",
@@ -8112,7 +8161,8 @@
       "prevCategory": null,
       "yfSymbol": "9984",
       "displaySym": "9984",
-      "lastUpdated": "2026-12-14T12:03:34.744978+00:00"
+      "lastUpdated": "2026-12-14T12:03:34.744978+00:00",
+      "currency": "JPY"
     },
     {
       "sym": "ANT",
@@ -8756,7 +8806,8 @@
       "livePriceAsOf": "2026-12-23T11:26:00Z",
       "analystSource": "IBKR (rating: no screener coverage for ISED; target: none)",
       "analystAsOf": "2027-01-02",
-      "apprBasis": "live"
+      "apprBasis": "live",
+      "currency": "EUR"
     },
     {
       "sym": "ETOR",
@@ -8848,7 +8899,8 @@
       "prevCategory": null,
       "yfSymbol": "CAT",
       "displaySym": "CAT",
-      "lastUpdated": "2026-12-23T12:03:34.595161+00:00"
+      "lastUpdated": "2026-12-23T12:03:34.595161+00:00",
+      "invalidBelow": 450
     },
     {
       "sym": "AER",
@@ -8988,7 +9040,8 @@
       "prevCategory": "Watchlist",
       "yfSymbol": "HPE",
       "displaySym": "HPE",
-      "lastUpdated": "2026-12-29T12:03:12.792730+00:00"
+      "lastUpdated": "2026-12-29T12:03:12.792730+00:00",
+      "invalidBelow": 33
     },
     {
       "sym": "LLY",
@@ -9082,7 +9135,8 @@
       "apprBasis": "live",
       "livePrice": 147.44,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2027-01-02T12:00Z"
+      "livePriceAsOf": "2027-01-02T12:00Z",
+      "invalidBelow": 92
     },
     {
       "sym": "CI",
@@ -9130,7 +9184,8 @@
       "apprBasis": "live",
       "livePrice": 264.13,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2027-01-02T12:00Z"
+      "livePriceAsOf": "2027-01-02T12:00Z",
+      "invalidBelow": 215
     }
   ]
 }
