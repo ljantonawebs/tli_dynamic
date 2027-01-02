@@ -367,6 +367,7 @@ tr.row-category-changed td:first-child {
 tr.row-sell, .table-wrap tbody tr.row-sell > td:nth-child(2) { background: #1a0d10; }
 tr.row-sell:hover, .table-wrap tbody tr.row-sell:hover > td:nth-child(2) { background: #2a1418; }
 .why { white-space: normal; min-width: 260px; max-width: 380px; color: #cbd5e1; line-height: 1.45; }
+.support-lost { color: #fb923c; font-size: 11px; font-weight: 600; margin-top: 3px; }
 .old-view { color: #fbbf24; font-size: 10px; margin-top: 3px; }
 .up { color: #4ade80; }
 .dn { color: #f87171; }

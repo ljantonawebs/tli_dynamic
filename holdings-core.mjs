@@ -5,6 +5,8 @@
 //    carries them in plain text.
 
 export const SELL_DEFAULTS = { targetProximityPct: 3, staleWeeks: 6, symbolAliases: {} };
+// Same company, different listing. Generic, so it says nothing about the owner.
+const DEFAULT_ALIASES = { 'MC:EUR': 'LVMHF' };
 const DAY = 864e5;
 
 /* ───────────── Sell / hold rules ───────────── */
@@ -25,7 +27,7 @@ export function parseTarget(s) {
 // e.g. Rolls-Royce (RR, GBP) is never judged on Richtech Robotics (RR, USD).
 // symbolAliases maps "SYMBOL:CURRENCY" or "SYMBOL" to a dashboard symbol.
 export function matchAsset(pos, assets, cfg) {
-  const aliases = (cfg && cfg.symbolAliases) || {};
+  const aliases = { ...DEFAULT_ALIASES, ...((cfg && cfg.symbolAliases) || {}) };
   const raw = pos.symbol.toUpperCase().split('@')[0].trim(); // IBKR writes "MC @SBF"
   const alias = aliases[`${raw}:${pos.currency}`] || aliases[raw];
   if (alias) return { asset: assets.find(a => a.sym === alias) || null, aliased: true };
@@ -47,9 +49,10 @@ export function signalPrice(pos, asset, aliased, holdingsAsOf) {
 const money = n => n.toLocaleString('en-US', { maximumFractionDigits: 2 });
 
 // rec: SELL | HOLD | NO VIEW. kind: exit | trim | profit | reduce | hold | none
+// warning: set on a HOLD whose price is below a support level TLI wants to hold
 export function signal(pos, asset, price, sellCfg, now = Date.now()) {
   const cfg = { ...SELL_DEFAULTS, ...sellCfg };
-  const out = (rec, kind, why) => ({ rec, kind, why, oldView: false });
+  const out = (rec, kind, why) => ({ rec, kind, why, warning: null, oldView: false });
   if (pos.assetClass && !['STK', 'ETF', 'CRYPTO', 'FUND'].includes(pos.assetClass)) {
     return out('NO VIEW', 'none', `${pos.assetClass} position: TLI levels apply to the underlying, not to this contract.`);
   }
@@ -78,6 +81,9 @@ export function signal(pos, asset, price, sellCfg, now = Date.now()) {
       'Watchlist': 'Setup not confirmed yet, but nothing says sell: hold, do not add.',
     }[asset.category] || 'No TLI sell trigger hit.';
     r = out('HOLD', 'hold', why + (price ? '' : ' No price available, so price triggers were not checked.'));
+    if (asset.holdAbove && price && price < asset.holdAbove) {
+      r.warning = `Support lost: price ${money(price)} is below the ${money(asset.holdAbove)} level TLI wants to hold.`;
+    }
   }
   r.oldView = !(now - Date.parse(asset.lastUpdated) <= cfg.staleWeeks * 7 * DAY);
   return r;
@@ -90,7 +96,7 @@ export function buildRows(holdings, data, config, now = Date.now()) {
     const { asset, aliased } = matchAsset(pos, data.assets, sell);
     const price = asset ? signalPrice(pos, asset, aliased, holdings.asOf) : null;
     return { pos, asset, price, ...signal(pos, asset, price, sell, now) };
-  }).sort((a, b) => order[a.rec] - order[b.rec] || a.pos.symbol.localeCompare(b.pos.symbol));
+  }).sort((a, b) => order[a.rec] - order[b.rec] || !!b.warning - !!a.warning || a.pos.symbol.localeCompare(b.pos.symbol));
 }
 
 /* ───────────── Validation ───────────── */

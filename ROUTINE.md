@@ -61,6 +61,11 @@ days instead, and process only the newest email per ticker.
      is invalid, as a number. Leave the field out if the email does not mention
      it (the old value stays). Use `null` if TLI dropped the level. Ignore
      invalidation levels of *bearish* patterns, which sit above the price.
+   - `holdAbove`: the nearest support TLI says must or should hold ("bulls want
+     $84 to hold"), as a number. Losing it shows a "Support lost" warning on
+     the sell side and does not make it a SELL. Same rules for leaving it out
+     and for `null` as `invalidBelow`. Use `null` if it is the same level as
+     `invalidBelow`.
    - `currency`: only for a new ticker whose TLI levels are not in USD
 3. **Analyst data:** follow `SOURCES.md` §2. It is **IBKR research only**: the
    rating from the IBKR screener's Average Rating, the target from the newest
@@ -114,7 +119,9 @@ Do this after steps 2 and 3, so the sell calls use today's data.
    unless IBKR confirmed that the account holds nothing.
 5. If a held position shows NO VIEW but TLI covers the company under another
    symbol, mention it in the report with the line to add to
-   `sell.symbolAliases` in `config.json` (e.g. `"MC:EUR": "LVMHF"`).
+   `sell.symbolAliases` in `config.json` (e.g. `"ABC:EUR": "ABCD"`).
+6. `data.json` is public too: set sell fields for every ticker an email covers,
+   never only for the ones the owner holds.
 
 ## 5. Commit and push
 
@@ -134,7 +141,7 @@ If pushing to `main` is refused, push to the working branch and merge it into
 Send one notification only when something happened: how many emails were
 processed, which tickers were added or changed category, and the price/analyst
 source mix (e.g. "prices: 150 IBKR, 9 fallback"). Add the SELL lines printed in
-step 4 and say how many positions are on HOLD and NO VIEW. Send a notification
+step 4 and the holdings marked "Support lost", and say how many positions are on HOLD and NO VIEW. Send a notification
 too if the run failed (Gmail/IBKR access, push refused). If IBKR refused the
 sign-in, say "IBKR needs reconnecting in claude.ai connector settings". Stay
 silent on runs where nothing changed.

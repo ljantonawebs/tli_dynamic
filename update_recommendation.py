@@ -20,6 +20,9 @@ Sell-side fields (used by sell.html, optional but set them on every email):
     holderNote    one short sentence of context for holderAction, own words
     invalidBelow  number | null - the price below which TLI's Bear Case starts
                   or the wave count is invalid. Omit it to keep the old value.
+    holdAbove     number | null - the support TLI wants to hold, above
+                  invalidBelow. Losing it is a warning, not a sell call. Omit
+                  it to keep the old value.
     currency      listing currency of the TLI levels, default USD
 
 `category` is one of:
@@ -120,9 +123,10 @@ def check_sell_fields(entry):
     """Return an error message, or None. Bad sell data must never be merged."""
     if entry.get("holderAction") not in (None, "sell", "trim", "hold"):
         return "holderAction must be sell, trim, hold or null"
-    level = entry.get("invalidBelow")
-    if level is not None and (isinstance(level, bool) or not isinstance(level, (int, float)) or level <= 0):
-        return "invalidBelow must be a positive number or null"
+    for f in ("invalidBelow", "holdAbove"):
+        level = entry.get(f)
+        if level is not None and (isinstance(level, bool) or not isinstance(level, (int, float)) or level <= 0):
+            return f"{f} must be a positive number or null"
     return None
 
 
@@ -172,7 +176,7 @@ def merge_entry(data, entry):
 
     entry.setdefault("target", existing.get("target") if existing else None)
     # holderAction is NOT carried over: old advice must not outlive a new email
-    for f in ("invalidBelow", "currency"):
+    for f in ("invalidBelow", "holdAbove", "currency"):
         if existing and existing.get(f) is not None:
             entry.setdefault(f, existing[f])
     # keep live-price / analyst-source fields written by update_market_data.py

@@ -47,7 +47,7 @@ who sent you this, and neither of you can see the other's holdings.
 | `email.firstRunDays` | How far back the first run reads |
 | `sell.targetProximityPct` | SELL when the price is this close (%) to the TLI target |
 | `sell.staleWeeks` | Marks a TLI view older than this as old |
-| `sell.symbolAliases` | IBKR symbol to dashboard symbol, e.g. `"MC:EUR": "LVMHF"` |
+| `sell.symbolAliases` | IBKR symbol to dashboard symbol, e.g. `"ABC:EUR": "ABCD"`. Public, so an entry hints that you hold it |
 
 `config.json` is public. Don't put email addresses or account numbers in it.
 

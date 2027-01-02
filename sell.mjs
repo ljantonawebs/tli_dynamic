@@ -58,6 +58,7 @@ function rowFor(r, i) {
   }
   const recCls = { SELL: 'rec-sell', HOLD: 'rec-hold', 'NO VIEW': 'rec-none' }[r.rec];
   const why = td('why', r.why);
+  if (r.warning) why.append(el('div', 'support-lost', '⚠ ' + r.warning));
   if (r.oldView) why.append(el('div', 'old-view', `Old TLI view: ${day(asset.lastUpdated)}. Re-check before acting.`));
 
   const stage = td('');
@@ -80,7 +81,7 @@ function rowFor(r, i) {
   tr.append(
     td('price-none', String(i + 1)),
     td('', name, el('div', 'company', pos.name || (asset ? asset.company : ''))),
-    td('', el('span', recCls, r.rec), el('div', 'category-date', KIND[r.kind] || '')),
+    td('', el('span', recCls, r.rec), el('div', 'category-date', r.warning ? 'Support lost' : KIND[r.kind] || '')),
     why, stage, wave,
     td('price-val', num(pos.quantity, Number.isInteger(pos.quantity) ? 0 : 4)),
     td('price-val', cash(pos.avgCost, pos.currency)),
@@ -88,6 +89,7 @@ function rowFor(r, i) {
     td('price-val', perShare && own != null ? cash(own * pos.quantity, pos.currency) : '—'),
     td(gain == null ? '' : gain >= 0 ? 'up' : 'dn', pct(gain)),
     td('price-val', asset && asset.invalidBelow ? num(asset.invalidBelow) : '—'),
+    td('price-val', asset && asset.holdAbove ? num(asset.holdAbove) : '—'),
     targetTd,
     td(left == null ? '' : left >= 0 ? 'up' : 'dn', pct(left)),
   );
@@ -100,6 +102,7 @@ function render(holdings, data, config) {
   $('sum-total').textContent = rows.length;
   $('sum-sell').textContent = count('SELL');
   $('sum-hold').textContent = count('HOLD');
+  $('sum-warn').textContent = rows.filter(r => r.warning).length;
   $('sum-none').textContent = count('NO VIEW');
   const body = $('tbody');
   body.replaceChildren();
@@ -111,7 +114,7 @@ function render(holdings, data, config) {
   rows.forEach((r, i) => {
     if (r.rec !== last) {
       const tr = el('tr', 'section-header'), c = el('td', '', headings[r.rec]);
-      c.colSpan = 14; tr.append(c); body.append(tr); last = r.rec;
+      c.colSpan = 15; tr.append(c); body.append(tr); last = r.rec;
     }
     body.append(rowFor(r, i));
   });

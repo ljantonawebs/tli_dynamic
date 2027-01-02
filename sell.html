@@ -60,6 +60,7 @@
     <div class="summary-card"><div class="num num-total" id="sum-total">0</div><div class="lbl">Holdings</div></div>
     <div class="summary-card"><div class="num num-sell" id="sum-sell">0</div><div class="lbl">Sell</div></div>
     <div class="summary-card"><div class="num num-watchlist" id="sum-hold">0</div><div class="lbl">Hold</div></div>
+    <div class="summary-card"><div class="num num-at-target" id="sum-warn">0</div><div class="lbl">Support lost</div></div>
     <div class="summary-card"><div class="num num-none" id="sum-none">0</div><div class="lbl">No TLI view</div></div>
   </div>
   <div class="status-bar">
@@ -71,7 +72,7 @@
       <thead><tr>
         <th>#</th><th>Asset</th><th>Overall</th><th>Why</th><th>TLI Stage</th><th class="col-narrow">TLI Wave</th>
         <th>Quantity</th><th>Avg Cost</th><th>Price</th><th>Value</th><th>Gain</th>
-        <th>TLI Exit Below</th><th>TLI LT Target</th><th>Upside Left</th>
+        <th>TLI Exit Below</th><th>TLI Support</th><th>TLI LT Target</th><th>Upside Left</th>
       </tr></thead>
       <tbody id="tbody"></tbody>
     </table>
@@ -81,7 +82,8 @@
 <div class="footnote">
   <p><strong>SELL</strong> = TLI tells holders to sell or trim, the price is below TLI's Bear Case or invalidation level,
     the price is near or above the TLI target, or the TLI stage is At Target / Invalidated.
-    <strong>HOLD</strong> = none of these. <strong>NO VIEW</strong> = TLI does not cover the position.</p>
+    <strong>HOLD</strong> = none of these.
+    <strong>Support lost</strong> = still a HOLD, but the price is below a level TLI wants to hold. <strong>NO VIEW</strong> = TLI does not cover the position.</p>
   <p style="margin-top:6px">Prices are daily snapshots from the scheduled run, not live quotes. TLI exit levels are often weekly closes: check the chart before you act.</p>
   <p style="margin-top:6px">For informational purposes only. Not financial advice.</p>
 </div>

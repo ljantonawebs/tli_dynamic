@@ -36,6 +36,17 @@ test('sell triggers', () => {
   }
 });
 
+test('support lost is a warning on a HOLD, listed first', () => {
+  assert.match(call(asset({ holdAbove: 110 })).warning, /below the 110 level/);
+  assert.equal(call(asset({ holdAbove: 110 })).rec, 'HOLD');
+  assert.equal(call(asset({ holdAbove: 100 })).warning, null);
+  assert.equal(call(asset({ holdAbove: 110 }), null).warning, null);
+  assert.equal(call(asset({ holdAbove: 120, invalidBelow: 110 })).warning, null); // already a SELL
+  const data = { assets: [asset({ sym: 'A' }), asset({ sym: 'B', holdAbove: 110 })] };
+  const rows = core.buildRows({ asOf: '2027-01-02', positions: [pos({ symbol: 'A' }), pos({ symbol: 'B' })] }, data, {}, NOW);
+  assert.deepEqual(rows.map(r => r.pos.symbol), ['B', 'A']);
+});
+
 test('options and shorts get no view, old views are flagged', () => {
   assert.equal(call(asset(), 100, pos({ assetClass: 'OPT' })).rec, 'NO VIEW');
   assert.equal(call(asset(), 100, pos({ quantity: -5 })).rec, 'NO VIEW');
@@ -45,7 +56,7 @@ test('options and shorts get no view, old views are flagged', () => {
 
 test('matching respects currency and aliases', () => {
   const assets = [asset({ sym: 'RR' }), asset({ sym: 'BRK.B' }), asset({ sym: 'LVMHF', livePrice: 396 })];
-  const cfg = { symbolAliases: { 'MC:EUR': 'LVMHF' } };
+  const cfg = { symbolAliases: {} }; // LVMH is a built-in alias
   const m = (symbol, currency) => core.matchAsset({ symbol, currency }, assets, cfg).asset?.sym;
   assert.equal(m('RR', 'USD'), 'RR');
   assert.equal(m('RR.', 'GBP'), undefined);
@@ -104,4 +115,8 @@ test('update_recommendation.py: sell fields', () => {
   assert.equal(get().invalidBelow, null);
   assert.equal(merge({ holderAction: 'dump' }), 1);
   assert.equal(merge({ invalidBelow: '$8' }), 1);
+  assert.equal(merge({ holdAbove: '$9' }), 1);
+  assert.equal(merge({ holdAbove: 9 }), 0);
+  assert.equal(merge({}), 0);
+  assert.equal(get().holdAbove, 9);
 });

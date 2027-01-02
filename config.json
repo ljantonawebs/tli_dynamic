@@ -9,8 +9,6 @@
   "sell": {
     "targetProximityPct": 3,
     "staleWeeks": 6,
-    "symbolAliases": {
-      "MC:EUR": "LVMHF"
-    }
+    "symbolAliases": {}
   }
 }
