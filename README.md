@@ -5,7 +5,7 @@ Brokers account.
 
 - **Buy side** (`index.html`): every asset TLI covers, with stage, entry, target
   and a BUY / WAIT call
-- **Sell side** (`sell.html`): the owner's IBKR holdings, with a SELL / HOLD call
+- **Sell side** (`sell.html`): the owner's IBKR holdings, with a STOP LOSS / SELL / HOLD call
   based on the TLI view. Positions are encrypted, so only the owner's passphrase
   opens them.
 

@@ -18,7 +18,9 @@ test('sell triggers', () => {
     [asset({ category: 'Watchlist' }), 100, 'HOLD', 'hold'],
     [asset(), 194, 'SELL', 'profit'],
     [asset(), 193, 'HOLD', 'hold'],
-    [asset({ invalidBelow: 110 }), 100, 'SELL', 'exit'],
+    [asset({ invalidBelow: 110 }), 100, 'STOP LOSS', 'stop'],
+    [asset({ invalidBelow: 110, holderAction: 'hold' }), 100, 'STOP LOSS', 'stop'],
+    [asset({ invalidBelow: 110, holderAction: 'sell' }), 100, 'SELL', 'exit'],
     [asset({ invalidBelow: 100 }), 100, 'HOLD', 'hold'],
     [asset({ holderAction: 'trim' }), 100, 'SELL', 'trim'],
     [asset({ holderAction: 'sell' }), 100, 'SELL', 'exit'],
@@ -41,10 +43,10 @@ test('support lost is a warning on a HOLD, listed first', () => {
   assert.equal(call(asset({ holdAbove: 110 })).rec, 'HOLD');
   assert.equal(call(asset({ holdAbove: 100 })).warning, null);
   assert.equal(call(asset({ holdAbove: 110 }), null).warning, null);
-  assert.equal(call(asset({ holdAbove: 120, invalidBelow: 110 })).warning, null); // already a SELL
-  const data = { assets: [asset({ sym: 'A' }), asset({ sym: 'B', holdAbove: 110 })] };
-  const rows = core.buildRows({ asOf: '2027-01-02', positions: [pos({ symbol: 'A' }), pos({ symbol: 'B' })] }, data, {}, NOW);
-  assert.deepEqual(rows.map(r => r.pos.symbol), ['B', 'A']);
+  assert.equal(call(asset({ holdAbove: 120, invalidBelow: 110 })).warning, null); // already a STOP LOSS
+  const data = { assets: [asset({ sym: 'A' }), asset({ sym: 'B', holdAbove: 110 }), asset({ sym: 'C', holderAction: 'sell' }), asset({ sym: 'D', invalidBelow: 110 })] };
+  const rows = core.buildRows({ asOf: '2027-01-02', positions: ['A', 'B', 'C', 'D'].map(symbol => pos({ symbol })) }, data, {}, NOW);
+  assert.deepEqual(rows.map(r => r.pos.symbol), ['D', 'C', 'B', 'A']);
 });
 
 test('options and shorts get no view, old views are flagged', () => {

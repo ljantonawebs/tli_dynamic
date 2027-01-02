@@ -355,16 +355,20 @@ tr.row-category-changed td:first-child {
 .tab.active { background: #1c3a5e; border-color: #2563eb; color: #dbeafe; }
 
 /* ── Sell side ── */
-.rec-sell, .rec-hold, .rec-none {
+.rec-stop, .rec-sell, .rec-hold, .rec-none {
   display: inline-flex; align-items: center; gap: 5px;
   border-radius: 6px; padding: 3px 10px; font-size: 11px; font-weight: 800;
 }
+.rec-stop { background: #dc2626; color: #fff; border: 1px solid #f87171; white-space: nowrap; }
 .rec-sell { background: #450a0a; color: #fca5a5; border: 1px solid #991b1b; }
 .rec-hold { background: #0c1a3a; color: #93c5fd; border: 1px solid #1d4ed8; }
 .rec-none { background: #1e2433; color: #94a3b8; border: 1px solid #2d3748; }
+.num-stop { color: #ef4444; }
 .num-sell { color: #f87171; }
 .num-none { color: #94a3b8; }
 tr.row-sell, .table-wrap tbody tr.row-sell > td:nth-child(2) { background: #1a0d10; }
+tr.row-stop, .table-wrap tbody tr.row-stop > td:nth-child(2) { background: #2b0c10; }
+tr.row-stop:hover, .table-wrap tbody tr.row-stop:hover > td:nth-child(2) { background: #3a1217; }
 tr.row-sell:hover, .table-wrap tbody tr.row-sell:hover > td:nth-child(2) { background: #2a1418; }
 .why { white-space: normal; min-width: 260px; max-width: 380px; color: #cbd5e1; line-height: 1.45; }
 .support-lost { color: #fb923c; font-size: 11px; font-weight: 600; margin-top: 3px; }

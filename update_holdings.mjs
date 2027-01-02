@@ -60,6 +60,6 @@ writeFileSync(join(ROOT, 'holdings.enc.json'), JSON.stringify(sealed, null, 2) +
 
 const rows = buildRows(holdings, read('data.json'), existsSync(join(ROOT, 'config.json')) ? read('config.json') : {});
 const count = r => rows.filter(x => x.rec === r).length;
-console.log(`OK: sealed ${rows.length} positions. SELL ${count('SELL')}, HOLD ${count('HOLD')}, NO VIEW ${count('NO VIEW')}, support lost ${rows.filter(x => x.warning).length}`);
+console.log(`OK: sealed ${rows.length} positions. STOP LOSS ${count('STOP LOSS')}, SELL ${count('SELL')}, HOLD ${count('HOLD')}, NO VIEW ${count('NO VIEW')}, support lost ${rows.filter(x => x.warning).length}`);
 console.log('PRIVATE, for the notification only (never in a commit message):');
-rows.forEach(r => console.log(`  ${r.rec.padEnd(7)} ${r.pos.symbol}: ${r.why}${r.warning ? ' ' + r.warning : ''}${r.oldView ? ' [old TLI view]' : ''}`));
+rows.forEach(r => console.log(`  ${r.rec.padEnd(9)} ${r.pos.symbol}: ${r.why}${r.warning ? ' ' + r.warning : ''}${r.oldView ? ' [old TLI view]' : ''}`));

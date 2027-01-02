@@ -67,7 +67,7 @@ export function signal(pos, asset, price, sellCfg, now = Date.now()) {
   if (asset.holderAction === 'sell') {
     r = out('SELL', 'exit', `TLI tells holders to sell.${note}`);
   } else if (asset.invalidBelow && price && price < asset.invalidBelow) {
-    r = out('SELL', 'exit', `Price ${money(price)} is below TLI's Bear Case / invalidation level of ${money(asset.invalidBelow)}.`);
+    r = out('STOP LOSS', 'stop', `Key support lost: price ${money(price)} is below ${money(asset.invalidBelow)}, the level where the TLI thesis breaks.`);
   } else if (asset.holderAction === 'trim') {
     r = out('SELL', 'trim', `TLI tells holders to trim.${note}`);
   } else if (upside && price && price >= t * (1 - cfg.targetProximityPct / 100)) {
@@ -91,7 +91,7 @@ export function signal(pos, asset, price, sellCfg, now = Date.now()) {
 
 export function buildRows(holdings, data, config, now = Date.now()) {
   const sell = { ...SELL_DEFAULTS, ...((config && config.sell) || {}) };
-  const order = { SELL: 0, HOLD: 1, 'NO VIEW': 2 };
+  const order = { 'STOP LOSS': 0, SELL: 1, HOLD: 2, 'NO VIEW': 3 };
   return holdings.positions.map(pos => {
     const { asset, aliased } = matchAsset(pos, data.assets, sell);
     const price = asset ? signalPrice(pos, asset, aliased, holdings.asOf) : null;

@@ -18,8 +18,8 @@ Sell-side fields (used by sell.html, optional but set them on every email):
     holderAction  "sell" | "trim" | "hold" | null - only what TLI explicitly
                   tells HOLDERS to do. null when the email does not say.
     holderNote    one short sentence of context for holderAction, own words
-    invalidBelow  number | null - the price below which TLI's Bear Case starts
-                  or the wave count is invalid. Omit it to keep the old value.
+    invalidBelow  number | null - key support: below it TLI's Bear Case starts
+                  or the wave count is invalid (STOP LOSS). Omit it to keep the old value.
     holdAbove     number | null - the support TLI wants to hold, above
                   invalidBelow. Losing it is a warning, not a sell call. Omit
                   it to keep the old value.

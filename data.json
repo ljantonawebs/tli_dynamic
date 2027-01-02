@@ -235,7 +235,8 @@
       "prevCategory": null,
       "yfSymbol": "BABA",
       "displaySym": "BABA",
-      "lastUpdated": "2026-12-28T12:04:21.507805+00:00"
+      "lastUpdated": "2026-12-28T12:04:21.507805+00:00",
+      "invalidBelow": 86
     },
     {
       "sym": "ZETA",
@@ -384,7 +385,8 @@
       "yfSymbol": "ADUR",
       "displaySym": "ADUR",
       "lastUpdated": "2026-12-24T12:02:35.167209+00:00",
-      "holdAbove": 7.25
+      "holdAbove": 7.25,
+      "invalidBelow": 6
     },
     {
       "sym": "GRRR",
@@ -481,7 +483,8 @@
       "prevCategory": null,
       "yfSymbol": "ASTS",
       "displaySym": "ASTS",
-      "lastUpdated": "2026-12-31T12:04:43.269260+00:00"
+      "lastUpdated": "2026-12-31T12:04:43.269260+00:00",
+      "invalidBelow": 25
     },
     {
       "sym": "SE",
@@ -1818,7 +1821,8 @@
       "yfSymbol": "NVDA",
       "displaySym": "NVDA",
       "lastUpdated": "2026-12-30T12:03:04.624875+00:00",
-      "holdAbove": 129
+      "holdAbove": 129,
+      "invalidBelow": 122
     },
     {
       "sym": "TOST",
@@ -1961,7 +1965,8 @@
       "prevCategory": null,
       "yfSymbol": "ONDS",
       "displaySym": "ONDS",
-      "lastUpdated": "2026-12-31T12:04:43.422807+00:00"
+      "lastUpdated": "2026-12-31T12:04:43.422807+00:00",
+      "invalidBelow": 3.74
     },
     {
       "sym": "HIMS",
@@ -2153,7 +2158,8 @@
       "yfSymbol": "COIN",
       "displaySym": "COIN",
       "lastUpdated": "2026-12-18T12:04:31.036680+00:00",
-      "holdAbove": 75
+      "holdAbove": null,
+      "invalidBelow": 75
     },
     {
       "sym": "HYPE",
@@ -2296,7 +2302,8 @@
       "yfSymbol": "NBIS",
       "displaySym": "NBIS",
       "lastUpdated": "2026-12-31T12:04:43.139210+00:00",
-      "holdAbove": 84
+      "holdAbove": 84,
+      "invalidBelow": 75
     },
     {
       "sym": "IREN",
@@ -2344,7 +2351,8 @@
       "prevCategory": null,
       "yfSymbol": "IREN",
       "displaySym": "IREN",
-      "lastUpdated": "2026-12-31T12:04:43.386175+00:00"
+      "lastUpdated": "2026-12-31T12:04:43.386175+00:00",
+      "invalidBelow": 9.55
     },
     {
       "sym": "MU",
@@ -2393,7 +2401,8 @@
       "yfSymbol": "MU",
       "displaySym": "MU",
       "lastUpdated": "2026-12-18T12:04:30.658312+00:00",
-      "holdAbove": 800
+      "holdAbove": 800,
+      "invalidBelow": 663
     },
     {
       "sym": "SPCX",
@@ -2535,7 +2544,8 @@
       "prevCategory": null,
       "yfSymbol": "ETH",
       "displaySym": "ETH",
-      "lastUpdated": "2026-12-31T12:02:42.011992+00:00"
+      "lastUpdated": "2026-12-31T12:02:42.011992+00:00",
+      "invalidBelow": 1030
     },
     {
       "sym": "VICI",
@@ -2680,7 +2690,8 @@
       "yfSymbol": "RDDT",
       "displaySym": "RDDT",
       "lastUpdated": "2026-12-23T12:03:35.255863+00:00",
-      "holdAbove": 90
+      "holdAbove": null,
+      "invalidBelow": 90
     },
     {
       "sym": "CELH",
@@ -3276,7 +3287,8 @@
       "yfSymbol": "GS",
       "displaySym": "GS",
       "lastUpdated": "2026-12-15T12:02:46.094276+00:00",
-      "holdAbove": 764
+      "holdAbove": 764,
+      "invalidBelow": 427
     },
     {
       "sym": "ACN",
@@ -4300,7 +4312,8 @@
       "prevCategory": null,
       "yfSymbol": "LULU",
       "displaySym": "LULU",
-      "lastUpdated": "2026-12-30T12:03:04.489212+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.489212+00:00",
+      "invalidBelow": 59
     },
     {
       "sym": "GPC",
@@ -4750,7 +4763,8 @@
       "yfSymbol": "META",
       "displaySym": "META",
       "lastUpdated": "2027-01-01T12:02:06.783912+00:00",
-      "holdAbove": 686
+      "holdAbove": 686,
+      "invalidBelow": 442
     },
     {
       "sym": "CLSK",
@@ -4889,7 +4903,8 @@
       "prevCategory": null,
       "yfSymbol": "CRWV",
       "displaySym": "CRWV",
-      "lastUpdated": "2026-12-31T12:04:43.347996+00:00"
+      "lastUpdated": "2026-12-31T12:04:43.347996+00:00",
+      "invalidBelow": 51
     },
     {
       "sym": "AEHR",
@@ -5571,7 +5586,8 @@
       "prevCategory": null,
       "yfSymbol": "DELL",
       "displaySym": "DELL",
-      "lastUpdated": "2026-12-30T12:03:04.788927+00:00"
+      "lastUpdated": "2026-12-30T12:03:04.788927+00:00",
+      "invalidBelow": 269
     },
     {
       "sym": "KO",
@@ -7040,7 +7056,8 @@
       "yfSymbol": "MKC",
       "displaySym": "MKC",
       "lastUpdated": "2026-12-29T12:03:12.969043+00:00",
-      "holdAbove": 42
+      "holdAbove": null,
+      "invalidBelow": 42
     },
     {
       "sym": "SOL",
@@ -7134,7 +7151,8 @@
       "prevCategory": "Buy Zone",
       "yfSymbol": "BE",
       "displaySym": "BE",
-      "lastUpdated": "2026-12-31T12:04:43.306568+00:00"
+      "lastUpdated": "2026-12-31T12:04:43.306568+00:00",
+      "invalidBelow": 139
     },
     {
       "sym": "BKNG",
@@ -7921,7 +7939,8 @@
       "prevCategory": null,
       "yfSymbol": "IWM",
       "displaySym": "IWM",
-      "lastUpdated": "2026-12-25T12:02:11.831218+00:00"
+      "lastUpdated": "2026-12-25T12:02:11.831218+00:00",
+      "invalidBelow": 170
     },
     {
       "sym": "CRWD",
@@ -8897,7 +8916,8 @@
       "prevCategory": null,
       "yfSymbol": "ETOR",
       "displaySym": "ETOR",
-      "lastUpdated": "2026-12-24T12:02:35.247745+00:00"
+      "lastUpdated": "2026-12-24T12:02:35.247745+00:00",
+      "invalidBelow": 9
     },
     {
       "sym": "CAT",
@@ -9132,7 +9152,8 @@
       "apprBasis": "live",
       "livePrice": 1315.08,
       "livePriceSource": "IBKR",
-      "livePriceAsOf": "2027-01-02T09:21Z"
+      "livePriceAsOf": "2027-01-02T09:21Z",
+      "invalidBelow": 579
     },
     {
       "sym": "DLTR",

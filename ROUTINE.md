@@ -57,13 +57,17 @@ days instead, and process only the newest email per ticker.
      `trim`, `hold`, or `null` if the email does not say. "Don't chase" and
      "not a buy" are advice to buyers, so they are `null`.
    - `holderNote`: one short sentence of context for `holderAction`
-   - `invalidBelow`: the price below which TLI's Bear Case starts or the count
-     is invalid, as a number. Leave the field out if the email does not mention
+   - `invalidBelow`: the **key support**, as a number. Losing it makes the
+     holding a STOP LOSS, so use only a level whose loss changes TLI's view:
+     TLI says the Bear Case starts there, the count is invalid, or a close
+     below it is the bear scenario that opens a deeper leg. If TLI names both
+     a bear level and a lower invalidation, use the invalidation here and the
+     higher one in `holdAbove`. Never derive a level TLI did not name. Leave the field out if the email does not mention
      it (the old value stays). Use `null` if TLI dropped the level. Ignore
      invalidation levels of *bearish* patterns, which sit above the price.
-   - `holdAbove`: the nearest support TLI says must or should hold ("bulls want
+   - `holdAbove`: the nearest **temporary** support TLI says must or should hold ("bulls want
      $84 to hold"), as a number. Losing it shows a "Support lost" warning on
-     the sell side and does not make it a SELL. Same rules for leaving it out
+     the sell side and keeps it a HOLD. Same rules for leaving it out
      and for `null` as `invalidBelow`. Use `null` if it is the same level as
      `invalidBelow`.
    - `currency`: only for a new ticker whose TLI levels are not in USD
@@ -140,8 +144,8 @@ If pushing to `main` is refused, push to the working branch and merge it into
 
 Send one notification only when something happened: how many emails were
 processed, which tickers were added or changed category, and the price/analyst
-source mix (e.g. "prices: 150 IBKR, 9 fallback"). Add the SELL lines printed in
-step 4 and the holdings marked "Support lost", and say how many positions are on HOLD and NO VIEW. Send a notification
+source mix (e.g. "prices: 150 IBKR, 9 fallback"). Add the STOP LOSS lines
+first, then the SELL lines printed in step 4 and the holdings marked "Support lost", and say how many positions are on HOLD and NO VIEW. Send a notification
 too if the run failed (Gmail/IBKR access, push refused). If IBKR refused the
 sign-in, say "IBKR needs reconnecting in claude.ai connector settings". Stay
 silent on runs where nothing changed.

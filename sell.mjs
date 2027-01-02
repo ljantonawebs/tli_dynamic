@@ -43,12 +43,12 @@ const forgetKeys = () => idb('readwrite', s => s.clear()).catch(() => {});
 const num = (n, d = 2) => n == null ? '—' : n.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
 const SIGNS = { USD: '$', EUR: '€', GBP: '£', JPY: '¥' };
 const cash = (n, cur) => n == null ? '—' : (SIGNS[cur] || cur + ' ') + num(n);
-const KIND = { exit: 'Exit', trim: 'Trim', profit: 'Take profit', reduce: 'Reduce' };
+const KIND = { stop: 'Key support lost', exit: 'Exit', trim: 'Trim', profit: 'Take profit', reduce: 'Reduce' };
 const day = iso => new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 
 function rowFor(r, i) {
   const { pos, asset } = r;
-  const tr = el('tr', r.rec === 'SELL' ? 'row-sell' : '');
+  const tr = el('tr', { 'STOP LOSS': 'row-stop', SELL: 'row-sell' }[r.rec] || '');
   const name = el('div', asset ? 'ticker' : 'modal-level-value', pos.symbol);
   if (asset) {
     name.tabIndex = 0;
@@ -56,7 +56,7 @@ function rowFor(r, i) {
     name.onclick = () => openModal(asset);
     name.onkeydown = e => { if (e.key === 'Enter') openModal(asset); };
   }
-  const recCls = { SELL: 'rec-sell', HOLD: 'rec-hold', 'NO VIEW': 'rec-none' }[r.rec];
+  const recCls = { 'STOP LOSS': 'rec-stop', SELL: 'rec-sell', HOLD: 'rec-hold', 'NO VIEW': 'rec-none' }[r.rec];
   const why = td('why', r.why);
   if (r.warning) why.append(el('div', 'support-lost', '⚠ ' + r.warning));
   if (r.oldView) why.append(el('div', 'old-view', `Old TLI view: ${day(asset.lastUpdated)}. Re-check before acting.`));
@@ -100,6 +100,7 @@ function render(holdings, data, config) {
   const rows = buildRows(holdings, data, config);
   const count = rec => rows.filter(r => r.rec === rec).length;
   $('sum-total').textContent = rows.length;
+  $('sum-stop').textContent = count('STOP LOSS');
   $('sum-sell').textContent = count('SELL');
   $('sum-hold').textContent = count('HOLD');
   $('sum-warn').textContent = rows.filter(r => r.warning).length;
@@ -107,6 +108,7 @@ function render(holdings, data, config) {
   const body = $('tbody');
   body.replaceChildren();
   const headings = {
+    'STOP LOSS': '⛔  STOP LOSS: key support lost, the TLI thesis is broken',
     SELL: '🔴  SELL: exit, trim or take profit', HOLD: '🔵  HOLD: no TLI sell trigger',
     'NO VIEW': '⚪  NO VIEW: not covered by TLI, decide on your own',
   };
